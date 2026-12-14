@@ -1,0 +1,2666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>SIAM AGENT // Thai Travel Rapid-Ops (ภารกิจไทย)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --indigo-deep: #0F172A;
+      --indigo-panel: #162038;
+      --indigo-card: #1E293B;
+      --gold: #D4AF37;
+      --gold-bright: #F5D061;
+      --saffron: #D96B27;
+      --lotus-cream: #FAF3E0;
+      --lotus-soft: #F3E8CE;
+      --jade: #10B981;
+      --jade-deep: #0F766E;
+      --crimson: #DC2626;
+      --ink: #111827;
+      --muted: #94A3B8;
+      --font-display: 'Cinzel', serif;
+      --font-thai: 'Prompt', 'Sarabun', sans-serif;
+      --font-body: 'Sarabun', 'Prompt', sans-serif;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      padding: 0 0 calc(84px + var(--safe-bottom)) 0;
+      background-color: var(--indigo-deep);
+      color: var(--lotus-cream);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(212, 175, 55, 0.11) 0%, transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 42%),
+        repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.03) 0px, rgba(212, 175, 55, 0.03) 1px, transparent 1px, transparent 20px);
+    }
+
+    .thai-text { font-family: var(--font-thai); letter-spacing: 0.01em; }
+    .royal-font { font-family: var(--font-display); letter-spacing: 0.06em; }
+    .hidden { display: none !important; }
+    body.hide-phonetics .phonetic-text { display: none !important; }
+
+    /* Temple Gold Double-Line Frame */
+    .temple-panel {
+      background: linear-gradient(180deg, #1A2642 0%, #131D33 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      box-shadow: inset 0 0 0 3px #131D33, inset 0 0 0 4px rgba(212, 175, 55, 0.25), 0 10px 24px rgba(0, 0, 0, 0.35);
+      border-radius: 14px;
+      position: relative;
+    }
+    .cream-card {
+      background: var(--lotus-cream);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      border-radius: 14px;
+      position: relative;
+    }
+
+    /* Buttons */
+    .siam-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: var(--font-thai);
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 9px 14px;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.12s ease, filter 0.12s ease, background 0.15s ease;
+      font-size: 0.88rem;
+      user-select: none;
+    }
+    .siam-btn:active { transform: scale(0.96); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #1A1204;
+      border-color: #FFF3C4;
+      box-shadow: 0 3px 10px rgba(212, 175, 55, 0.35);
+    }
+    .btn-saffron {
+      background: linear-gradient(135deg, #EB7D34, var(--saffron));
+      color: #FFF;
+      border-color: rgba(255,255,255,0.25);
+    }
+    .btn-jade {
+      background: linear-gradient(135deg, var(--jade), var(--jade-deep));
+      color: #FFF;
+      border-color: rgba(255,255,255,0.25);
+    }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--lotus-cream);
+      border-color: rgba(212, 175, 55, 0.5);
+    }
+    .btn-cream {
+      background: var(--lotus-soft);
+      color: var(--ink);
+      border-color: var(--gold);
+    }
+
+    .mini-btn {
+      font-family: var(--font-thai);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1.5px solid rgba(212, 175, 55, 0.6);
+      cursor: pointer;
+      background: #FFFDF7;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .mini-btn:active { transform: scale(0.95); }
+    .mini-btn.play { background: var(--jade-deep); color: #FFF; border-color: var(--jade); }
+    .mini-btn.slow { background: #FEF3C7; color: #78350F; border-color: var(--gold); }
+    .mini-btn.shadow { background: var(--saffron); color: #FFF; border-color: #FDBA74; }
+    .mini-btn.done.active { background: var(--jade); color: #FFF; border-color: #A7F3D0; }
+
+    /* Header */
+    .app-header {
+      padding: calc(10px + var(--safe-top)) 14px 10px;
+      background: linear-gradient(180deg, #0B1120 0%, #162038 100%);
+      border-bottom: 2px solid rgba(212, 175, 55, 0.55);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 10px; }
+    .lotus-emblem {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: radial-gradient(circle, rgba(245, 208, 97, 0.22), rgba(15, 23, 42, 0.9));
+      border: 1.5px solid var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 1.05rem; font-weight: 800; color: var(--gold-bright); line-height: 1.15; }
+    .brand-sub { font-size: 0.74rem; color: #CBD5E1; font-weight: 500; }
+
+    .header-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .stat-pill {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      color: var(--gold-bright);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .stat-pill.jade { color: #6EE7B7; border-color: rgba(16, 185, 129, 0.55); }
+    .save-pill {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid var(--jade);
+      color: #A7F3D0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Sticky Audio Bar */
+    .audio-bar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--gold);
+      padding: 8px 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+    }
+    .audio-bar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .ctrl-select, .ctrl-chip {
+      background: #1E293B;
+      color: var(--lotus-cream);
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      border-radius: 8px;
+      padding: 6px 9px;
+      font-family: var(--font-thai);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ctrl-chip.on {
+      background: var(--jade-deep);
+      border-color: var(--jade);
+      color: #FFF;
+    }
+    .ctrl-chip.gold-on {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #1A1204;
+      border-color: #FFF3C4;
+    }
+    .ctrl-chip.saffron-on {
+      background: var(--saffron);
+      border-color: #FDBA74;
+      color: #FFF;
+    }
+
+    .audio-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #0B1120;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      color: var(--gold-bright);
+      margin-left: auto;
+    }
+    .eq-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
+    .eq-bars span { width: 2.5px; height: 4px; background: var(--gold); border-radius: 1px; }
+    .eq-bars.playing span:nth-child(1) { animation: eq 0.42s infinite alternate; }
+    .eq-bars.playing span:nth-child(2) { animation: eq 0.34s 0.1s infinite alternate; }
+    .eq-bars.playing span:nth-child(3) { animation: eq 0.48s 0.18s infinite alternate; }
+    .eq-bars.playing span:nth-child(4) { animation: eq 0.38s 0.05s infinite alternate; }
+    @keyframes eq { from { height: 3px; background: var(--gold); } to { height: 11px; background: var(--jade); } }
+
+    /* Navigation */
+    .desktop-nav {
+      max-width: 1120px;
+      margin: 14px auto 0;
+      padding: 0 14px;
+      display: none;
+      gap: 8px;
+    }
+    .desktop-nav .nav-tab {
+      flex: 1;
+      background: #162038;
+      color: #CBD5E1;
+      border: 1.5px solid rgba(212, 175, 55, 0.35);
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-family: var(--font-thai);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .desktop-nav .nav-tab.active {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #1A1204;
+      border-color: #FFF3C4;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+    }
+
+    .mobile-nav {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(15, 23, 42, 0.98);
+      border-top: 2px solid var(--gold);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      z-index: 50;
+      padding: 6px 4px calc(6px + var(--safe-bottom));
+      gap: 3px;
+    }
+    .mobile-nav .nav-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #94A3B8;
+      font-family: var(--font-thai);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 5px 2px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .mobile-nav .nav-tab .tab-ico { font-size: 1.12rem; }
+    .mobile-nav .nav-tab.active {
+      background: rgba(212, 175, 55, 0.2);
+      color: var(--gold-bright);
+      border-color: var(--gold);
+    }
+
+    @media (min-width: 768px) {
+      .desktop-nav { display: flex; }
+      .mobile-nav { display: none; }
+      body { padding-bottom: 36px; }
+    }
+
+    /* Main Content */
+    .main-wrap { max-width: 1120px; margin: 14px auto; padding: 0 14px; }
+    .tab-section { display: none; }
+    .tab-section.active { display: block; animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    .section-banner {
+      background: linear-gradient(135deg, #1E293B 0%, #0F2929 100%);
+      border: 1.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-banner h2 { margin: 0; font-size: 1.15rem; color: var(--gold-bright); }
+    .section-banner p { margin: 4px 0 0; font-size: 0.82rem; color: #CBD5E1; }
+
+    .lai-divider {
+      width: 100%;
+      height: 16px;
+      margin: 6px 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.75;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* HQ Radar & Protocols */
+    .stat-bars { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+    .stat-bar-item {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .stat-bar-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 5px; }
+    .bar-track { height: 7px; background: #0B1120; border-radius: 99px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--saffron), var(--gold-bright)); transition: width 0.35s ease; }
+
+    .protocol-item {
+      background: rgba(250, 243, 224, 0.06);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      padding: 9px 12px;
+      margin-bottom: 8px;
+    }
+    .protocol-item h4 { margin: 0 0 3px; font-size: 0.9rem; color: var(--gold-bright); }
+    .protocol-item p { margin: 0; font-size: 0.8rem; color: #CBD5E1; line-height: 1.45; }
+
+    /* Phrasebook & Slot Lab */
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .cat-pill {
+      background: #162038;
+      color: #CBD5E1;
+      border: 1.5px solid rgba(212, 175, 55, 0.4);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cat-pill.active {
+      background: var(--gold);
+      color: #1A1204;
+      border-color: #FFF3C4;
+    }
+
+    .phrase-card {
+      background: var(--lotus-cream);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .phrase-card.mastered { background: #ECFDF5; border-color: var(--jade); }
+    .phrase-th { font-family: var(--font-thai); font-size: 1.32rem; font-weight: 700; color: #0F172A; line-height: 1.35; }
+    .phrase-phon { font-size: 0.82rem; font-weight: 600; color: #9A3412; font-family: monospace; margin-top: 2px; }
+    .phrase-en {
+      display: inline-block;
+      margin-top: 4px;
+      background: #FEF3C7;
+      border: 1px solid var(--gold);
+      color: #451A03;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .street-note {
+      background: rgba(15, 118, 110, 0.08);
+      border-left: 3px solid var(--jade-deep);
+      padding: 6px 9px;
+      font-size: 0.79rem;
+      color: #1E293B;
+      border-radius: 0 8px 8px 0;
+      line-height: 1.4;
+    }
+    .phrase-actions { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px; border-top: 1px dashed rgba(15, 23, 42, 0.2); }
+    .shadow-cue {
+      display: none;
+      background: #0F172A;
+      color: var(--gold-bright);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-align: center;
+    }
+    .shadow-cue.active { display: block; }
+
+    /* Script & Tone Lab */
+    .subtab-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .tone-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .tone-card {
+      background: #162038;
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .tone-card:hover { border-color: var(--gold-bright); background: #1E293B; }
+
+    .script-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(74px, 1fr)); gap: 8px; }
+    .script-tile {
+      background: var(--lotus-cream);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      border-radius: 10px;
+      padding: 8px 4px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+    .script-tile:active { transform: scale(0.94); }
+    .script-tile.mastered { background: #D1FAE5; border-color: var(--jade); }
+    .script-char { font-family: var(--font-thai); font-size: 1.65rem; font-weight: 700; line-height: 1.15; }
+    .script-sound { font-size: 0.74rem; font-weight: 700; color: var(--saffron); }
+    .class-tag {
+      display: inline-block;
+      font-size: 0.62rem;
+      padding: 1px 5px;
+      border-radius: 99px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .cls-mid { background: #DBEAFE; color: #1E40AF; }
+    .cls-high { background: #FEF3C7; color: #92400E; }
+    .cls-low { background: #FCE7F3; color: #9D174D; }
+
+    /* Scenarios & Stress Mode */
+    .stress-bar {
+      background: #1C0A0A;
+      border: 1.5px solid var(--saffron);
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+    }
+    .stress-track { height: 10px; background: #331414; border-radius: 99px; overflow: hidden; margin-top: 6px; }
+    .stress-fill { height: 100%; background: linear-gradient(90deg, var(--jade), var(--gold-bright), var(--saffron)); transition: width 0.1s linear; }
+
+    .choice-row { display: flex; gap: 8px; margin-bottom: 9px; align-items: stretch; }
+    .choice-btn {
+      flex: 1;
+      text-align: left;
+      background: var(--lotus-cream);
+      color: var(--ink);
+      border: 2px solid var(--gold);
+      border-radius: 12px;
+      padding: 11px 13px;
+      cursor: pointer;
+    }
+    .choice-btn.correct { background: #D1FAE5; border-color: var(--jade); }
+    .choice-btn.wrong { background: #FEE2E2; border-color: var(--crimson); }
+
+    /* Blind Dossier */
+    .blind-box {
+      background: #0B1120;
+      border: 2px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .redacted {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      background: repeating-linear-gradient(45deg, #1E293B, #1E293B 8px, #0F172A 8px, #0F172A 16px);
+      border: 1px dashed var(--saffron);
+      color: #FDBA74;
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+
+    /* Toast & Modals */
+    .toast-box {
+      position: fixed;
+      top: calc(118px + var(--safe-top));
+      right: 14px;
+      background: #0B1120;
+      color: var(--gold-bright);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      z-index: 100;
+      display: none;
+      max-width: 310px;
+    }
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 10, 22, 0.8);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 120;
+      padding: 16px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-card {
+      background: #162038;
+      color: var(--lotus-cream);
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px;
+      max-width: 460px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .code-area {
+      width: 100%;
+      min-height: 82px;
+      background: #0B1120;
+      color: #A7F3D0;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 8px;
+      padding: 8px;
+      font-family: monospace;
+      font-size: 0.76rem;
+      resize: vertical;
+    }
+  </style>
+</head>
+<body>
+  <audio id="th-tts-player" preload="none" referrerpolicy="no-referrer"></audio>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-wrap">
+        <div class="lotus-emblem" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M32 8C26 20 22 30 32 46C42 30 38 20 32 8Z" fill="#F5D061" stroke="#D4AF37" stroke-width="2"/>
+            <path d="M32 46C18 40 12 28 10 18C20 22 26 30 32 46Z" fill="#D4AF37" opacity="0.85"/>
+            <path d="M32 46C46 40 52 28 54 18C44 22 38 30 32 46Z" fill="#D4AF37" opacity="0.85"/>
+            <path d="M12 48C22 44 42 44 52 48C44 54 20 54 12 48Z" fill="#10B981"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title royal-font">SIAM AGENT // ภารกิจไทย</div>
+          <div class="brand-sub">Thai Travel Rapid-Ops • Modern Spoken Bangkok &amp; Chiang Mai</div>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span class="stat-pill" id="hdr-xp">XP: 0</span>
+        <span class="stat-pill jade" id="hdr-streak">Streak: 0🔥</span>
+        <button class="save-pill" id="btn-open-backup" title="Local Save & Backup/Restore">💾 SAVED LOCALLY</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Audio & Particle Control Bar -->
+  <div class="audio-bar">
+    <div class="audio-bar-inner">
+      <button class="siam-btn btn-gold" id="btn-test-audio" style="padding:6px 12px; font-size:0.78rem;">🔊 TEST AUDIO</button>
+      <select id="sel-engine" class="ctrl-select" aria-label="Audio Engine">
+        <option value="auto">Engine: Auto</option>
+        <option value="online">Online Native</option>
+        <option value="webspeech">System TTS</option>
+      </select>
+      <select id="sel-speed" class="ctrl-select" aria-label="Speech Speed">
+        <option value="0.75">0.75x</option>
+        <option value="1.0" selected>1.0x</option>
+        <option value="1.2">1.2x</option>
+      </select>
+      <button class="ctrl-chip gold-on" id="btn-particle" title="Switch Polite Particle (Male/Female)">ครับ (Male)</button>
+      <button class="ctrl-chip on" id="btn-sfx">SFX: ON</button>
+      <button class="ctrl-chip" id="btn-phonetics">Hide Phonetics: OFF</button>
+      <div class="audio-status">
+        <div class="eq-bars" id="eq-bars"><span></span><span></span><span></span><span></span></div>
+        <span id="audio-status-txt">Ready</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop Navigation -->
+  <nav class="desktop-nav" aria-label="Primary Navigation">
+    <button class="nav-tab active" data-tab="hq">🪷 HQ Command</button>
+    <button class="nav-tab" data-tab="phrases">🍜 Phrase Bank</button>
+    <button class="nav-tab" data-tab="script">ก Tones &amp; Script</button>
+    <button class="nav-tab" data-tab="scenarios">🛺 5 Scenarios</button>
+    <button class="nav-tab" data-tab="drills">⚡ CIA Drills</button>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-wrap">
+
+    <!-- ==================== TAB 1: HQ COMMAND CENTER ==================== -->
+    <section id="tab-hq" class="tab-section active">
+      <div class="section-banner">
+        <div>
+          <h2 class="royal-font">🪷 HQ COMMAND // LANNA LOTUS READINESS</h2>
+          <p>Zero textbook stiffness. High-frequency modern spoken Thai engineered with CIA / FSI rapid-acquisition drills.</p>
+        </div>
+        <span class="thai-text" style="color:var(--gold-bright); font-weight:700; font-size:1.1rem;">สวัสดีครับ/ค่ะ</span>
+      </div>
+
+      <div class="lai-divider" aria-hidden="true">
+        <svg width="260" height="14" viewBox="0 0 260 14" fill="none">
+          <line x1="0" y1="7" x2="105" y2="7" stroke="#D4AF37" stroke-width="1.2"/>
+          <path d="M112 7 L130 1 L148 7 L130 13 Z" fill="#D4AF37"/>
+          <circle cx="130" cy="7" r="2.5" fill="#0F172A"/>
+          <line x1="155" y1="7" x2="260" y2="7" stroke="#D4AF37" stroke-width="1.2"/>
+        </svg>
+      </div>
+
+      <div class="grid-2">
+        <!-- 6-Axis Lanna Lotus Radar -->
+        <div class="temple-panel" style="padding:16px; display:flex; flex-direction:column; align-items:center;">
+          <div style="width:100%; display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <strong class="royal-font" style="color:var(--gold-bright);">6-AXIS LOTUS RADAR</strong>
+            <span id="hq-rank" style="background:var(--gold); color:#1A1204; padding:2px 9px; border-radius:6px; font-weight:800; font-size:0.82rem;">RANK C</span>
+          </div>
+          <svg viewBox="0 0 300 260" width="100%" style="max-width:290px;">
+            <defs>
+              <linearGradient id="lotusGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F5D061" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#10B981" stop-opacity="0.72" />
+              </linearGradient>
+            </defs>
+            <polygon points="150,30 237,80 237,180 150,230 63,180 63,80" fill="rgba(15,23,42,0.75)" stroke="#D4AF37" stroke-width="2"/>
+            <polygon points="150,63 208,97 208,163 150,197 92,163 92,97" fill="none" stroke="rgba(212,175,55,0.35)" stroke-width="1" stroke-dasharray="4 3"/>
+            <polygon points="150,97 179,113 179,147 150,163 121,147 121,113" fill="none" stroke="rgba(212,175,55,0.35)" stroke-width="1" stroke-dasharray="4 3"/>
+            <line x1="150" y1="130" x2="150" y2="30" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <line x1="150" y1="130" x2="237" y2="80" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <line x1="150" y1="130" x2="237" y2="180" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <line x1="150" y1="130" x2="150" y2="230" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <line x1="150" y1="130" x2="63" y2="180" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <line x1="150" y1="130" x2="63" y2="80" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+            <polygon id="radar-poly" points="150,90 185,110 185,150 150,170 115,150 115,110" fill="url(#lotusGrad)" stroke="#F5D061" stroke-width="2.5"/>
+            <text x="150" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">Street Food</text>
+            <text x="245" y="76" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">Bargaining</text>
+            <text x="245" y="190" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">Transit</text>
+            <text x="150" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">7-Eleven/Pay</text>
+            <text x="55" y="190" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">Tones &amp; Script</text>
+            <text x="55" y="76" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">Blind Listen</text>
+          </svg>
+          <div class="stat-bars" id="hq-stat-bars"></div>
+        </div>
+
+        <!-- CIA Protocols & Quick Launch -->
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div class="temple-panel" style="padding:16px;">
+            <strong class="royal-font" style="color:var(--gold-bright); display:block; margin-bottom:10px;">CIA / FSI RAPID PROTOCOLS</strong>
+            <div class="protocol-item">
+              <h4>1. Modular Chunks (語塊模組)</h4>
+              <p>Skip dry grammar rules. Master high-frequency Bangkok/Chiang Mai frames and swap travel nouns instantly.</p>
+            </div>
+            <div class="protocol-item">
+              <h4>2. 3x Shadowing Loop</h4>
+              <p>Echo native Thai rhythm and tone contours aloud 3 times in a row to build automatic mouth muscle memory.</p>
+            </div>
+            <div class="protocol-item">
+              <h4>3. 8-Second Stress Inoculation</h4>
+              <p>Activate CIA High-Pressure Mode in Scenarios to force instant recall under real street-market time pressure.</p>
+            </div>
+            <div class="protocol-item" style="margin-bottom:0;">
+              <h4>4. Phonetic Desensitization</h4>
+              <p>Toggle "Hide Phonetics" to bind your ear directly to Thai script &amp; sound—critical for reading menus and signs.</p>
+            </div>
+          </div>
+
+          <div class="temple-panel" style="padding:14px; display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--gold-bright);">Field Summary</strong>
+              <span id="hq-mastered-count" style="font-size:0.82rem; color:#6EE7B7; font-weight:700;">0 / 32 Phrases Mastered</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button class="siam-btn btn-gold" id="btn-quick-drills">⚡ Enter CIA Drills</button>
+              <button class="siam-btn btn-jade" id="btn-quick-scenarios">🛺 Launch 5 Scenarios</button>
+              <button class="siam-btn btn-outline" id="btn-reset-open" style="margin-left:auto; font-size:0.78rem;">Reset Progress</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: PHRASE BANK ==================== -->
+    <section id="tab-phrases" class="tab-section">
+      <div class="section-banner">
+        <div>
+          <h2 class="royal-font">🍜 PHRASE BANK // 32 MODERN SPOKEN CHUNKS</h2>
+          <p>Real street Thai spoken today. Polite particles dynamically follow your top-bar setting (ครับ / คะ-ค่ะ).</p>
+        </div>
+      </div>
+
+      <!-- CIA Slot-Substitution Engine -->
+      <div class="temple-panel" style="padding:14px; margin-bottom:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+          <strong style="color:var(--gold-bright);">🔧 CIA Slot-Substitution Engine</strong>
+          <span style="font-size:0.76rem; color:#94A3B8;">Tap any slot to recombine &amp; speak instantly</span>
+        </div>
+        <div class="subtab-bar" id="slot-frames"></div>
+        <div class="subtab-bar" id="slot-chips"></div>
+        <div class="cream-card" style="padding:12px 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <div class="thai-text" id="slot-out-th" style="font-size:1.35rem; font-weight:700;"></div>
+            <div class="phonetic-text" id="slot-out-phon" style="font-size:0.82rem; color:#9A3412; font-family:monospace;"></div>
+            <div id="slot-out-en" style="font-size:0.88rem; font-weight:700; color:#0F766E; margin-top:2px;"></div>
+          </div>
+          <button class="siam-btn btn-jade" id="slot-speak-btn">🔊 Speak Frame</button>
+        </div>
+      </div>
+
+      <div class="cat-pills" id="phrase-cats"></div>
+      <div class="grid-2" id="phrases-grid"></div>
+    </section>
+
+    <!-- ==================== TAB 3: TONES & SCRIPT LAB ==================== -->
+    <section id="tab-script" class="tab-section">
+      <div class="section-banner">
+        <div>
+          <h2 class="royal-font">ก THAI SCRIPT &amp; 5-TONE LAB</h2>
+          <p>Master the 5 Thai tones with minimal pairs, explore all 44 consonants by tone class, and run the 30s Speed Blitz.</p>
+        </div>
+      </div>
+
+      <div class="subtab-bar">
+        <button class="ctrl-chip gold-on script-sub-btn" data-sub="tones">🎵 5 Tones Lab</button>
+        <button class="ctrl-chip script-sub-btn" data-sub="consonants">ก Consonants (44)</button>
+        <button class="ctrl-chip script-sub-btn" data-sub="vowels">ะ Vowels &amp; ๐–๙</button>
+        <button class="siam-btn btn-saffron" id="btn-open-blitz" style="margin-left:auto; padding:6px 12px; font-size:0.8rem;">⚡ 30s Speed Blitz</button>
+      </div>
+
+      <!-- Subtab A: 5 Tones Visual Contour Lab -->
+      <div id="sub-tones">
+        <div class="tone-grid" id="tone-cards"></div>
+        <div class="temple-panel" style="padding:14px;">
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:8px;">🎧 Minimal-Pair Tone Comparisons (Tap to Hear Difference)</strong>
+          <div class="grid-2" id="minimal-pairs"></div>
+        </div>
+      </div>
+
+      <!-- Subtab B: Consonants by Tone Class -->
+      <div id="sub-consonants" class="hidden">
+        <div class="cream-card" id="cons-detail" style="padding:12px 14px; margin-bottom:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <span class="thai-text" id="cd-char" style="font-size:1.6rem; font-weight:700; background:#0F172A; color:var(--gold-bright); padding:2px 12px; border-radius:8px;">ก</span>
+              <strong id="cd-name" style="font-size:1rem;">ก ไก่ (ko kai)</strong>
+              <span id="cd-class" class="class-tag cls-mid">Mid Class</span>
+            </div>
+            <div id="cd-mnemonic" style="font-size:0.84rem; margin-top:4px; color:#334155;">Sound: k (unaspirated) • Travel word: ไก่ (chicken)</div>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button class="mini-btn play" id="cd-play">🔊 Hear</button>
+            <button class="mini-btn done" id="cd-master">⬜ Master</button>
+          </div>
+        </div>
+        <div class="subtab-bar">
+          <button class="ctrl-chip gold-on cons-filter" data-cls="mid">Mid Class (9)</button>
+          <button class="ctrl-chip cons-filter" data-cls="high">High Class (11)</button>
+          <button class="ctrl-chip cons-filter" data-cls="low">Low Class (24)</button>
+        </div>
+        <div class="script-grid" id="cons-grid"></div>
+      </div>
+
+      <!-- Subtab C: Core Vowels & Thai Numerals -->
+      <div id="sub-vowels" class="hidden">
+        <div class="temple-panel" style="padding:14px; margin-bottom:12px;">
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">Core Travel Vowels (Tap to Hear)</strong>
+          <div class="script-grid" id="vowels-grid"></div>
+        </div>
+        <div class="temple-panel" style="padding:14px;">
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">Thai Numerals (๐–๙) &amp; Price Numbers</strong>
+          <div class="script-grid" id="numerals-grid"></div>
+        </div>
+      </div>
+
+      <!-- 30-Second Speed Blitz Panel -->
+      <div id="blitz-panel" class="temple-panel hidden" style="padding:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <div>
+            <strong style="color:var(--gold-bright); font-size:1.08rem;">⚡ 30-Second Rapid Recognition Blitz</strong>
+            <span id="blitz-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Best: 0</span>
+          </div>
+          <button class="siam-btn btn-outline" id="btn-close-blitz" style="padding:5px 10px; font-size:0.78rem;">✕ Back to Lab</button>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+          <button class="ctrl-chip gold-on blitz-mode-btn" data-bm="consonants">Consonants</button>
+          <button class="ctrl-chip blitz-mode-btn" data-bm="numerals">Numerals ๐–๙</button>
+          <button class="ctrl-chip blitz-mode-btn" data-bm="tones">Tone Pairs</button>
+          <button class="siam-btn btn-saffron" id="blitz-start-btn" style="margin-left:auto;">Start 30s Blitz!</button>
+        </div>
+        <div id="blitz-arena" class="hidden" style="text-align:center;">
+          <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:10px;">
+            <span>⏱️ <span id="blitz-timer" style="color:var(--saffron); font-size:1.15rem;">30</span>s</span>
+            <span id="blitz-combo" style="color:var(--gold-bright);">Combo x0</span>
+            <span>🎯 <span id="blitz-score" style="color:#6EE7B7; font-size:1.15rem;">0</span></span>
+          </div>
+          <div id="blitz-prompt" class="thai-text" style="font-size:3rem; font-weight:700; background:var(--lotus-cream); color:var(--ink); border:3px solid var(--gold); border-radius:14px; padding:16px; max-width:260px; margin:0 auto 14px; cursor:pointer;" title="Tap to replay audio">ก</div>
+          <div id="blitz-choices" class="grid-2" style="max-width:440px; margin:0 auto;"></div>
+        </div>
+        <div id="blitz-result" class="hidden" style="text-align:center; padding:14px; background:rgba(15,23,42,0.7); border:1px solid var(--gold); border-radius:12px;">
+          <h3 style="margin:0 0 6px; color:var(--gold-bright);">Blitz Complete!</h3>
+          <p id="blitz-res-txt" style="margin:0 0 12px; font-size:0.9rem;"></p>
+          <button class="siam-btn btn-gold" id="blitz-retry-btn">Run Again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 5 REAL-WORLD SCENARIOS ==================== -->
+    <section id="tab-scenarios" class="tab-section">
+      <div class="section-banner">
+        <div>
+          <h2 class="royal-font">🛺 5 REAL-WORLD TRAVEL SCENARIOS</h2>
+          <p>Authentic multi-turn dialogues across Bangkok &amp; Chiang Mai. Preview any choice with 🔊 or enable 8s CIA Stress Mode.</p>
+        </div>
+      </div>
+
+      <div class="temple-panel" style="padding:10px 14px; margin-bottom:14px; display:flex; align-items:center; flex-wrap:wrap; gap:10px;">
+        <button class="ctrl-chip" id="btn-stress-mode">🔥 CIA High-Pressure Mode (8s Timer + Hide Phonetics): OFF</button>
+        <span style="font-size:0.78rem; color:#94A3B8; margin-left:auto;">Local staff lines auto-speak after rendering</span>
+      </div>
+
+      <div id="scenario-list" class="grid-3"></div>
+
+      <div id="scenario-stage" class="hidden">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+          <strong id="sc-title" style="color:var(--gold-bright); font-size:1.06rem;"></strong>
+          <button class="siam-btn btn-outline" id="sc-back-btn" style="padding:6px 12px; font-size:0.8rem;">← All Scenarios</button>
+        </div>
+
+        <div id="sc-stress-bar" class="stress-bar hidden">
+          <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.86rem; color:#FDBA74;">
+            <span>🔥 CIA HIGH-PRESSURE COUNTDOWN</span>
+            <span id="sc-timer-num">8.0s</span>
+          </div>
+          <div class="stress-track"><div class="stress-fill" id="sc-timer-fill" style="width:100%;"></div></div>
+        </div>
+
+        <div class="cream-card" style="padding:15px; margin-bottom:14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+            <span id="sc-npc-role" style="background:#0F172A; color:var(--gold-bright); padding:3px 10px; border-radius:6px; font-size:0.78rem; font-weight:700;"></span>
+            <div style="display:flex; gap:6px;">
+              <button class="mini-btn play" id="sc-replay-npc">🔊 Replay</button>
+              <button class="mini-btn" id="sc-peek-btn">👀 Hint</button>
+            </div>
+          </div>
+          <div id="sc-npc-th" class="thai-text" style="font-size:1.3rem; font-weight:700;"></div>
+          <div id="sc-npc-phon" class="phonetic-text" style="font-size:0.82rem; color:#9A3412; font-family:monospace; margin-top:2px;"></div>
+          <div id="sc-npc-en" class="hidden" style="margin-top:8px; background:#FEF3C7; border:1px solid var(--gold); padding:6px 10px; border-radius:8px; font-size:0.86rem; font-weight:700;"></div>
+        </div>
+
+        <div id="sc-choices"></div>
+
+        <div id="sc-feedback" class="temple-panel hidden" style="padding:14px; margin-top:12px;">
+          <div id="sc-fb-title" style="font-weight:700; font-size:1rem; margin-bottom:6px;"></div>
+          <div id="sc-fb-desc" style="font-size:0.86rem; color:#CBD5E1; line-height:1.45; margin-bottom:12px;"></div>
+          <button class="siam-btn btn-gold" id="sc-next-btn">Continue ➔</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: CIA TRAINING GROUND ==================== -->
+    <section id="tab-drills" class="tab-section">
+      <div class="section-banner">
+        <div>
+          <h2 class="royal-font">⚡ CIA TRAINING GROUND // ACTIVE DRILLS</h2>
+          <p>Train pure ear-to-meaning speed in Blind Listening, or build fluent mouth cadence in 3-Speed Shadowing.</p>
+        </div>
+      </div>
+
+      <div class="subtab-bar">
+        <button class="ctrl-chip gold-on drill-sub-btn" data-dmode="blind">🎧 Extreme Blind-Listening</button>
+        <button class="ctrl-chip drill-sub-btn" data-dmode="shadow">🎙️ 3-Speed Shadowing Combo</button>
+      </div>
+
+      <!-- Mode A: Extreme Blind-Listening Counterattack -->
+      <div id="drill-blind" class="temple-panel" style="padding:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <div>
+            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎧 Extreme Blind-Listening Counterattack</strong>
+            <span id="blind-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Best: 0</span>
+            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">Zero text displayed until answered. Identify 5 spoken Thai travel phrases under a 10s timer.</div>
+          </div>
+          <button class="siam-btn btn-saffron" id="blind-start-btn">Start 5-Round Drill</button>
+        </div>
+
+        <div id="blind-arena" class="hidden">
+          <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:8px; font-size:0.88rem;">
+            <span>Round: <span id="blind-prog">1 / 5</span></span>
+            <span>⏱️ <span id="blind-timer" style="color:var(--saffron);">10</span>s</span>
+            <span>Combo: <span id="blind-combo" style="color:var(--gold-bright);">x1</span></span>
+          </div>
+          <div class="blind-box">
+            <div style="font-size:0.74rem; letter-spacing:2px; color:var(--gold-bright); font-weight:700;">CLASSIFIED AUDIO // NO TEXT</div>
+            <button class="siam-btn btn-gold" id="blind-replay-btn" style="margin-top:10px;">🔊 Replay Spoken Thai</button>
+            <div id="blind-redacted" class="redacted">██████████ [TEXT REDACTED] ██████████</div>
+            <div id="blind-reveal" class="hidden" style="margin-top:10px;">
+              <div id="blind-rev-th" class="thai-text" style="font-size:1.3rem; font-weight:700; color:var(--gold-bright);"></div>
+              <div id="blind-rev-phon" class="phonetic-text" style="font-size:0.8rem; color:#CBD5E1; font-family:monospace;"></div>
+            </div>
+          </div>
+          <div id="blind-choices" class="grid-2"></div>
+        </div>
+      </div>
+
+      <!-- Mode B: 3-Speed Progressive Shadowing Combo -->
+      <div id="drill-shadow" class="temple-panel hidden" style="padding:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <div>
+            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎙️ 3-Speed Progressive Shadowing Combo</strong>
+            <span id="sh-best" style="margin-left:8px; background:rgba(212,175,55,0.2); border:1px solid var(--gold); color:var(--gold-bright); padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Max Combo: 0</span>
+            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">Cycles each phrase through 0.75x → 1.0x → 1.2x to lock in natural Bangkok cadence.</div>
+          </div>
+          <button class="siam-btn btn-outline" id="sh-new-set">🎲 New 5-Phrase Set</button>
+        </div>
+
+        <div class="cream-card" style="padding:16px; text-align:center; margin-bottom:12px;">
+          <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:8px;">
+            <span id="sh-prog">Phrase: 1 / 5</span>
+            <span id="sh-speed-tag" style="background:#0F172A; color:var(--gold-bright); padding:2px 10px; border-radius:99px;">0.75x → 1.0x → 1.2x</span>
+          </div>
+          <div id="sh-cadence" style="display:inline-block; background:var(--saffron); color:#FFF; padding:4px 12px; border-radius:99px; font-size:0.82rem; font-weight:700; margin-bottom:10px;">Ready for Shadowing Cadence</div>
+          <div id="sh-th" class="thai-text" style="font-size:1.5rem; font-weight:700;"></div>
+          <div id="sh-phon" class="phonetic-text" style="font-size:0.84rem; color:#9A3412; font-family:monospace; margin-top:2px;"></div>
+          <div id="sh-en" style="font-size:0.95rem; font-weight:700; color:#0F766E; margin-top:6px;"></div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+          <button class="siam-btn btn-gold" id="sh-run-btn">🔊 Run 3-Speed Cycle (0.75x→1.0x→1.2x)</button>
+          <button class="siam-btn btn-jade" id="sh-done-btn">✅ Completed Aloud (+20 XP)</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <button class="nav-tab active" data-tab="hq"><span class="tab-ico">🪷</span>HQ</button>
+    <button class="nav-tab" data-tab="phrases"><span class="tab-ico">🍜</span>Phrases</button>
+    <button class="nav-tab" data-tab="script"><span class="tab-ico">ก</span>Script</button>
+    <button class="nav-tab" data-tab="scenarios"><span class="tab-ico">🛺</span>Scenarios</button>
+    <button class="nav-tab" data-tab="drills"><span class="tab-ico">⚡</span>Drills</button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast-box"></div>
+
+  <!-- Backup / Restore Modal -->
+  <div id="backup-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong class="royal-font" style="color:var(--gold-bright); font-size:1.05rem;">💾 LOCAL SAVE &amp; BACKUP</strong>
+        <button class="siam-btn btn-outline" id="bk-close" style="padding:4px 10px; font-size:0.78rem;">✕</button>
+      </div>
+      <p style="font-size:0.82rem; color:#CBD5E1; margin:0 0 10px; line-height:1.45;">
+        Progress auto-saves locally on this device (<code>siam_thai_agent_v1</code>). Copy your Save Code or download a <code>.json</code> file to transfer between devices.
+      </p>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <button class="siam-btn btn-gold" id="bk-copy" style="font-size:0.8rem;">📋 Copy Save Code</button>
+        <button class="siam-btn btn-jade" id="bk-download" style="font-size:0.8rem;">⬇️ Download .json</button>
+      </div>
+      <label style="display:block; font-size:0.78rem; color:var(--gold-bright); font-weight:700; margin-bottom:4px;">Save Code (Base64 / JSON):</label>
+      <textarea id="bk-code" class="code-area" placeholder="Paste your backup code here to restore..."></textarea>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center;">
+        <button class="siam-btn btn-saffron" id="bk-restore" style="font-size:0.8rem;">♻️ Restore from Code</button>
+        <label class="siam-btn btn-outline" style="font-size:0.8rem; cursor:pointer;">
+          ⬆️ Upload .json
+          <input type="file" id="bk-upload" accept=".json,application/json" style="display:none;" />
+        </label>
+      </div>
+      <div id="bk-msg" style="margin-top:8px; font-size:0.8rem; color:#6EE7B7; font-weight:700;"></div>
+    </div>
+  </div>
+
+  <!-- Reset Confirm Modal -->
+  <div id="reset-modal" class="modal-overlay">
+    <div class="modal-card" style="max-width:380px;">
+      <h3 style="margin:0 0 8px; color:var(--gold-bright);">⚠️ Reset All Local Progress?</h3>
+      <p style="margin:0 0 14px; font-size:0.86rem; color:#CBD5E1; line-height:1.45;">This clears your XP, Lotus Radar stats, mastered phrases, consonants, and high scores on this device.</p>
+      <div style="display:flex; gap:8px; justify-content:flex-end;">
+        <button class="siam-btn btn-outline" id="rst-cancel">Cancel</button>
+        <button class="siam-btn btn-saffron" id="rst-confirm">Confirm Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // =========================================================================
+    // 1. STATE & LOCALSTORAGE PERSISTENCE (siam_thai_agent_v1)
+    // =========================================================================
+    const STORAGE_KEY = 'siam_thai_agent_v1';
+    const DEFAULT_STATE = {
+      xp: 0,
+      streak: 0,
+      masteredPhrases: [],
+      masteredConsonants: [],
+      blitzBest: 0,
+      blindBest: 0,
+      shadowMaxCombo: 0,
+      scenarioClears: {},
+      prefs: {
+        engine: 'auto',
+        speed: 1.0,
+        sfx: true,
+        gender: 'male', // 'male' (ครับ) | 'female' (คะ/ค่ะ)
+        hidePhonetics: false
+      },
+      stats: {
+        food: 25,
+        bargain: 20,
+        transit: 20,
+        seven: 25,
+        script: 20,
+        blind: 20
+      }
+    };
+
+    function deepMergeState(saved) {
+      const base = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      if (!saved || typeof saved !== 'object') return base;
+      return {
+        ...base,
+        ...saved,
+        masteredPhrases: Array.isArray(saved.masteredPhrases) ? saved.masteredPhrases : [],
+        masteredConsonants: Array.isArray(saved.masteredConsonants) ? saved.masteredConsonants : [],
+        scenarioClears: (saved.scenarioClears && typeof saved.scenarioClears === 'object') ? saved.scenarioClears : {},
+        prefs: { ...base.prefs, ...(saved.prefs || {}) },
+        stats: { ...base.stats, ...(saved.stats || {}) }
+      };
+    }
+
+    let state = (() => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? deepMergeState(JSON.parse(raw)) : deepMergeState(null);
+      } catch (e) {
+        return deepMergeState(null);
+      }
+    })();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+      updateHQ();
+    }
+
+    function addXP(pts, statKey, delta) {
+      state.xp += pts;
+      state.streak += 1;
+      if (statKey && state.stats[statKey] !== undefined) {
+        state.stats[statKey] = Math.min(100, state.stats[statKey] + (delta || 5));
+      }
+      saveState();
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { el.style.display = 'none'; }, 2400);
+    }
+
+    // Dynamic Polite Particle Resolver:
+    // {P} = statement particle (ครับ / ค่ะ), {PQ} = question particle (ครับ / คะ)
+    // {p} = phonetic statement (khráp / khâ), {pq} = phonetic question (khráp / khá)
+    function resolveThai(str) {
+      if (!str) return '';
+      const isMale = state.prefs.gender !== 'female';
+      return str
+        .replace(/\{PQ\}/g, isMale ? 'ครับ' : 'คะ')
+        .replace(/\{P\}/g, isMale ? 'ครับ' : 'ค่ะ')
+        .replace(/\{pq\}/g, isMale ? 'khráp' : 'khá')
+        .replace(/\{p\}/g, isMale ? 'khráp' : 'khâ');
+    }
+
+    // =========================================================================
+    // 2. 3-LAYER THAI AUDIO ENGINE (SiamAudioEngine)
+    // =========================================================================
+    window.__siamUtterances = [];
+    const SiamAudioEngine = (() => {
+      const audioEl = document.getElementById('th-tts-player');
+      let audioCtx = null;
+      let unlocked = false;
+      let thVoices = [];
+      let watchdog = null;
+      let tokenCounter = 0;
+
+      function getCtx() {
+        if (!audioCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) audioCtx = new AC();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function unlock() {
+        if (unlocked) return;
+        unlocked = true;
+        getCtx();
+        try { audioEl.muted = false; audioEl.volume = 1.0; } catch (e) {}
+      }
+      ['pointerdown', 'click', 'touchstart'].forEach(ev => window.addEventListener(ev, unlock, { once: true, passive: true }));
+
+      function loadVoices() {
+        if (!('speechSynthesis' in window)) return;
+        const all = window.speechSynthesis.getVoices() || [];
+        thVoices = all.filter(v => v.lang && v.lang.toLowerCase().startsWith('th'));
+      }
+      if ('speechSynthesis' in window) {
+        loadVoices();
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+
+      function setStatus(txt, playing) {
+        const el = document.getElementById('audio-status-txt');
+        const eq = document.getElementById('eq-bars');
+        if (el) el.textContent = txt;
+        if (eq) eq.classList.toggle('playing', !!playing);
+      }
+
+      function stopAll() {
+        tokenCounter++;
+        clearTimeout(watchdog);
+        try { audioEl.pause(); audioEl.removeAttribute('src'); audioEl.load(); } catch (e) {}
+        if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
+        setStatus('Ready', false);
+      }
+
+      // Layer 3: Authentic Thai Cultural SFX (Ranat Ek xylophone, Ching cymbal, Temple Gong)
+      function playSFX(type) {
+        if (!state.prefs.sfx) return;
+        const ctx = getCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        try {
+          if (type === 'ranat') {
+            // Warm wooden Ranat Ek tap
+            const osc = ctx.createOscillator();
+            const g = ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(587.33, now);
+            osc.frequency.exponentialRampToValueAtTime(523.25, now + 0.08);
+            g.gain.setValueAtTime(0.16, now);
+            g.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+            osc.connect(g).connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.11);
+          } else if (type === 'ching') {
+            // Crisp bronze Ching chime
+            [1760, 2637].forEach((freq, i) => {
+              const osc = ctx.createOscillator();
+              const g = ctx.createGain();
+              osc.type = 'sine';
+              osc.frequency.setValueAtTime(freq, now);
+              g.gain.setValueAtTime(i === 0 ? 0.08 : 0.05, now);
+              g.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+              osc.connect(g).connect(ctx.destination);
+              osc.start(now); osc.stop(now + 0.26);
+            });
+          } else if (type === 'gong') {
+            // Soft temple gong on scenario clear / victory
+            [196, 293.66, 392].forEach((freq, i) => {
+              const osc = ctx.createOscillator();
+              const g = ctx.createGain();
+              osc.type = 'sine';
+              osc.frequency.setValueAtTime(freq, now + i * 0.04);
+              g.gain.setValueAtTime(0.14 / (i + 1), now + i * 0.04);
+              g.gain.exponentialRampToValueAtTime(0.001, now + 0.75);
+              osc.connect(g).connect(ctx.destination);
+              osc.start(now + i * 0.04); osc.stop(now + 0.78);
+            });
+          } else if (type === 'wrong') {
+            const osc = ctx.createOscillator();
+            const g = ctx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(165, now);
+            osc.frequency.linearRampToValueAtTime(115, now + 0.2);
+            g.gain.setValueAtTime(0.13, now);
+            g.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+            osc.connect(g).connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.23);
+          } else if (type === 'tick') {
+            const osc = ctx.createOscillator();
+            const g = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(920, now);
+            g.gain.setValueAtTime(0.07, now);
+            g.gain.exponentialRampToValueAtTime(0.001, now + 0.04);
+            osc.connect(g).connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.045);
+          }
+        } catch (e) {}
+      }
+
+      // Clean natural spoken Thai contractions for clearer TTS
+      function cleanThaiForTTS(raw) {
+        return resolveThai(raw)
+          .replace(/\.\.\./g, ' ')
+          .replace(/นึง/g, 'หนึ่ง')
+          .replace(/เวฟ/g, 'อุ่นเวฟ')
+          .replace(/เช็คบิล/g, 'เช็กบิล')
+          .trim();
+      }
+
+      function speakOnline(text, rate, tok, onEnd, onFail) {
+        const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=th&q=${encodeURIComponent(text)}`;
+        let started = false;
+        clearTimeout(watchdog);
+
+        audioEl.onplaying = () => {
+          if (tok !== tokenCounter) return;
+          started = true;
+          clearTimeout(watchdog);
+          setStatus('Online Native', true);
+        };
+        audioEl.onended = () => {
+          if (tok !== tokenCounter) return;
+          clearTimeout(watchdog);
+          setStatus('Ready', false);
+          if (onEnd) onEnd();
+        };
+        audioEl.onerror = () => {
+          if (tok !== tokenCounter || started) return;
+          clearTimeout(watchdog);
+          onFail();
+        };
+
+        watchdog = setTimeout(() => {
+          if (tok !== tokenCounter || started) return;
+          try { audioEl.pause(); } catch (e) {}
+          onFail();
+        }, 1800);
+
+        try {
+          audioEl.src = url;
+          audioEl.playbackRate = rate;
+          const p = audioEl.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(() => {
+              if (tok !== tokenCounter || started) return;
+              clearTimeout(watchdog);
+              onFail();
+            });
+          }
+        } catch (e) {
+          clearTimeout(watchdog);
+          onFail();
+        }
+      }
+
+      function speakWebSpeech(text, rate, tok, onEnd, onFail) {
+        if (!('speechSynthesis' in window)) { onFail(); return; }
+        const synth = window.speechSynthesis;
+        const needCancel = synth.speaking || synth.pending;
+        if (needCancel) { try { synth.cancel(); } catch (e) {} }
+
+        setTimeout(() => {
+          if (tok !== tokenCounter) return;
+          try { synth.resume(); } catch (e) {}
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = 'th-TH';
+          u.rate = rate;
+          if (thVoices.length > 0) u.voice = thVoices[0];
+          window.__siamUtterances.push(u);
+          if (window.__siamUtterances.length > 8) window.__siamUtterances.shift();
+
+          let started = false;
+          clearTimeout(watchdog);
+          u.onstart = () => {
+            if (tok !== tokenCounter) return;
+            started = true;
+            clearTimeout(watchdog);
+            setStatus('System TTS', true);
+          };
+          u.onend = () => {
+            if (tok !== tokenCounter) return;
+            clearTimeout(watchdog);
+            setStatus('Ready', false);
+            if (onEnd) onEnd();
+          };
+          u.onerror = () => {
+            if (tok !== tokenCounter) return;
+            clearTimeout(watchdog);
+            onFail();
+          };
+          watchdog = setTimeout(() => {
+            if (tok !== tokenCounter || started) return;
+            onFail();
+          }, 1800);
+
+          try { synth.speak(u); } catch (e) { clearTimeout(watchdog); onFail(); }
+        }, needCancel ? 50 : 10);
+      }
+
+      function speak(rawText, opts = {}) {
+        unlock();
+        const text = cleanThaiForTTS(rawText);
+        if (!text) return;
+        stopAll();
+        const tok = ++tokenCounter;
+        const rate = opts.rate || state.prefs.speed || 1.0;
+        const onEnd = opts.onEnd || null;
+        const failAll = () => {
+          if (tok !== tokenCounter) return;
+          setStatus('Check Volume', false);
+          if (onEnd) setTimeout(onEnd, 700);
+        };
+
+        if (state.prefs.engine === 'webspeech') {
+          speakWebSpeech(text, rate, tok, onEnd, () => speakOnline(text, rate, tok, onEnd, failAll));
+        } else if (state.prefs.engine === 'online') {
+          speakOnline(text, rate, tok, onEnd, () => speakWebSpeech(text, rate, tok, onEnd, failAll));
+        } else {
+          speakOnline(text, rate, tok, onEnd, () => speakWebSpeech(text, rate, tok, onEnd, failAll));
+        }
+      }
+
+      return { speak, stopAll, playSFX };
+    })();
+
+    // =========================================================================
+    // 3. DATA: 32 MODERN SPOKEN THAI PHRASES + SLOT FRAMES
+    // =========================================================================
+    const CATEGORIES = [
+      { id: 'all', label: 'All (32)' },
+      { id: 'survival', label: '🙏 Survival' },
+      { id: 'food', label: '🍜 Street Food & Cafe' },
+      { id: 'shop', label: '🏪 7-Eleven & Shop' },
+      { id: 'transit', label: '🛺 Transit' },
+      { id: 'social', label: '🏨 Hotel & Social' }
+    ];
+
+    const PHRASES = [
+      // Survival (6)
+      { id: 'p1', cat: 'survival', th: 'สวัสดี{P}', phon: 'sà-wàt-dii {p}', en: 'Hello / Hi', note: 'Universal polite greeting anytime of day.' },
+      { id: 'p2', cat: 'survival', th: 'ขอบคุณ{P}', phon: 'khɔ̀ɔp-khun {p}', en: 'Thank you', note: 'Add มาก (mâak) before the particle for "thank you very much".' },
+      { id: 'p3', cat: 'survival', th: 'ขอโทษ{P}', phon: 'khɔ̌ɔ-thôot {p}', en: 'Excuse me / Sorry', note: 'Use to get past someone in a crowd or politely get attention.' },
+      { id: 'p4', cat: 'survival', th: 'ไม่เป็นไร{P}', phon: 'mâi pen rai {p}', en: 'No problem / It’s fine', note: 'The ultimate Thai phrase for "you’re welcome" or "never mind".' },
+      { id: 'p5', cat: 'survival', th: 'เอาอันนี้{P}', phon: 'ao an-níi {p}', en: 'I’ll take this one', note: 'Point at street food or market items and say this—100% natural.' },
+      { id: 'p6', cat: 'survival', th: 'พูดไทยได้นิดหน่อย{P}', phon: 'phûut thai dâi nít-nɔ̀i {p}', en: 'I speak a little Thai', note: 'Instantly wins smiles from locals and slows down their speech.' },
+
+      // Street Food & Cafes (8)
+      { id: 'p7', cat: 'food', th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', en: 'Not spicy, please', note: 'Softening with นะ (ná) sounds warm and local.' },
+      { id: 'p8', cat: 'food', th: 'เผ็ดนิดหน่อย{P}', phon: 'phèt nít-nɔ̀i {p}', en: 'A little spicy', note: 'Still has a kick in Thailand—great for Pad Kra Pao or Som Tum.' },
+      { id: 'p9', cat: 'food', th: 'ไม่ใส่ผักชีนะ{P}', phon: 'mâi sài phàk-chii ná {p}', en: 'No cilantro, please', note: 'Swap ผักชี for ถั่ว (peanuts) or น้ำตาล (sugar) anytime.' },
+      { id: 'p10', cat: 'food', th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', en: 'Less sweet', note: 'Essential at Thai tea & coffee stalls (default is very sweet!).' },
+      { id: 'p11', cat: 'food', th: 'เอาแก้วนึง{P}', phon: 'ao kɛ̂ɛo nʉng {p}', en: 'One cup, please', note: 'Spoken Thai shortens หนึ่ง (one) to นึง (nʉng).' },
+      { id: 'p12', cat: 'food', th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', en: 'Check / Bill please', note: 'Far more common in daily life than textbook เก็บเงิน.' },
+      { id: 'p13', cat: 'food', th: 'อร่อยมากเลย{P}', phon: 'à-rɔ̀i mâak ləəi {p}', en: 'So delicious!', note: 'Adding เลย (ləəi) makes your compliment sound genuinely Thai.' },
+      { id: 'p14', cat: 'food', th: 'ขอน้ำเปล่าขวดนึง{P}', phon: 'khɔ̌ɔ nám-plào khùat nʉng {p}', en: 'One bottle of water, please', note: 'น้ำเปล่า = plain water. Add น้ำแข็ง (nám-khɛ̌ng) for ice.' },
+
+      // 7-Eleven & Shopping (7)
+      { id: 'p15', cat: 'shop', th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', en: 'No bag, thanks', note: '7-Eleven staff always ask if you want a bag—say this cleanly.' },
+      { id: 'p16', cat: 'shop', th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', en: 'Microwave it too, please', note: 'Short for microwave—used for 7-Eleven toasties & ready meals.' },
+      { id: 'p17', cat: 'shop', th: 'สแกนจ่ายได้ไหม{PQ}', phon: 'sà-kɛɛn jài dâi mǎi {pq}', en: 'Can I pay by QR scan?', note: 'PromptPay QR is everywhere in Thailand, even tiny stalls.' },
+      { id: 'p18', cat: 'shop', th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', en: 'Just looking', note: 'Polite, friendly way to browse night markets without pressure.' },
+      { id: 'p19', cat: 'shop', th: 'เท่าไหร่{PQ}', phon: 'thâo-rài {pq}', en: 'How much is it?', note: 'Short, punchy, and used everywhere from markets to taxis.' },
+      { id: 'p20', cat: 'shop', th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', en: 'Can you lower the price a bit?', note: 'Always smile when bargaining at night markets!' },
+      { id: 'p21', cat: 'shop', th: 'รับบัตรไหม{PQ}', phon: 'ráp bàt mǎi {pq}', en: 'Do you take card?', note: 'Super quick way to check before ordering at cafes or shops.' },
+
+      // Transit (5)
+      { id: 'p22', cat: 'transit', th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', en: 'Turn on the meter, please', note: 'Say calmly right as you get into a Bangkok street taxi.' },
+      { id: 'p23', cat: 'transit', th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', en: 'You can stop right here', note: 'Natural way to tell Grab or taxi drivers where to pull over.' },
+      { id: 'p24', cat: 'transit', th: 'ไปสถานีรถไฟฟ้า{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa {p}', en: 'Go to the BTS/MRT station', note: 'Replace the destination with your hotel or mall name.' },
+      { id: 'p25', cat: 'transit', th: 'ตรงไปเรื่อยๆ {P}', phon: 'trong pai rʉ̂ai-rʉ̂ai {p}', en: 'Keep going straight', note: 'Handy for tuk-tuks and local songthaews.' },
+      { id: 'p26', cat: 'transit', th: 'ใกล้ถึงหรือยัง{PQ}', phon: 'klâi thʉ̌ng rʉ̌ʉ yang {pq}', en: 'Are we almost there?', note: 'Great for checking progress on longer rides.' },
+
+      // Hotel & Social (6)
+      { id: 'p27', cat: 'social', th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', en: 'Can I leave my luggage?', note: 'Useful before check-in or after check-out at hotels.' },
+      { id: 'p28', cat: 'social', th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', en: 'Where is the restroom?', note: 'Clear, direct, and understood everywhere.' },
+      { id: 'p29', cat: 'social', th: 'ช่วยถ่ายรูปให้หน่อยได้ไหม{PQ}', phon: 'chûai thài-rûup hâi nɔ̀i dâi mǎi {pq}', en: 'Could you take a photo for me?', note: 'Polite everyday phrasing when asking strangers for a pic.' },
+      { id: 'p30', cat: 'social', th: 'มีไวไฟไหม{PQ}', phon: 'mii wai-fai mǎi {pq}', en: 'Do you have Wi-Fi?', note: 'Used constantly in Bangkok & Chiang Mai cafes.' },
+      { id: 'p31', cat: 'social', th: 'เช็คอิน{P}', phon: 'chék-in {p}', en: 'Checking in', note: 'Walk up to the front desk with your passport and say this.' },
+      { id: 'p32', cat: 'social', th: 'เจอกันนะ{P}', phon: 'jəə kan ná {p}', en: 'See you later!', note: 'Warm, casual goodbye with new friends or cafe regulars.' }
+    ];
+
+    const SLOT_FRAMES = [
+      {
+        label: 'Order: เอา [X] {P}',
+        buildTh: s => `เอา${s.th} {P}`,
+        buildPhon: s => `ao ${s.phon} {p}`,
+        buildEn: s => `I’ll have ${s.en}, please.`,
+        slots: [
+          { th: 'ชาไทยหวานน้อย', phon: 'chaa-thai wǎan nɔ́i', en: 'Thai iced tea, less sweet' },
+          { th: 'ผัดกะเพราไม่เผ็ด', phon: 'phàt kà-phrao mâi phèt', en: 'Pad Kra Pao, not spicy' },
+          { th: 'ข้าวซอยไก่', phon: 'khâo-sɔɔi kài', en: 'Chicken Khao Soi' },
+          { th: 'อเมริกาโน่เย็นไม่หวาน', phon: 'à-mee-rí-kaa-nôo yen mâi wǎan', en: 'Iced Americano, unsweetened' }
+        ]
+      },
+      {
+        label: 'Transit: ไป [PLACE] {P}',
+        buildTh: s => `ไป${s.th} {P}`,
+        buildPhon: s => `pai ${s.phon} {p}`,
+        buildEn: s => `Go to ${s.en}, please.`,
+        slots: [
+          { th: 'สนามบิน', phon: 'sà-nǎam-bin', en: 'the airport' },
+          { th: 'สยามพารากอน', phon: 'sà-yǎam phaa-raa-kɔ̂n', en: 'Siam Paragon' },
+          { th: 'นิมมาน', phon: 'nim-maan', en: 'Nimman (Chiang Mai)' },
+          { th: 'ตลาดกลางคืน', phon: 'tà-làat klaang-khʉʉn', en: 'the night market' }
+        ]
+      },
+      {
+        label: 'No [ITEM]: ไม่ใส่ [X] นะ{P}',
+        buildTh: s => `ไม่ใส่${s.th}นะ{P}`,
+        buildPhon: s => `mâi sài ${s.phon} ná {p}`,
+        buildEn: s => `No ${s.en}, please.`,
+        slots: [
+          { th: 'ผักชี', phon: 'phàk-chii', en: 'cilantro' },
+          { th: 'พริก', phon: 'phrík', en: 'chili' },
+          { th: 'น้ำตาล', phon: 'nám-taan', en: 'sugar' },
+          { th: 'ถั่ว', phon: 'thùa', en: 'peanuts' }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. DATA: 5 TONES, 44 CONSONANTS BY CLASS, VOWELS & NUMERALS
+    // =========================================================================
+    const TONES = [
+      { name: 'Mid (สามัญ)', desc: 'Flat, relaxed mid pitch', ex: 'คา', phon: 'khaa', en: 'stuck / thatch grass', path: 'M10,30 L90,30' },
+      { name: 'Low (เอก)', desc: 'Low, steady, drops slightly', ex: 'ข่า', phon: 'khàa', en: 'galangal (herb)', path: 'M10,36 Q50,44 90,46' },
+      { name: 'Falling (โท)', desc: 'Rises high then drops sharply', ex: 'ค่า', phon: 'khâa', en: 'value / fee', path: 'M10,24 Q45,6 90,48' },
+      { name: 'High (ตรี)', desc: 'High pitch, edges upward', ex: 'ค้า', phon: 'kháa', en: 'to trade / sell', path: 'M10,22 Q55,14 90,8' },
+      { name: 'Rising (จัตวา)', desc: 'Dips low then rises up', ex: 'ขา', phon: 'khǎa', en: 'leg', path: 'M10,36 Q45,50 90,10' }
+    ];
+
+    const MINIMAL_PAIRS = [
+      { title: 'Classic 5-Tone Set (khaa)', items: [
+        { th: 'คา', phon: 'khaa (Mid)', en: 'stuck' },
+        { th: 'ข่า', phon: 'khàa (Low)', en: 'galangal' },
+        { th: 'ค่า', phon: 'khâa (Fall)', en: 'price/fee' },
+        { th: 'ค้า', phon: 'kháa (High)', en: 'trade' },
+        { th: 'ขา', phon: 'khǎa (Rise)', en: 'leg' }
+      ]},
+      { title: 'Travel Survival: Come / Horse / Dog', items: [
+        { th: 'มา', phon: 'maa (Mid)', en: 'come' },
+        { th: 'ม้า', phon: 'máa (High)', en: 'horse' },
+        { th: 'หมา', phon: 'mǎa (Rise)', en: 'dog' }
+      ]},
+      { title: 'Directions: Near vs Far!', items: [
+        { th: 'ใกล้', phon: 'klâi (Fall)', en: 'near / close' },
+        { th: 'ไกล', phon: 'klai (Mid)', en: 'far away' }
+      ]},
+      { title: 'Shopping: Tiger / Shirt / Mat', items: [
+        { th: 'เสือ', phon: 'sʉ̌a (Rise)', en: 'tiger' },
+        { th: 'เสื้อ', phon: 'sʉ̂a (Fall)', en: 'shirt' },
+        { th: 'เสื่อ', phon: 'sʉ̀a (Low)', en: 'mat' }
+      ]}
+    ];
+
+    const CONSONANTS = [
+      // Mid Class (9)
+      { c: 'ก', name: 'ก ไก่ (ko kai)', s: 'k', cls: 'mid', word: 'ไก่', en: 'chicken' },
+      { c: 'จ', name: 'จ จาน (cho chan)', s: 'j', cls: 'mid', word: 'จาน', en: 'plate' },
+      { c: 'ฎ', name: 'ฎ ชฎา (do cha-da)', s: 'd', cls: 'mid', word: 'ชฎา', en: 'headdress' },
+      { c: 'ฏ', name: 'ฏ ปฏัก (to pa-tak)', s: 't', cls: 'mid', word: 'ปฏัก', en: 'goad' },
+      { c: 'ด', name: 'ด เด็ก (do dek)', s: 'd', cls: 'mid', word: 'เด็ก', en: 'child' },
+      { c: 'ต', name: 'ต เต่า (to tao)', s: 't', cls: 'mid', word: 'เต่า', en: 'turtle' },
+      { c: 'บ', name: 'บ ใบไม้ (bo bai-mai)', s: 'b', cls: 'mid', word: 'ใบไม้', en: 'leaf' },
+      { c: 'ป', name: 'ป ปลา (po pla)', s: 'p', cls: 'mid', word: 'ปลา', en: 'fish' },
+      { c: 'อ', name: 'อ อ่าง (o ang)', s: 'silent/ɔ', cls: 'mid', word: 'อ่าง', en: 'basin' },
+      // High Class (11)
+      { c: 'ข', name: 'ข ไข่ (kho khai)', s: 'kh', cls: 'high', word: 'ไข่', en: 'egg' },
+      { c: 'ฃ', name: 'ฃ ขวด (kho khuat)', s: 'kh', cls: 'high', word: 'ขวด', en: 'bottle (obsolete)' },
+      { c: 'ฉ', name: 'ฉ ฉิ่ง (cho ching)', s: 'ch', cls: 'high', word: 'ฉิ่ง', en: 'cymbal' },
+      { c: 'ฐ', name: 'ฐ ฐาน (tho than)', s: 'th', cls: 'high', word: 'ฐาน', en: 'pedestal' },
+      { c: 'ถ', name: 'ถ ถุง (tho thung)', s: 'th', cls: 'high', word: 'ถุง', en: 'bag' },
+      { c: 'ผ', name: 'ผ ผึ้ง (pho phueng)', s: 'ph', cls: 'high', word: 'ผึ้ง', en: 'bee' },
+      { c: 'ฝ', name: 'ฝ ฝา (fo fa)', s: 'f', cls: 'high', word: 'ฝา', en: 'lid' },
+      { c: 'ศ', name: 'ศ ศาลา (so sala)', s: 's', cls: 'high', word: 'ศาลา', en: 'pavilion' },
+      { c: 'ษ', name: 'ษ ฤาษี (so rue-si)', s: 's', cls: 'high', word: 'ฤาษี', en: 'hermit' },
+      { c: 'ส', name: 'ส เสือ (so suea)', s: 's', cls: 'high', word: 'เสือ', en: 'tiger' },
+      { c: 'ห', name: 'ห หีบ (ho hip)', s: 'h', cls: 'high', word: 'หีบ', en: 'chest/box' },
+      // Low Class (24)
+      { c: 'ค', name: 'ค ควาย (kho khwai)', s: 'kh', cls: 'low', word: 'ควาย', en: 'buffalo' },
+      { c: 'ฅ', name: 'ฅ คน (kho khon)', s: 'kh', cls: 'low', word: 'คน', en: 'person (obsolete)' },
+      { c: 'ฆ', name: 'ฆ ระฆัง (kho ra-khang)', s: 'kh', cls: 'low', word: 'ระฆัง', en: 'temple bell' },
+      { c: 'ง', name: 'ง งู (ngo ngu)', s: 'ng', cls: 'low', word: 'งู', en: 'snake' },
+      { c: 'ช', name: 'ช ช้าง (cho chang)', s: 'ch', cls: 'low', word: 'ช้าง', en: 'elephant' },
+      { c: 'ซ', name: 'ซ โซ่ (so so)', s: 's', cls: 'low', word: 'โซ่', en: 'chain' },
+      { c: 'ฌ', name: 'ฌ เฌอ (cho choe)', s: 'ch', cls: 'low', word: 'เฌอ', en: 'tree' },
+      { c: 'ญ', name: 'ญ หญิง (yo ying)', s: 'y', cls: 'low', word: 'หญิง', en: 'woman' },
+      { c: 'ฑ', name: 'ฑ มณโฑ (tho montho)', s: 'th', cls: 'low', word: 'มณโฑ', en: 'Montho' },
+      { c: 'ฒ', name: 'ฒ ผู้เฒ่า (tho phu-thao)', s: 'th', cls: 'low', word: 'ผู้เฒ่า', en: 'elder' },
+      { c: 'ณ', name: 'ณ เณร (no nen)', s: 'n', cls: 'low', word: 'เณร', en: 'novice monk' },
+      { c: 'ท', name: 'ท ทหาร (tho thahan)', s: 'th', cls: 'low', word: 'ทหาร', en: 'soldier' },
+      { c: 'ธ', name: 'ธ ธง (tho thong)', s: 'th', cls: 'low', word: 'ธง', en: 'flag' },
+      { c: 'น', name: 'น หนู (no nu)', s: 'n', cls: 'low', word: 'หนู', en: 'mouse' },
+      { c: 'พ', name: 'พ พาน (pho phan)', s: 'ph', cls: 'low', word: 'พาน', en: 'tray' },
+      { c: 'ฟ', name: 'ฟ ฟัน (fo fan)', s: 'f', cls: 'low', word: 'ฟัน', en: 'tooth' },
+      { c: 'ภ', name: 'ภ สำเภา (pho sam-phao)', s: 'ph', cls: 'low', word: 'สำเภา', en: 'junk boat' },
+      { c: 'ม', name: 'ม ม้า (mo ma)', s: 'm', cls: 'low', word: 'ม้า', en: 'horse' },
+      { c: 'ย', name: 'ย ยักษ์ (yo yak)', s: 'y', cls: 'low', word: 'ยักษ์', en: 'giant' },
+      { c: 'ร', name: 'ร เรือ (ro ruea)', s: 'r', cls: 'low', word: 'เรือ', en: 'boat' },
+      { c: 'ล', name: 'ล ลิง (lo ling)', s: 'l', cls: 'low', word: 'ลิง', en: 'monkey' },
+      { c: 'ว', name: 'ว แหวน (wo waen)', s: 'w', cls: 'low', word: 'แหวน', en: 'ring' },
+      { c: 'ฬ', name: 'ฬ จุฬา (lo chu-la)', s: 'l', cls: 'low', word: 'จุฬา', en: 'kite' },
+      { c: 'ฮ', name: 'ฮ นกฮูก (ho nok-huk)', s: 'h', cls: 'low', word: 'นกฮูก', en: 'owl' }
+    ];
+
+    const VOWELS = [
+      { v: '–ะ', s: 'a (short)', speak: 'กะ' },
+      { v: '–า', s: 'aa (long)', speak: 'กา' },
+      { v: '–ิ', s: 'i (short)', speak: 'กิ' },
+      { v: '–ี', s: 'ii (long)', speak: 'กี' },
+      { v: '–ุ', s: 'u (short)', speak: 'กุ' },
+      { v: '–ู', s: 'uu (long)', speak: 'กู' },
+      { v: 'เ–', s: 'ee (long)', speak: 'เก' },
+      { v: 'แ–', s: 'ɛɛ (long)', speak: 'แก' },
+      { v: 'โ–', s: 'oo (long)', speak: 'โก' },
+      { v: 'ไ–', s: 'ai', speak: 'ไก' }
+    ];
+
+    const NUMERALS = [
+      { d: '๐', n: '0', th: 'ศูนย์', phon: 'sǔun' },
+      { d: '๑', n: '1', th: 'หนึ่ง', phon: 'nʉ̀ng' },
+      { d: '๒', n: '2', th: 'สอง', phon: 'sɔ̌ɔng' },
+      { d: '๓', n: '3', th: 'สาม', phon: 'sǎam' },
+      { d: '๔', n: '4', th: 'สี่', phon: 'sìi' },
+      { d: '๕', n: '5', th: 'ห้า', phon: 'hâa' },
+      { d: '๖', n: '6', th: 'หก', phon: 'hòk' },
+      { d: '๗', n: '7', th: 'เจ็ด', phon: 'jèt' },
+      { d: '๘', n: '8', th: 'แปด', phon: 'pɛ̀ɛt' },
+      { d: '๙', n: '9', th: 'เก้า', phon: 'kâo' },
+      { d: '๑๐', n: '10', th: 'สิบ', phon: 'sìp' },
+      { d: '๑๐๐', n: '100', th: 'ร้อย', phon: 'rɔ́ɔi' }
+    ];
+
+    // =========================================================================
+    // 5. DATA: 5 REAL-WORLD TRAVEL SCENARIOS
+    // =========================================================================
+    const SCENARIOS = [
+      {
+        id: 'seven',
+        loc: '🏪 7-ELEVEN // 01:30 AM',
+        title: '7-Eleven Midnight Run',
+        desc: 'Heat up a ham-cheese toastie, decline a plastic bag, and pay by QR.',
+        statKey: 'seven',
+        steps: [
+          {
+            role: '7-Eleven Cashier',
+            th: 'อันนี้เวฟไหมคะ',
+            phon: 'an-níi wéep mǎi khá',
+            en: 'Would you like this microwaved?',
+            choices: [
+              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: true, fb: 'Spot on! เวฟด้วย is exactly what locals say for toasties and bentos.' },
+              { th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', ok: false, fb: 'That means "not spicy"—the cashier is asking about microwaving!' },
+              { th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', ok: false, fb: 'Save that for your taxi driver!' }
+            ]
+          },
+          {
+            role: '7-Eleven Cashier',
+            th: 'รับถุงไหมคะ',
+            phon: 'ráp thǔng mǎi khá',
+            en: 'Do you want a bag?',
+            choices: [
+              { th: 'ไม่เอาถุง{P} สแกนจ่ายได้ไหม{PQ}', phon: 'mâi ao thǔng {p} sà-kɛɛn jài dâi mǎi {pq}', ok: true, fb: 'Smooth! Declining the bag and asking to QR scan in one breath.' },
+              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: false, fb: 'No bargaining at 7-Eleven!' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'streetfood',
+        loc: '🍜 YAOWARAT // STREET STALL',
+        title: 'Street Food Stall (Pad Kra Pao)',
+        desc: 'Order Pad Kra Pao, control the chili level, skip cilantro, and ask for the bill.',
+        statKey: 'food',
+        steps: [
+          {
+            role: 'Stall Auntie (ป้า)',
+            th: 'เอาอะไรดีลูก เผ็ดไหม',
+            phon: 'ao à-rai dii lûuk, phèt mǎi',
+            en: 'What would you like, dear? Spicy?',
+            choices: [
+              { th: 'เอาผัดกะเพราไก่ เผ็ดนิดหน่อย ไม่ใส่ผักชีนะ{P}', phon: 'ao phàt kà-phrao kài, phèt nít-nɔ̀i, mâi sài phàk-chii ná {p}', ok: true, fb: 'Pro-level street food order! Clear, polite, and natural.' },
+              { th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', ok: false, fb: 'You’re hungry—don’t just browse the wok!' }
+            ]
+          },
+          {
+            role: 'Stall Auntie (ป้า)',
+            th: 'อร่อยไหมจ๊ะ',
+            phon: 'à-rɔ̀i mǎi já',
+            en: 'Is it delicious?',
+            choices: [
+              { th: 'อร่อยมากเลย{P} เช็คบิลด้วย{P}', phon: 'à-rɔ̀i mâak ləəi {p} chék-bin dûai {p}', ok: true, fb: 'Auntie loves that! Complimenting + asking for the bill naturally.' },
+              { th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', ok: false, fb: 'No taxi meters at a food stall!' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'market',
+        loc: '🏮 CHIANG MAI // NIGHT BAZAAR',
+        title: 'Chiang Mai Night Market Bargaining',
+        desc: 'Ask the price, browse casually, and negotiate a friendly discount.',
+        statKey: 'bargain',
+        steps: [
+          {
+            role: 'Market Vendor',
+            th: 'ดูได้นะ สนใจอันไหนถามได้เลย',
+            phon: 'duu dâi ná, sǒn-jai an nǎi thǎam dâi ləəi',
+            en: 'Feel free to look! Ask if you’re interested in anything.',
+            choices: [
+              { th: 'อันนี้เท่าไหร่{PQ}', phon: 'an-níi thâo-rài {pq}', ok: true, fb: 'Direct and friendly—perfect for night markets.' },
+              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: false, fb: 'That asks to store luggage at a hotel.' }
+            ]
+          },
+          {
+            role: 'Market Vendor',
+            th: 'สามร้อยบาทจ้า',
+            phon: 'sǎam-rɔ́ɔi bàat jâa',
+            en: '300 Baht!',
+            choices: [
+              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: true, fb: 'Polite, smiling negotiation—works wonders in Chiang Mai!' },
+              { th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', ok: false, fb: 'Save "less sweet" for your Thai iced tea!' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'taxi',
+        loc: '🛺 BANGKOK // SUKHUMVIT',
+        title: 'Bangkok Taxi & Grab Drop-Off',
+        desc: 'Give your destination, request the meter, and signal where to stop.',
+        statKey: 'transit',
+        steps: [
+          {
+            role: 'Taxi Driver',
+            th: 'ไปไหนครับ',
+            phon: 'pai nǎi khráp',
+            en: 'Where are you heading?',
+            choices: [
+              { th: 'ไปสถานีรถไฟฟ้า เปิดมิเตอร์ด้วยนะ{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa, pə̀ət mí-tə̂ə dûai ná {p}', ok: true, fb: 'Clean and confident—destination + meter check in one line.' },
+              { th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', ok: false, fb: 'You haven’t even started the ride yet!' }
+            ]
+          },
+          {
+            role: 'Taxi Driver',
+            th: 'จอดตรงหน้านี้เลยไหม',
+            phon: 'jɔ̀ɔt trong nâa níi ləəi mǎi',
+            en: 'Should I stop right up ahead?',
+            choices: [
+              { th: 'จอดตรงนี้ได้เลย{P} ขอบคุณ{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p} khɔ̀ɔp-khun {p}', ok: true, fb: 'Perfect drop-off phrasing!' },
+              { th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', ok: false, fb: 'No plastic bags in a taxi!' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'cafe',
+        loc: '☕ NIMMAN // CAFE & HOTEL',
+        title: 'Specialty Cafe & Boutique Hotel',
+        desc: 'Order a less-sweet iced coffee and ask to leave your luggage before check-in.',
+        statKey: 'food',
+        steps: [
+          {
+            role: 'Cafe Barista',
+            th: 'รับเครื่องดื่มอะไรดีคะ',
+            phon: 'ráp khrʉ̂ang-dʉ̀ʉm à-rai dii khá',
+            en: 'What drink would you like?',
+            choices: [
+              { th: 'เอาลาเต้เย็นแก้วนึง หวานน้อย{P}', phon: 'ao laa-têe yen kɛ̂ɛo nʉng, wǎan nɔ́i {p}', ok: true, fb: 'Sounds like a Bangkok local—แก้วนึง + หวานน้อย is gold!' },
+              { th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', ok: false, fb: 'That asks for the restroom instead of ordering.' }
+            ]
+          },
+          {
+            role: 'Hotel Reception',
+            th: 'สวัสดีค่ะ มีอะไรให้ช่วยไหมคะ',
+            phon: 'sà-wàt-dii khâ, mii à-rai hâi chûai mǎi khá',
+            en: 'Hello! How can I help you?',
+            choices: [
+              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: true, fb: 'Polite, concise, and immediately understood at every Thai hotel.' },
+              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: false, fb: 'Don’t microwave your suitcase!' }
+            ]
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 6. CONTROLS, NAVIGATION & PREFERENCES
+    // =========================================================================
+    function applyPrefsToUI() {
+      document.getElementById('sel-engine').value = state.prefs.engine;
+      document.getElementById('sel-speed').value = String(state.prefs.speed);
+
+      const sfxBtn = document.getElementById('btn-sfx');
+      sfxBtn.classList.toggle('on', !!state.prefs.sfx);
+      sfxBtn.textContent = `SFX: ${state.prefs.sfx ? 'ON' : 'OFF'}`;
+
+      const pBtn = document.getElementById('btn-particle');
+      const isMale = state.prefs.gender !== 'female';
+      pBtn.textContent = isMale ? 'ครับ (Male)' : 'คะ/ค่ะ (Female)';
+      pBtn.classList.toggle('gold-on', isMale);
+      pBtn.classList.toggle('saffron-on', !isMale);
+
+      const phBtn = document.getElementById('btn-phonetics');
+      phBtn.classList.toggle('saffron-on', !!state.prefs.hidePhonetics);
+      phBtn.textContent = `Hide Phonetics: ${state.prefs.hidePhonetics ? 'ON' : 'OFF'}`;
+      document.body.classList.toggle('hide-phonetics', !!state.prefs.hidePhonetics);
+    }
+
+    document.getElementById('btn-test-audio').addEventListener('click', () => {
+      SiamAudioEngine.playSFX('ching');
+      try { SiamAudioEngine.speak('สวัสดี{P} อร่อยมากเลย{P}'); } catch (e) {}
+      showToast('🔊 Testing Thai Audio Engine...');
+    });
+
+    document.getElementById('sel-engine').addEventListener('change', e => {
+      state.prefs.engine = e.target.value;
+      SiamAudioEngine.playSFX('ranat');
+      saveState();
+    });
+
+    document.getElementById('sel-speed').addEventListener('change', e => {
+      state.prefs.speed = parseFloat(e.target.value) || 1.0;
+      SiamAudioEngine.playSFX('ranat');
+      saveState();
+    });
+
+    document.getElementById('btn-sfx').addEventListener('click', () => {
+      state.prefs.sfx = !state.prefs.sfx;
+      applyPrefsToUI();
+      saveState();
+      if (state.prefs.sfx) SiamAudioEngine.playSFX('ching');
+    });
+
+    document.getElementById('btn-particle').addEventListener('click', () => {
+      state.prefs.gender = state.prefs.gender === 'female' ? 'male' : 'female';
+      SiamAudioEngine.playSFX('ching');
+      applyPrefsToUI();
+      saveState();
+      renderSlotLab(false);
+      renderPhrases();
+      if (activeScenario) renderScenarioStep();
+      if (shSet.length) renderShadowCard();
+      showToast(state.prefs.gender === 'male' ? 'Switched to ครับ (Male)' : 'Switched to คะ/ค่ะ (Female)');
+    });
+
+    document.getElementById('btn-phonetics').addEventListener('click', () => {
+      state.prefs.hidePhonetics = !state.prefs.hidePhonetics;
+      SiamAudioEngine.playSFX('ranat');
+      applyPrefsToUI();
+      saveState();
+    });
+
+    function switchTab(tabId) {
+      SiamAudioEngine.playSFX('ranat');
+      document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+      const target = document.getElementById('tab-' + tabId);
+      if (target) target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.querySelectorAll('.nav-tab').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+    document.getElementById('btn-quick-drills').addEventListener('click', () => switchTab('drills'));
+    document.getElementById('btn-quick-scenarios').addEventListener('click', () => switchTab('scenarios'));
+
+    // =========================================================================
+    // 7. HQ RADAR & MODALS (BACKUP / RESTORE / RESET)
+    // =========================================================================
+    function scoreToRank(v) { return v >= 90 ? 'S' : v >= 75 ? 'A' : v >= 60 ? 'B' : v >= 40 ? 'C' : 'D'; }
+
+    function updateHQ() {
+      document.getElementById('hdr-xp').textContent = `XP: ${state.xp}`;
+      document.getElementById('hdr-streak').textContent = `Streak: ${state.streak}🔥`;
+      document.getElementById('hq-mastered-count').textContent = `${state.masteredPhrases.length} / ${PHRASES.length} Phrases Mastered`;
+
+      const dims = [
+        { k: 'food', label: 'Street Food', a: -90 },
+        { k: 'bargain', label: 'Bargaining', a: -30 },
+        { k: 'transit', label: 'Transit', a: 30 },
+        { k: 'seven', label: '7-Eleven/Pay', a: 90 },
+        { k: 'script', label: 'Tones & Script', a: 150 },
+        { k: 'blind', label: 'Blind Listen', a: 210 }
+      ];
+      let sum = 0;
+      const pts = dims.map(d => {
+        const v = state.stats[d.k] || 20;
+        sum += v;
+        const r = (v / 100) * 100;
+        const rad = (d.a * Math.PI) / 180;
+        return `${(150 + r * Math.cos(rad)).toFixed(1)},${(130 + r * Math.sin(rad)).toFixed(1)}`;
+      });
+      document.getElementById('radar-poly').setAttribute('points', pts.join(' '));
+      document.getElementById('hq-rank').textContent = 'RANK ' + scoreToRank(sum / 6);
+      document.getElementById('hq-stat-bars').innerHTML = dims.map(d => `
+        <div class="stat-bar-item">
+          <div class="stat-bar-head"><span>${d.label}</span><span style="color:var(--gold-bright);">${scoreToRank(state.stats[d.k])}</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${state.stats[d.k]}%"></div></div>
+        </div>
+      `).join('');
+
+      document.getElementById('blitz-best').textContent = `Best: ${state.blitzBest}`;
+      document.getElementById('blind-best').textContent = `Best: ${state.blindBest}`;
+      document.getElementById('sh-best').textContent = `Max Combo: ${state.shadowMaxCombo}`;
+    }
+
+    // Backup / Restore Modal
+    const bkModal = document.getElementById('backup-modal');
+    const bkCodeEl = document.getElementById('bk-code');
+    const bkMsgEl = document.getElementById('bk-msg');
+
+    function encodeSaveCode(obj) {
+      return btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+    }
+    function decodeSaveCode(str) {
+      const trimmed = str.trim();
+      if (!trimmed) throw new Error('Empty code');
+      if (trimmed.startsWith('{')) return JSON.parse(trimmed);
+      return JSON.parse(decodeURIComponent(escape(atob(trimmed))));
+    }
+
+    document.getElementById('btn-open-backup').addEventListener('click', () => {
+      bkCodeEl.value = encodeSaveCode(state);
+      bkMsgEl.textContent = '';
+      bkModal.classList.add('open');
+    });
+    document.getElementById('bk-close').addEventListener('click', () => bkModal.classList.remove('open'));
+
+    document.getElementById('bk-copy').addEventListener('click', () => {
+      bkCodeEl.value = encodeSaveCode(state);
+      bkCodeEl.select();
+      try {
+        document.execCommand('copy');
+        bkMsgEl.style.color = '#6EE7B7';
+        bkMsgEl.textContent = '✅ Save Code copied to clipboard!';
+      } catch (e) {
+        bkMsgEl.style.color = '#FDBA74';
+        bkMsgEl.textContent = 'Select and copy the text box manually.';
+      }
+    });
+
+    document.getElementById('bk-download').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `siam-thai-agent-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      bkMsgEl.style.color = '#6EE7B7';
+      bkMsgEl.textContent = '✅ Backup .json downloaded!';
+    });
+
+    function applyRestoredData(parsed) {
+      if (!parsed || typeof parsed !== 'object' || typeof parsed.xp !== 'number') {
+        throw new Error('Invalid Siam Agent backup format.');
+      }
+      state = deepMergeState(parsed);
+      saveState();
+      applyPrefsToUI();
+      renderPhrases();
+      renderConsonants();
+      renderScenarioList();
+      bkMsgEl.style.color = '#6EE7B7';
+      bkMsgEl.textContent = '✅ Progress restored successfully!';
+      SiamAudioEngine.playSFX('gong');
+    }
+
+    document.getElementById('bk-restore').addEventListener('click', () => {
+      try {
+        const parsed = decodeSaveCode(bkCodeEl.value);
+        applyRestoredData(parsed);
+      } catch (e) {
+        bkMsgEl.style.color = '#FCA5A5';
+        bkMsgEl.textContent = '❌ Invalid Save Code: ' + e.message;
+      }
+    });
+
+    document.getElementById('bk-upload').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          applyRestoredData(JSON.parse(reader.result));
+        } catch (err) {
+          bkMsgEl.style.color = '#FCA5A5';
+          bkMsgEl.textContent = '❌ Invalid JSON file.';
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    // Reset Modal
+    const rstModal = document.getElementById('reset-modal');
+    document.getElementById('btn-reset-open').addEventListener('click', () => rstModal.classList.add('open'));
+    document.getElementById('rst-cancel').addEventListener('click', () => rstModal.classList.remove('open'));
+    document.getElementById('rst-confirm').addEventListener('click', () => {
+      state = deepMergeState(null);
+      saveState();
+      applyPrefsToUI();
+      renderPhrases();
+      renderConsonants();
+      renderScenarioList();
+      rstModal.classList.remove('open');
+      showToast('🔄 Local progress reset.');
+    });
+
+    // =========================================================================
+    // 8. PHRASE BANK & SLOT-SUBSTITUTION ENGINE
+    // =========================================================================
+    let activeFrameIdx = 0, activeSlotIdx = 0, activeCat = 'all';
+
+    function renderSlotLab(speakNow) {
+      const frame = SLOT_FRAMES[activeFrameIdx];
+      const slot = frame.slots[activeSlotIdx];
+
+      const fWrap = document.getElementById('slot-frames');
+      fWrap.innerHTML = SLOT_FRAMES.map((f, i) => `<button class="ctrl-chip ${i === activeFrameIdx ? 'gold-on' : ''}" data-fi="${i}">${resolveThai(f.label)}</button>`).join('');
+      fWrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        activeFrameIdx = Number(b.dataset.fi);
+        activeSlotIdx = 0;
+        SiamAudioEngine.playSFX('ranat');
+        renderSlotLab(true);
+      }));
+
+      const sWrap = document.getElementById('slot-chips');
+      sWrap.innerHTML = frame.slots.map((s, i) => `<button class="ctrl-chip ${i === activeSlotIdx ? 'on' : ''}" data-si="${i}">${s.th} (${s.en})</button>`).join('');
+      sWrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        activeSlotIdx = Number(b.dataset.si);
+        SiamAudioEngine.playSFX('ranat');
+        renderSlotLab(true);
+      }));
+
+      const fullTh = resolveThai(frame.buildTh(slot));
+      document.getElementById('slot-out-th').textContent = fullTh;
+      document.getElementById('slot-out-phon').textContent = resolveThai(frame.buildPhon(slot));
+      document.getElementById('slot-out-en').textContent = frame.buildEn(slot);
+
+      if (speakNow) {
+        try { SiamAudioEngine.speak(fullTh); } catch (e) {}
+        addXP(5, 'food', 2);
+      }
+    }
+    document.getElementById('slot-speak-btn').addEventListener('click', () => {
+      const f = SLOT_FRAMES[activeFrameIdx];
+      try { SiamAudioEngine.speak(f.buildTh(f.slots[activeSlotIdx])); } catch (e) {}
+    });
+
+    function renderPhraseCats() {
+      const wrap = document.getElementById('phrase-cats');
+      wrap.innerHTML = CATEGORIES.map(c => `<button class="cat-pill ${activeCat === c.id ? 'active' : ''}" data-cat="${c.id}">${c.label}</button>`).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        activeCat = b.dataset.cat;
+        SiamAudioEngine.playSFX('ranat');
+        renderPhraseCats();
+        renderPhrases();
+      }));
+    }
+
+    function renderPhrases() {
+      const list = activeCat === 'all' ? PHRASES : PHRASES.filter(p => p.cat === activeCat);
+      const grid = document.getElementById('phrases-grid');
+      grid.innerHTML = list.map(p => {
+        const done = state.masteredPhrases.includes(p.id);
+        return `
+          <div class="phrase-card ${done ? 'mastered' : ''}">
+            <div>
+              <div class="phrase-th">${resolveThai(p.th)}</div>
+              <div class="phrase-phon phonetic-text">${resolveThai(p.phon)}</div>
+              <div class="phrase-en">${p.en}</div>
+            </div>
+            <div class="street-note"><strong>Street Note:</strong> ${p.note}</div>
+            <div class="shadow-cue" id="pcue-${p.id}">🎧 Ready...</div>
+            <div class="phrase-actions">
+              <button class="mini-btn play" data-act="play" data-id="${p.id}">🔊 Play</button>
+              <button class="mini-btn slow" data-act="slow" data-id="${p.id}">🐢 0.75x</button>
+              <button class="mini-btn shadow" data-act="shadow" data-id="${p.id}">🔁 3x Shadow</button>
+              <button class="mini-btn done ${done ? 'active' : ''}" data-act="master" data-id="${p.id}">${done ? '✅ Mastered' : '⬜ Master'}</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    document.getElementById('phrases-grid').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-act]');
+      if (!btn) return;
+      const act = btn.dataset.act;
+      const id = btn.dataset.id;
+      const p = PHRASES.find(x => x.id === id);
+      if (!p) return;
+
+      if (act === 'play') {
+        try { SiamAudioEngine.speak(p.th); } catch (err) {}
+      } else if (act === 'slow') {
+        try { SiamAudioEngine.speak(p.th, { rate: 0.75 }); } catch (err) {}
+      } else if (act === 'shadow') {
+        const cue = document.getElementById('pcue-' + p.id);
+        if (!cue) return;
+        cue.classList.add('active');
+        let round = 1;
+        const step = () => {
+          if (round > 3) {
+            cue.textContent = '✨ 3x Shadowing Complete! (+15 XP)';
+            SiamAudioEngine.playSFX('ching');
+            addXP(15, 'food', 4);
+            setTimeout(() => cue.classList.remove('active'), 1600);
+            return;
+          }
+          cue.textContent = `🎧 Round ${round}/3: Listen...`;
+          try {
+            SiamAudioEngine.speak(p.th, {
+              onEnd: () => {
+                cue.textContent = `🗣️ Round ${round}/3: Repeat Aloud!`;
+                setTimeout(() => { round++; step(); }, 1300);
+              }
+            });
+          } catch (err) { cue.classList.remove('active'); }
+        };
+        step();
+      } else if (act === 'master') {
+        if (state.masteredPhrases.includes(id)) {
+          state.masteredPhrases = state.masteredPhrases.filter(x => x !== id);
+        } else {
+          state.masteredPhrases.push(id);
+          SiamAudioEngine.playSFX('ching');
+          addXP(10, p.cat === 'shop' ? 'seven' : (p.cat === 'transit' ? 'transit' : 'food'), 3);
+        }
+        saveState();
+        renderPhrases();
+      }
+    });
+
+    // =========================================================================
+    // 9. TONES, CONSONANTS, VOWELS & 30s SPEED BLITZ
+    // =========================================================================
+    let activeScriptSub = 'tones';
+    let activeConsClass = 'mid';
+    let selectedCons = CONSONANTS[0];
+
+    document.querySelectorAll('.script-sub-btn').forEach(b => b.addEventListener('click', () => {
+      activeScriptSub = b.dataset.sub;
+      SiamAudioEngine.playSFX('ranat');
+      document.getElementById('blitz-panel').classList.add('hidden');
+      document.querySelectorAll('.script-sub-btn').forEach(x => x.classList.toggle('gold-on', x === b));
+      ['tones', 'consonants', 'vowels'].forEach(k => {
+        document.getElementById('sub-' + k).classList.toggle('hidden', k !== activeScriptSub);
+      });
+    }));
+
+    function renderTones() {
+      document.getElementById('tone-cards').innerHTML = TONES.map((t, i) => `
+        <div class="tone-card" data-ti="${i}">
+          <div style="font-weight:700; color:var(--gold-bright); font-size:0.86rem;">${t.name}</div>
+          <svg viewBox="0 0 100 56" width="100%" height="52" style="margin:4px 0;">
+            <line x1="8" y1="30" x2="92" y2="30" stroke="rgba(255,255,255,0.18)" stroke-dasharray="3 3"/>
+            <path d="${t.path}" fill="none" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="thai-text" style="font-size:1.45rem; font-weight:700;">${t.ex}</div>
+          <div class="phonetic-text" style="font-size:0.78rem; color:#FDBA74;">${t.phon}</div>
+          <div style="font-size:0.74rem; color:#CBD5E1;">${t.en}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('tone-cards').querySelectorAll('.tone-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const t = TONES[Number(card.dataset.ti)];
+          SiamAudioEngine.playSFX('ranat');
+          try { SiamAudioEngine.speak(t.ex, { rate: 0.9 }); } catch (e) {}
+        });
+      });
+
+      document.getElementById('minimal-pairs').innerHTML = MINIMAL_PAIRS.map((grp, gi) => `
+        <div style="background:rgba(15,23,42,0.7); border:1px solid rgba(212,175,55,0.35); border-radius:10px; padding:10px;">
+          <div style="font-size:0.8rem; font-weight:700; color:var(--gold-bright); margin-bottom:8px;">${grp.title}</div>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            ${grp.items.map((it, ii) => `
+              <button class="siam-btn btn-cream" style="padding:6px 10px; font-size:0.82rem; flex-direction:column; gap:1px;" data-gi="${gi}" data-ii="${ii}">
+                <span class="thai-text" style="font-size:1.1rem; font-weight:700;">${it.th}</span>
+                <span class="phonetic-text" style="font-size:0.68rem; color:#9A3412;">${it.phon}</span>
+                <span style="font-size:0.68rem; color:#0F766E;">${it.en}</span>
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('minimal-pairs').querySelectorAll('button[data-gi]').forEach(b => {
+        b.addEventListener('click', () => {
+          const item = MINIMAL_PAIRS[Number(b.dataset.gi)].items[Number(b.dataset.ii)];
+          try { SiamAudioEngine.speak(item.th, { rate: 0.9 }); } catch (e) {}
+        });
+      });
+    }
+
+    function updateConsDetail() {
+      const c = selectedCons;
+      document.getElementById('cd-char').textContent = c.c;
+      document.getElementById('cd-name').textContent = c.name;
+      const clsEl = document.getElementById('cd-class');
+      clsEl.textContent = c.cls.toUpperCase() + ' CLASS';
+      clsEl.className = 'class-tag ' + (c.cls === 'mid' ? 'cls-mid' : c.cls === 'high' ? 'cls-high' : 'cls-low');
+      document.getElementById('cd-mnemonic').textContent = `Initial sound: "${c.s}" • Keyword: ${c.word} (${c.en})`;
+      const done = state.masteredConsonants.includes(c.c);
+      const mBtn = document.getElementById('cd-master');
+      mBtn.classList.toggle('active', done);
+      mBtn.textContent = done ? '✅ Mastered' : '⬜ Master';
+    }
+
+    function renderConsonants() {
+      const filtered = CONSONANTS.filter(x => x.cls === activeConsClass);
+      const grid = document.getElementById('cons-grid');
+      grid.innerHTML = filtered.map(c => {
+        const done = state.masteredConsonants.includes(c.c);
+        return `
+          <div class="script-tile ${done ? 'mastered' : ''}" data-c="${c.c}">
+            <div class="script-char">${c.c}</div>
+            <div class="script-sound">${c.s}${done ? ' ✓' : ''}</div>
+            <span class="class-tag ${c.cls === 'mid' ? 'cls-mid' : c.cls === 'high' ? 'cls-high' : 'cls-low'}">${c.cls}</span>
+          </div>`;
+      }).join('');
+      grid.querySelectorAll('.script-tile').forEach(tile => {
+        tile.addEventListener('click', () => {
+          const found = CONSONANTS.find(x => x.c === tile.dataset.c);
+          if (!found) return;
+          selectedCons = found;
+          updateConsDetail();
+          try { SiamAudioEngine.speak(`${found.c} ${found.word}`, { rate: 0.9 }); } catch (e) {}
+        });
+      });
+    }
+
+    document.querySelectorAll('.cons-filter').forEach(b => b.addEventListener('click', () => {
+      activeConsClass = b.dataset.cls;
+      SiamAudioEngine.playSFX('ranat');
+      document.querySelectorAll('.cons-filter').forEach(x => x.classList.toggle('gold-on', x === b));
+      renderConsonants();
+    }));
+    document.getElementById('cd-play').addEventListener('click', () => {
+      try { SiamAudioEngine.speak(`${selectedCons.c} ${selectedCons.word}`, { rate: 0.9 }); } catch (e) {}
+    });
+    document.getElementById('cd-master').addEventListener('click', () => {
+      const ch = selectedCons.c;
+      if (state.masteredConsonants.includes(ch)) state.masteredConsonants = state.masteredConsonants.filter(x => x !== ch);
+      else { state.masteredConsonants.push(ch); SiamAudioEngine.playSFX('ching'); addXP(5, 'script', 2); }
+      saveState();
+      updateConsDetail();
+      renderConsonants();
+    });
+
+    function renderVowelsAndNumerals() {
+      document.getElementById('vowels-grid').innerHTML = VOWELS.map((v, i) => `
+        <div class="script-tile" data-vi="${i}">
+          <div class="script-char" style="font-size:1.45rem;">${v.v}</div>
+          <div class="script-sound">${v.s}</div>
+        </div>
+      `).join('');
+      document.getElementById('vowels-grid').querySelectorAll('.script-tile').forEach(t => {
+        t.addEventListener('click', () => {
+          const v = VOWELS[Number(t.dataset.vi)];
+          try { SiamAudioEngine.speak(v.speak, { rate: 0.85 }); } catch (e) {}
+        });
+      });
+
+      document.getElementById('numerals-grid').innerHTML = NUMERALS.map((n, i) => `
+        <div class="script-tile" data-ni="${i}">
+          <div class="script-char">${n.d}</div>
+          <div class="script-sound">${n.n} • ${n.phon}</div>
+        </div>
+      `).join('');
+      document.getElementById('numerals-grid').querySelectorAll('.script-tile').forEach(t => {
+        t.addEventListener('click', () => {
+          const n = NUMERALS[Number(t.dataset.ni)];
+          try { SiamAudioEngine.speak(n.th, { rate: 0.95 }); } catch (e) {}
+        });
+      });
+    }
+
+    // 30-Second Speed Blitz
+    let blitzMode = 'consonants', blitzTimerInt = null, blitzTime = 30, blitzScore = 0, blitzCombo = 0, blitzCur = null;
+
+    document.getElementById('btn-open-blitz').addEventListener('click', () => {
+      SiamAudioEngine.playSFX('ching');
+      ['tones', 'consonants', 'vowels'].forEach(k => document.getElementById('sub-' + k).classList.add('hidden'));
+      document.getElementById('blitz-panel').classList.remove('hidden');
+    });
+    document.getElementById('btn-close-blitz').addEventListener('click', () => {
+      clearInterval(blitzTimerInt);
+      document.getElementById('blitz-panel').classList.add('hidden');
+      document.getElementById('sub-' + activeScriptSub).classList.remove('hidden');
+    });
+    document.querySelectorAll('.blitz-mode-btn').forEach(b => b.addEventListener('click', () => {
+      blitzMode = b.dataset.bm;
+      document.querySelectorAll('.blitz-mode-btn').forEach(x => x.classList.toggle('gold-on', x === b));
+    }));
+
+    function getBlitzPool() {
+      if (blitzMode === 'numerals') return NUMERALS.map(n => ({ prompt: n.d, speak: n.th, ans: `${n.n} (${n.phon})` }));
+      if (blitzMode === 'tones') return MINIMAL_PAIRS.flatMap(g => g.items.map(it => ({ prompt: it.th, speak: it.th, ans: it.en })));
+      return CONSONANTS.slice(0, 20).map(c => ({ prompt: c.c, speak: `${c.c} ${c.word}`, ans: `${c.s} (${c.en})` }));
+    }
+
+    function nextBlitzQ() {
+      const pool = getBlitzPool();
+      blitzCur = pool[Math.floor(Math.random() * pool.length)];
+      const opts = [blitzCur];
+      while (opts.length < 4) {
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        if (!opts.some(o => o.ans === pick.ans)) opts.push(pick);
+      }
+      opts.sort(() => Math.random() - 0.5);
+
+      // Render DOM FIRST before audio
+      document.getElementById('blitz-prompt').textContent = blitzCur.prompt;
+      const wrap = document.getElementById('blitz-choices');
+      wrap.innerHTML = opts.map((o, idx) => `<button class="siam-btn btn-cream" style="padding:12px; font-size:0.95rem;" data-bi="${idx}">${o.ans}</button>`).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        const picked = opts[Number(b.dataset.bi)];
+        if (picked.ans === blitzCur.ans) {
+          blitzScore++; blitzCombo++;
+          SiamAudioEngine.playSFX('ranat');
+          document.getElementById('blitz-score').textContent = blitzScore;
+          document.getElementById('blitz-combo').textContent = `Combo x${blitzCombo}`;
+          nextBlitzQ();
+        } else {
+          blitzCombo = 0;
+          SiamAudioEngine.playSFX('wrong');
+          document.getElementById('blitz-combo').textContent = 'Combo x0';
+          b.style.background = '#FEE2E2';
+        }
+      }));
+
+      try { SiamAudioEngine.speak(blitzCur.speak, { rate: 1.0 }); } catch (e) {}
+    }
+
+    function startBlitz() {
+      clearInterval(blitzTimerInt);
+      blitzTime = 30; blitzScore = 0; blitzCombo = 0;
+      document.getElementById('blitz-timer').textContent = blitzTime;
+      document.getElementById('blitz-score').textContent = 0;
+      document.getElementById('blitz-combo').textContent = 'Combo x0';
+      document.getElementById('blitz-result').classList.add('hidden');
+      const bArena = document.getElementById('blitz-arena');
+      bArena.classList.remove('hidden');
+      nextBlitzQ();
+      bArena.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      blitzTimerInt = setInterval(() => {
+        blitzTime--;
+        document.getElementById('blitz-timer').textContent = blitzTime;
+        if (blitzTime <= 5 && blitzTime > 0) SiamAudioEngine.playSFX('tick');
+        if (blitzTime <= 0) {
+          clearInterval(blitzTimerInt);
+          SiamAudioEngine.playSFX('gong');
+          if (blitzScore > state.blitzBest) state.blitzBest = blitzScore;
+          document.getElementById('blitz-arena').classList.add('hidden');
+          document.getElementById('blitz-result').classList.remove('hidden');
+          document.getElementById('blitz-res-txt').textContent = `You decoded ${blitzScore} items in 30s! Best: ${state.blitzBest}. (+${blitzScore * 5} XP)`;
+          addXP(blitzScore * 5, 'script', Math.min(20, blitzScore * 2));
+        }
+      }, 1000);
+    }
+
+    document.getElementById('blitz-prompt').addEventListener('click', () => {
+      if (blitzCur) try { SiamAudioEngine.speak(blitzCur.speak); } catch (e) {}
+    });
+    document.getElementById('blitz-start-btn').addEventListener('click', startBlitz);
+    document.getElementById('blitz-retry-btn').addEventListener('click', startBlitz);
+
+    // =========================================================================
+    // 10. 5 REAL-WORLD SCENARIOS + CIA 8-SECOND STRESS MODE
+    // =========================================================================
+    let stressMode = false, activeScenario = null, scStepIdx = 0, scTimerInt = null, scLastTick = 8;
+
+    document.getElementById('btn-stress-mode').addEventListener('click', function () {
+      stressMode = !stressMode;
+      this.classList.toggle('saffron-on', stressMode);
+      this.textContent = `🔥 CIA High-Pressure Mode (8s Timer + Hide Phonetics): ${stressMode ? 'ON' : 'OFF'}`;
+      SiamAudioEngine.playSFX('ching');
+    });
+
+    function renderScenarioList() {
+      const wrap = document.getElementById('scenario-list');
+      wrap.innerHTML = SCENARIOS.map(sc => {
+        const rec = state.scenarioClears[sc.id];
+        const badge = rec && rec.cleared
+          ? `<span style="background:var(--jade); color:#FFF; padding:2px 7px; border-radius:6px; font-size:0.7rem; font-weight:700; margin-left:6px;">✅ Cleared${rec.stress ? ' 🔥CIA' : ''}</span>`
+          : '';
+        return `
+          <div class="temple-panel" style="padding:15px; display:flex; flex-direction:column; justify-content:space-between; gap:10px;">
+            <div>
+              <div>
+                <span style="background:#0B1120; color:var(--gold-bright); border:1px solid rgba(212,175,55,0.4); padding:2px 8px; border-radius:6px; font-size:0.72rem; font-weight:700;">${sc.loc}</span>
+                ${badge}
+              </div>
+              <h3 style="margin:8px 0 4px; font-size:1.02rem; color:var(--lotus-cream);">${sc.title}</h3>
+              <p style="margin:0; font-size:0.8rem; color:#94A3B8; line-height:1.45;">${sc.desc}</p>
+            </div>
+            <button class="siam-btn btn-gold" data-scid="${sc.id}">Enter Scenario ➔</button>
+          </div>`;
+      }).join('');
+
+      wrap.querySelectorAll('button[data-scid]').forEach(b => b.addEventListener('click', () => {
+        activeScenario = SCENARIOS.find(x => x.id === b.dataset.scid);
+        scStepIdx = 0;
+        SiamAudioEngine.playSFX('ching');
+        document.getElementById('scenario-list').classList.add('hidden');
+        const stage = document.getElementById('scenario-stage');
+        stage.classList.remove('hidden');
+        renderScenarioStep();
+        stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }));
+    }
+
+    document.getElementById('sc-back-btn').addEventListener('click', () => {
+      clearInterval(scTimerInt);
+      activeScenario = null;
+      document.getElementById('scenario-stage').classList.add('hidden');
+      document.getElementById('scenario-list').classList.remove('hidden');
+    });
+
+    function renderScenarioStep() {
+      clearInterval(scTimerInt);
+      const step = activeScenario.steps[scStepIdx];
+
+      // Render DOM FIRST before audio
+      document.getElementById('sc-title').textContent = `${activeScenario.title} (${scStepIdx + 1}/${activeScenario.steps.length})`;
+      document.getElementById('sc-npc-role').textContent = step.role;
+      document.getElementById('sc-npc-th').textContent = step.th;
+      document.getElementById('sc-npc-phon').textContent = stressMode ? '' : step.phon;
+      const enEl = document.getElementById('sc-npc-en');
+      enEl.textContent = step.en;
+      enEl.classList.add('hidden');
+      document.getElementById('sc-peek-btn').classList.toggle('hidden', stressMode);
+      document.getElementById('sc-feedback').classList.add('hidden');
+
+      const shuffled = [...step.choices].sort(() => Math.random() - 0.5);
+      const cWrap = document.getElementById('sc-choices');
+      cWrap.innerHTML = shuffled.map((c, idx) => `
+        <div class="choice-row">
+          <button class="choice-btn" data-ci="${idx}">
+            <div class="thai-text" style="font-size:1.08rem; font-weight:700;">${resolveThai(c.th)}</div>
+            ${stressMode ? '' : `<div class="phonetic-text" style="font-size:0.78rem; color:#9A3412; font-family:monospace;">${resolveThai(c.phon)}</div>`}
+          </button>
+          <button class="mini-btn play" style="padding:0 12px;" data-prev="${idx}" title="Preview Audio">🔊</button>
+        </div>
+      `).join('');
+
+      cWrap.querySelectorAll('button[data-prev]').forEach(b => b.addEventListener('click', e => {
+        e.stopPropagation();
+        try { SiamAudioEngine.speak(shuffled[Number(b.dataset.prev)].th); } catch (err) {}
+      }));
+
+      cWrap.querySelectorAll('.choice-btn').forEach(b => b.addEventListener('click', () => {
+        clearInterval(scTimerInt);
+        const chosen = shuffled[Number(b.dataset.ci)];
+        cWrap.querySelectorAll('.choice-btn').forEach(x => x.disabled = true);
+        b.classList.add(chosen.ok ? 'correct' : 'wrong');
+        SiamAudioEngine.playSFX(chosen.ok ? 'ching' : 'wrong');
+        showScenarioFeedback(chosen.ok, chosen.fb);
+        try { setTimeout(() => SiamAudioEngine.speak(chosen.th), 160); } catch (err) {}
+      }));
+
+      // Trigger staff audio AFTER DOM is painted
+      try { SiamAudioEngine.speak(step.th, { rate: stressMode ? 1.15 : state.prefs.speed }); } catch (e) {}
+
+      const sBar = document.getElementById('sc-stress-bar');
+      if (stressMode) {
+        sBar.classList.remove('hidden');
+        let t = 8.0; scLastTick = 8;
+        document.getElementById('sc-timer-num').textContent = '8.0s';
+        document.getElementById('sc-timer-fill').style.width = '100%';
+        scTimerInt = setInterval(() => {
+          t = Math.max(0, t - 0.1);
+          document.getElementById('sc-timer-num').textContent = t.toFixed(1) + 's';
+          document.getElementById('sc-timer-fill').style.width = ((t / 8.0) * 100) + '%';
+          if (Math.ceil(t) < scLastTick && t > 0) {
+            scLastTick = Math.ceil(t);
+            SiamAudioEngine.playSFX('tick');
+          }
+          if (t <= 0) {
+            clearInterval(scTimerInt);
+            SiamAudioEngine.playSFX('wrong');
+            cWrap.querySelectorAll('.choice-btn').forEach(x => x.disabled = true);
+            showScenarioFeedback(false, '⏱️ Time up! Under street pressure, react decisively.');
+          }
+        }, 100);
+      } else {
+        sBar.classList.add('hidden');
+      }
+    }
+
+    function showScenarioFeedback(ok, text) {
+      const fb = document.getElementById('sc-feedback');
+      fb.classList.remove('hidden');
+      document.getElementById('sc-fb-title').innerHTML = ok
+        ? '<span style="color:#6EE7B7;">✅ Smooth Response! (+25 XP)</span>'
+        : '<span style="color:#FCA5A5;">❌ Not quite! Try the local phrasing next time.</span>';
+      document.getElementById('sc-fb-desc').textContent = text;
+      if (ok) addXP(25, activeScenario.statKey, 8);
+      else { state.streak = 0; saveState(); }
+      document.getElementById('sc-next-btn').textContent = scStepIdx < activeScenario.steps.length - 1 ? 'Next Turn ➔' : 'Complete Scenario ➔';
+    }
+
+    document.getElementById('sc-next-btn').addEventListener('click', () => {
+      if (scStepIdx < activeScenario.steps.length - 1) {
+        scStepIdx++;
+        renderScenarioStep();
+      } else {
+        const prev = state.scenarioClears[activeScenario.id] || {};
+        state.scenarioClears[activeScenario.id] = { cleared: true, stress: prev.stress || stressMode };
+        saveState();
+        SiamAudioEngine.playSFX('gong');
+        renderScenarioList();
+        showToast('🏆 Scenario cleared & saved locally!');
+        activeScenario = null;
+        document.getElementById('scenario-stage').classList.add('hidden');
+        document.getElementById('scenario-list').classList.remove('hidden');
+      }
+    });
+    document.getElementById('sc-replay-npc').addEventListener('click', () => {
+      if (activeScenario) try { SiamAudioEngine.speak(activeScenario.steps[scStepIdx].th); } catch (e) {}
+    });
+    document.getElementById('sc-peek-btn').addEventListener('click', () => {
+      document.getElementById('sc-npc-en').classList.toggle('hidden');
+    });
+
+    // =========================================================================
+    // 11. CIA TRAINING GROUND (BLIND LISTENING & 3-SPEED SHADOWING)
+    // =========================================================================
+    document.querySelectorAll('.drill-sub-btn').forEach(b => b.addEventListener('click', () => {
+      SiamAudioEngine.playSFX('ranat');
+      document.querySelectorAll('.drill-sub-btn').forEach(x => x.classList.toggle('gold-on', x === b));
+      const isBlind = b.dataset.dmode === 'blind';
+      document.getElementById('drill-blind').classList.toggle('hidden', !isBlind);
+      document.getElementById('drill-shadow').classList.toggle('hidden', isBlind);
+    }));
+
+    // Mode A: Blind Listening
+    let blRound = 0, blCombo = 1, blScore = 0, blCur = null, blTimerInt = null, blTime = 10;
+
+    document.getElementById('blind-start-btn').addEventListener('click', () => {
+      blRound = 0; blCombo = 1; blScore = 0;
+      const arena = document.getElementById('blind-arena');
+      arena.classList.remove('hidden');
+      nextBlindQ();
+      arena.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    function nextBlindQ() {
+      clearInterval(blTimerInt);
+      if (blRound >= 5) {
+        document.getElementById('blind-arena').classList.add('hidden');
+        SiamAudioEngine.playSFX('gong');
+        if (blScore > state.blindBest) state.blindBest = blScore;
+        saveState();
+        showToast(`🏆 Blind Listening Complete! Score: ${blScore}`);
+        return;
+      }
+      blRound++; blTime = 10;
+      blCur = PHRASES[Math.floor(Math.random() * PHRASES.length)];
+      const opts = [blCur];
+      while (opts.length < 4) {
+        const c = PHRASES[Math.floor(Math.random() * PHRASES.length)];
+        if (!opts.includes(c)) opts.push(c);
+      }
+      opts.sort(() => Math.random() - 0.5);
+
+      // Render DOM FIRST
+      document.getElementById('blind-prog').textContent = `${blRound} / 5`;
+      document.getElementById('blind-combo').textContent = `x${blCombo}`;
+      document.getElementById('blind-timer').textContent = blTime;
+      document.getElementById('blind-redacted').classList.remove('hidden');
+      document.getElementById('blind-reveal').classList.add('hidden');
+      document.getElementById('blind-rev-th').textContent = resolveThai(blCur.th);
+      document.getElementById('blind-rev-phon').textContent = resolveThai(blCur.phon);
+
+      const wrap = document.getElementById('blind-choices');
+      wrap.innerHTML = opts.map(o => `<button class="siam-btn btn-cream" style="padding:12px;" data-bid="${o.id}">${o.en}</button>`).join('');
+      wrap.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        clearInterval(blTimerInt);
+        const ok = b.dataset.bid === blCur.id;
+        b.style.background = ok ? '#D1FAE5' : '#FEE2E2';
+        revealBlind(ok);
+      }));
+
+      // Trigger audio safely AFTER DOM
+      try { SiamAudioEngine.speak(blCur.th); } catch (e) {}
+
+      blTimerInt = setInterval(() => {
+        blTime--;
+        document.getElementById('blind-timer').textContent = blTime;
+        if (blTime <= 3 && blTime > 0) SiamAudioEngine.playSFX('tick');
+        if (blTime <= 0) {
+          clearInterval(blTimerInt);
+          revealBlind(false);
+        }
+      }, 1000);
+    }
+
+    function revealBlind(ok) {
+      document.querySelectorAll('#blind-choices button').forEach(b => b.disabled = true);
+      document.getElementById('blind-redacted').classList.add('hidden');
+      document.getElementById('blind-reveal').classList.remove('hidden');
+      SiamAudioEngine.playSFX(ok ? 'ching' : 'wrong');
+      if (ok) {
+        const pts = 15 * blCombo;
+        blScore += pts;
+        addXP(pts, 'blind', 6);
+        blCombo++;
+      } else { blCombo = 1; }
+      setTimeout(nextBlindQ, 1700);
+    }
+    document.getElementById('blind-replay-btn').addEventListener('click', () => {
+      if (blCur) try { SiamAudioEngine.speak(blCur.th); } catch (e) {}
+    });
+
+    // Mode B: 3-Speed Shadowing Combo
+    let shSet = [], shIdx = 0;
+    function newShadowSet() {
+      shSet = [...PHRASES].sort(() => Math.random() - 0.5).slice(0, 5);
+      shIdx = 0;
+      renderShadowCard();
+    }
+    function renderShadowCard() {
+      const item = shSet[shIdx];
+      if (!item) return;
+      document.getElementById('sh-prog').textContent = `Phrase: ${shIdx + 1} / 5`;
+      document.getElementById('sh-speed-tag').textContent = '0.75x → 1.0x → 1.2x';
+      document.getElementById('sh-cadence').textContent = 'Tap below to run 3-speed shadowing';
+      document.getElementById('sh-th').textContent = resolveThai(item.th);
+      document.getElementById('sh-phon').textContent = resolveThai(item.phon);
+      document.getElementById('sh-en').textContent = item.en;
+    }
+    document.getElementById('sh-new-set').addEventListener('click', () => { SiamAudioEngine.playSFX('ranat'); newShadowSet(); });
+    document.getElementById('sh-run-btn').addEventListener('click', () => {
+      const item = shSet[shIdx];
+      if (!item) return;
+      const speeds = [
+        { r: 0.75, label: '0.75x Slow' },
+        { r: 1.0, label: '1.0x Natural' },
+        { r: 1.2, label: '1.2x Street Speed' }
+      ];
+      let idx = 0;
+      const nextSpd = () => {
+        if (idx >= speeds.length) {
+          document.getElementById('sh-cadence').textContent = '✨ 3-Speed Cycle Complete! Tap Completed Aloud!';
+          SiamAudioEngine.playSFX('ching');
+          return;
+        }
+        const sp = speeds[idx++];
+        document.getElementById('sh-speed-tag').textContent = sp.label;
+        document.getElementById('sh-cadence').textContent = `🎧 Listen (${sp.label})...`;
+        try {
+          SiamAudioEngine.speak(item.th, {
+            rate: sp.r,
+            onEnd: () => {
+              document.getElementById('sh-cadence').textContent = '🗣️ Shadow Aloud NOW!';
+              setTimeout(nextSpd, 1350);
+            }
+          });
+        } catch (e) { nextSpd(); }
+      };
+      nextSpd();
+    });
+    document.getElementById('sh-done-btn').addEventListener('click', () => {
+      SiamAudioEngine.playSFX('ching');
+      const nextCombo = state.streak + 1;
+      if (nextCombo > state.shadowMaxCombo) state.shadowMaxCombo = nextCombo;
+      addXP(20, 'food', 5);
+      if (shIdx < 4) {
+        shIdx++;
+        renderShadowCard();
+        showToast('🔥 Shadowing logged! (+20 XP)');
+      } else {
+        SiamAudioEngine.playSFX('gong');
+        showToast('🏆 5-Phrase Shadowing Set Cleared!');
+        newShadowSet();
+      }
+    });
+
+    // =========================================================================
+    // 12. INITIALIZE APP
+    // =========================================================================
+    applyPrefsToUI();
+    updateHQ();
+    renderSlotLab(false);
+    renderPhraseCats();
+    renderPhrases();
+    renderTones();
+    updateConsDetail();
+    renderConsonants();
+    renderVowelsAndNumerals();
+    renderScenarioList();
+    newShadowSet();
+  });
+  </script>
+  <script>
+    if ('serviceWorker' in navigator && /^https?:$/.test(window.location.protocol)) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(err => console.warn('SW registration failed', err));
+      });
+    }
+  </script>
+</body>
+</html>
