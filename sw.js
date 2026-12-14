@@ -1,6 +1,6 @@
 // Siam Agent service worker
 // Bump CACHE_VERSION on every release so old caches are cleared cleanly.
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const APP_CACHE = `siam-agent-app-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `siam-agent-runtime-${CACHE_VERSION}`;
 

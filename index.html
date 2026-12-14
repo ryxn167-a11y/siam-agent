@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -602,13 +602,13 @@
         </div>
         <div>
           <div class="brand-title royal-font">SIAM AGENT // ภารกิจไทย</div>
-          <div class="brand-sub">Thai Travel Rapid-Ops • Modern Spoken Bangkok &amp; Chiang Mai</div>
+          <div class="brand-sub">泰國旅行速成 • 曼谷同清邁現代口語</div>
         </div>
       </div>
       <div class="header-badges">
         <span class="stat-pill" id="hdr-xp">XP: 0</span>
-        <span class="stat-pill jade" id="hdr-streak">Streak: 0🔥</span>
-        <button class="save-pill" id="btn-open-backup" title="Local Save & Backup/Restore">💾 SAVED LOCALLY</button>
+        <span class="stat-pill jade" id="hdr-streak">連續: 0🔥</span>
+        <button class="save-pill" id="btn-open-backup" title="本機存檔同備份/還原">💾 已存本機</button>
       </div>
     </div>
   </header>
@@ -616,34 +616,34 @@
   <!-- Sticky Audio & Particle Control Bar -->
   <div class="audio-bar">
     <div class="audio-bar-inner">
-      <button class="siam-btn btn-gold" id="btn-test-audio" style="padding:6px 12px; font-size:0.78rem;">🔊 TEST AUDIO</button>
-      <select id="sel-engine" class="ctrl-select" aria-label="Audio Engine">
-        <option value="auto">Engine: Auto</option>
-        <option value="online">Online Native</option>
-        <option value="webspeech">System TTS</option>
+      <button class="siam-btn btn-gold" id="btn-test-audio" style="padding:6px 12px; font-size:0.78rem;">🔊 試音</button>
+      <select id="sel-engine" class="ctrl-select" aria-label="語音引擎">
+        <option value="auto">引擎：自動</option>
+        <option value="online">線上真人聲</option>
+        <option value="webspeech">系統語音</option>
       </select>
-      <select id="sel-speed" class="ctrl-select" aria-label="Speech Speed">
+      <select id="sel-speed" class="ctrl-select" aria-label="語速">
         <option value="0.75">0.75x</option>
         <option value="1.0" selected>1.0x</option>
         <option value="1.2">1.2x</option>
       </select>
-      <button class="ctrl-chip gold-on" id="btn-particle" title="Switch Polite Particle (Male/Female)">ครับ (Male)</button>
-      <button class="ctrl-chip on" id="btn-sfx">SFX: ON</button>
-      <button class="ctrl-chip" id="btn-phonetics">Hide Phonetics: OFF</button>
+      <button class="ctrl-chip gold-on" id="btn-particle" title="切換禮貌尾音（男/女）">ครับ（男）</button>
+      <button class="ctrl-chip on" id="btn-sfx">音效：開</button>
+      <button class="ctrl-chip" id="btn-phonetics">隱藏拼音：關</button>
       <div class="audio-status">
         <div class="eq-bars" id="eq-bars"><span></span><span></span><span></span><span></span></div>
-        <span id="audio-status-txt">Ready</span>
+        <span id="audio-status-txt">準備好</span>
       </div>
     </div>
   </div>
 
   <!-- Desktop Navigation -->
-  <nav class="desktop-nav" aria-label="Primary Navigation">
-    <button class="nav-tab active" data-tab="hq">🪷 HQ Command</button>
-    <button class="nav-tab" data-tab="phrases">🍜 Phrase Bank</button>
-    <button class="nav-tab" data-tab="script">ก Tones &amp; Script</button>
-    <button class="nav-tab" data-tab="scenarios">🛺 5 Scenarios</button>
-    <button class="nav-tab" data-tab="drills">⚡ CIA Drills</button>
+  <nav class="desktop-nav" aria-label="主導航">
+    <button class="nav-tab active" data-tab="hq">🪷 總部</button>
+    <button class="nav-tab" data-tab="phrases">🍜 語塊庫</button>
+    <button class="nav-tab" data-tab="script">ก 聲調同文字</button>
+    <button class="nav-tab" data-tab="scenarios">🛺 5 大場面</button>
+    <button class="nav-tab" data-tab="drills">⚡ CIA 特訓</button>
   </nav>
 
   <!-- Main Content -->
@@ -653,8 +653,8 @@
     <section id="tab-hq" class="tab-section active">
       <div class="section-banner">
         <div>
-          <h2 class="royal-font">🪷 HQ COMMAND // LANNA LOTUS READINESS</h2>
-          <p>Zero textbook stiffness. High-frequency modern spoken Thai engineered with CIA / FSI rapid-acquisition drills.</p>
+          <h2 class="royal-font">🪷 總部 // 蘭納蓮花備戰狀態</h2>
+          <p>唔使死背教科書。專攻最高頻嘅現代泰文口語，用 CIA / FSI 速成特訓法操到你開口就嚟。</p>
         </div>
         <span class="thai-text" style="color:var(--gold-bright); font-weight:700; font-size:1.1rem;">สวัสดีครับ/ค่ะ</span>
       </div>
@@ -672,8 +672,8 @@
         <!-- 6-Axis Lanna Lotus Radar -->
         <div class="temple-panel" style="padding:16px; display:flex; flex-direction:column; align-items:center;">
           <div style="width:100%; display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-            <strong class="royal-font" style="color:var(--gold-bright);">6-AXIS LOTUS RADAR</strong>
-            <span id="hq-rank" style="background:var(--gold); color:#1A1204; padding:2px 9px; border-radius:6px; font-weight:800; font-size:0.82rem;">RANK C</span>
+            <strong class="royal-font" style="color:var(--gold-bright);">六軸蓮花雷達</strong>
+            <span id="hq-rank" style="background:var(--gold); color:#1A1204; padding:2px 9px; border-radius:6px; font-weight:800; font-size:0.82rem;">評級 C</span>
           </div>
           <svg viewBox="0 0 300 260" width="100%" style="max-width:290px;">
             <defs>
@@ -692,12 +692,12 @@
             <line x1="150" y1="130" x2="63" y2="180" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
             <line x1="150" y1="130" x2="63" y2="80" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
             <polygon id="radar-poly" points="150,90 185,110 185,150 150,170 115,150 115,110" fill="url(#lotusGrad)" stroke="#F5D061" stroke-width="2.5"/>
-            <text x="150" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">Street Food</text>
-            <text x="245" y="76" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">Bargaining</text>
-            <text x="245" y="190" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">Transit</text>
-            <text x="150" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">7-Eleven/Pay</text>
-            <text x="55" y="190" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">Tones &amp; Script</text>
-            <text x="55" y="76" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">Blind Listen</text>
+            <text x="150" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">街頭美食</text>
+            <text x="245" y="76" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">講價</text>
+            <text x="245" y="190" text-anchor="start" font-size="11" font-weight="700" fill="#FAF3E0">交通</text>
+            <text x="150" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#FAF3E0">便利店/付款</text>
+            <text x="55" y="190" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">聲調同文字</text>
+            <text x="55" y="76" text-anchor="end" font-size="11" font-weight="700" fill="#FAF3E0">盲聽</text>
           </svg>
           <div class="stat-bars" id="hq-stat-bars"></div>
         </div>
@@ -705,34 +705,34 @@
         <!-- CIA Protocols & Quick Launch -->
         <div style="display:flex; flex-direction:column; gap:12px;">
           <div class="temple-panel" style="padding:16px;">
-            <strong class="royal-font" style="color:var(--gold-bright); display:block; margin-bottom:10px;">CIA / FSI RAPID PROTOCOLS</strong>
+            <strong class="royal-font" style="color:var(--gold-bright); display:block; margin-bottom:10px;">CIA / FSI 速成守則</strong>
             <div class="protocol-item">
-              <h4>1. Modular Chunks (語塊模組)</h4>
-              <p>Skip dry grammar rules. Master high-frequency Bangkok/Chiang Mai frames and swap travel nouns instantly.</p>
+              <h4>1. 語塊模組</h4>
+              <p>跳過悶到爆嘅文法。記熟曼谷/清邁最高頻嘅句型，旅行名詞隨時換入去就講得。</p>
             </div>
             <div class="protocol-item">
-              <h4>2. 3x Shadowing Loop</h4>
-              <p>Echo native Thai rhythm and tone contours aloud 3 times in a row to build automatic mouth muscle memory.</p>
+              <h4>2. 三次影子跟讀</h4>
+              <p>跟住泰國人嘅節奏同聲調大聲讀三次，練到個口自動識講。</p>
             </div>
             <div class="protocol-item">
-              <h4>3. 8-Second Stress Inoculation</h4>
-              <p>Activate CIA High-Pressure Mode in Scenarios to force instant recall under real street-market time pressure.</p>
+              <h4>3. 八秒高壓訓練</h4>
+              <p>喺場面模式開 CIA 高壓模式，逼自己喺夜市嗰種時間壓力下即刻諗起點講。</p>
             </div>
             <div class="protocol-item" style="margin-bottom:0;">
-              <h4>4. Phonetic Desensitization</h4>
-              <p>Toggle "Hide Phonetics" to bind your ear directly to Thai script &amp; sound—critical for reading menus and signs.</p>
+              <h4>4. 甩拼音訓練</h4>
+              <p>開「隱藏拼音」，等隻耳直接連住泰文字同讀音——睇餐牌同路牌嗰陣最緊要。</p>
             </div>
           </div>
 
           <div class="temple-panel" style="padding:14px; display:flex; flex-direction:column; gap:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
-              <strong style="color:var(--gold-bright);">Field Summary</strong>
-              <span id="hq-mastered-count" style="font-size:0.82rem; color:#6EE7B7; font-weight:700;">0 / 32 Phrases Mastered</span>
+              <strong style="color:var(--gold-bright);">任務摘要</strong>
+              <span id="hq-mastered-count" style="font-size:0.82rem; color:#6EE7B7; font-weight:700;">已掌握 0 / 32 句</span>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:8px;">
-              <button class="siam-btn btn-gold" id="btn-quick-drills">⚡ Enter CIA Drills</button>
-              <button class="siam-btn btn-jade" id="btn-quick-scenarios">🛺 Launch 5 Scenarios</button>
-              <button class="siam-btn btn-outline" id="btn-reset-open" style="margin-left:auto; font-size:0.78rem;">Reset Progress</button>
+              <button class="siam-btn btn-gold" id="btn-quick-drills">⚡ 入 CIA 特訓場</button>
+              <button class="siam-btn btn-jade" id="btn-quick-scenarios">🛺 開始 5 大場面</button>
+              <button class="siam-btn btn-outline" id="btn-reset-open" style="margin-left:auto; font-size:0.78rem;">重置進度</button>
             </div>
           </div>
         </div>
@@ -743,16 +743,16 @@
     <section id="tab-phrases" class="tab-section">
       <div class="section-banner">
         <div>
-          <h2 class="royal-font">🍜 PHRASE BANK // 32 MODERN SPOKEN CHUNKS</h2>
-          <p>Real street Thai spoken today. Polite particles dynamically follow your top-bar setting (ครับ / คะ-ค่ะ).</p>
+          <h2 class="royal-font">🍜 語塊庫 // 32 句現代口語</h2>
+          <p>全部係今日泰國街頭真係有人咁講嘅說話。禮貌尾音會跟上面嘅設定自動切換（ครับ / คะ-ค่ะ）。</p>
         </div>
       </div>
 
       <!-- CIA Slot-Substitution Engine -->
       <div class="temple-panel" style="padding:14px; margin-bottom:14px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
-          <strong style="color:var(--gold-bright);">🔧 CIA Slot-Substitution Engine</strong>
-          <span style="font-size:0.76rem; color:#94A3B8;">Tap any slot to recombine &amp; speak instantly</span>
+          <strong style="color:var(--gold-bright);">🔧 CIA 句型替換引擎</strong>
+          <span style="font-size:0.76rem; color:#94A3B8;">撳任何一個詞，立即重組句子兼讀出嚟</span>
         </div>
         <div class="subtab-bar" id="slot-frames"></div>
         <div class="subtab-bar" id="slot-chips"></div>
@@ -762,7 +762,7 @@
             <div class="phonetic-text" id="slot-out-phon" style="font-size:0.82rem; color:#9A3412; font-family:monospace;"></div>
             <div id="slot-out-en" style="font-size:0.88rem; font-weight:700; color:#0F766E; margin-top:2px;"></div>
           </div>
-          <button class="siam-btn btn-jade" id="slot-speak-btn">🔊 Speak Frame</button>
+          <button class="siam-btn btn-jade" id="slot-speak-btn">🔊 讀出成句</button>
         </div>
       </div>
 
@@ -774,23 +774,23 @@
     <section id="tab-script" class="tab-section">
       <div class="section-banner">
         <div>
-          <h2 class="royal-font">ก THAI SCRIPT &amp; 5-TONE LAB</h2>
-          <p>Master the 5 Thai tones with minimal pairs, explore all 44 consonants by tone class, and run the 30s Speed Blitz.</p>
+          <h2 class="royal-font">ก 泰文字同五聲實驗室</h2>
+          <p>用最小對比詞學識五個聲調，按聲調類別睇晒 44 個子音，再玩 30 秒極速閃擊。</p>
         </div>
       </div>
 
       <div class="subtab-bar">
-        <button class="ctrl-chip gold-on script-sub-btn" data-sub="tones">🎵 5 Tones Lab</button>
-        <button class="ctrl-chip script-sub-btn" data-sub="consonants">ก Consonants (44)</button>
-        <button class="ctrl-chip script-sub-btn" data-sub="vowels">ะ Vowels &amp; ๐–๙</button>
-        <button class="siam-btn btn-saffron" id="btn-open-blitz" style="margin-left:auto; padding:6px 12px; font-size:0.8rem;">⚡ 30s Speed Blitz</button>
+        <button class="ctrl-chip gold-on script-sub-btn" data-sub="tones">🎵 五聲實驗室</button>
+        <button class="ctrl-chip script-sub-btn" data-sub="consonants">ก 子音（44）</button>
+        <button class="ctrl-chip script-sub-btn" data-sub="vowels">ะ 母音同 ๐–๙</button>
+        <button class="siam-btn btn-saffron" id="btn-open-blitz" style="margin-left:auto; padding:6px 12px; font-size:0.8rem;">⚡ 30 秒極速閃擊</button>
       </div>
 
       <!-- Subtab A: 5 Tones Visual Contour Lab -->
       <div id="sub-tones">
         <div class="tone-grid" id="tone-cards"></div>
         <div class="temple-panel" style="padding:14px;">
-          <strong style="color:var(--gold-bright); display:block; margin-bottom:8px;">🎧 Minimal-Pair Tone Comparisons (Tap to Hear Difference)</strong>
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:8px;">🎧 最小對比詞聲調比較（撳嚟聽分別）</strong>
           <div class="grid-2" id="minimal-pairs"></div>
         </div>
       </div>
@@ -802,19 +802,19 @@
             <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
               <span class="thai-text" id="cd-char" style="font-size:1.6rem; font-weight:700; background:#0F172A; color:var(--gold-bright); padding:2px 12px; border-radius:8px;">ก</span>
               <strong id="cd-name" style="font-size:1rem;">ก ไก่ (ko kai)</strong>
-              <span id="cd-class" class="class-tag cls-mid">Mid Class</span>
+              <span id="cd-class" class="class-tag cls-mid">中音類</span>
             </div>
-            <div id="cd-mnemonic" style="font-size:0.84rem; margin-top:4px; color:#334155;">Sound: k (unaspirated) • Travel word: ไก่ (chicken)</div>
+            <div id="cd-mnemonic" style="font-size:0.84rem; margin-top:4px; color:#334155;">讀音：k（唔送氣）• 旅行詞：ไก่（雞）</div>
           </div>
           <div style="display:flex; gap:6px; flex-wrap:wrap;">
-            <button class="mini-btn play" id="cd-play">🔊 Hear</button>
-            <button class="mini-btn done" id="cd-master">⬜ Master</button>
+            <button class="mini-btn play" id="cd-play">🔊 聽讀音</button>
+            <button class="mini-btn done" id="cd-master">⬜ 標記掌握</button>
           </div>
         </div>
         <div class="subtab-bar">
-          <button class="ctrl-chip gold-on cons-filter" data-cls="mid">Mid Class (9)</button>
-          <button class="ctrl-chip cons-filter" data-cls="high">High Class (11)</button>
-          <button class="ctrl-chip cons-filter" data-cls="low">Low Class (24)</button>
+          <button class="ctrl-chip gold-on cons-filter" data-cls="mid">中音類（9）</button>
+          <button class="ctrl-chip cons-filter" data-cls="high">高音類（11）</button>
+          <button class="ctrl-chip cons-filter" data-cls="low">低音類（24）</button>
         </div>
         <div class="script-grid" id="cons-grid"></div>
       </div>
@@ -822,11 +822,11 @@
       <!-- Subtab C: Core Vowels & Thai Numerals -->
       <div id="sub-vowels" class="hidden">
         <div class="temple-panel" style="padding:14px; margin-bottom:12px;">
-          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">Core Travel Vowels (Tap to Hear)</strong>
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">核心旅行母音（撳嚟聽）</strong>
           <div class="script-grid" id="vowels-grid"></div>
         </div>
         <div class="temple-panel" style="padding:14px;">
-          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">Thai Numerals (๐–๙) &amp; Price Numbers</strong>
+          <strong style="color:var(--gold-bright); display:block; margin-bottom:10px;">泰文數字（๐–๙）同價錢數字</strong>
           <div class="script-grid" id="numerals-grid"></div>
         </div>
       </div>
@@ -835,30 +835,30 @@
       <div id="blitz-panel" class="temple-panel hidden" style="padding:16px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
           <div>
-            <strong style="color:var(--gold-bright); font-size:1.08rem;">⚡ 30-Second Rapid Recognition Blitz</strong>
-            <span id="blitz-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Best: 0</span>
+            <strong style="color:var(--gold-bright); font-size:1.08rem;">⚡ 30 秒極速認字閃擊</strong>
+            <span id="blitz-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">最高分：0</span>
           </div>
-          <button class="siam-btn btn-outline" id="btn-close-blitz" style="padding:5px 10px; font-size:0.78rem;">✕ Back to Lab</button>
+          <button class="siam-btn btn-outline" id="btn-close-blitz" style="padding:5px 10px; font-size:0.78rem;">✕ 返回實驗室</button>
         </div>
         <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
-          <button class="ctrl-chip gold-on blitz-mode-btn" data-bm="consonants">Consonants</button>
-          <button class="ctrl-chip blitz-mode-btn" data-bm="numerals">Numerals ๐–๙</button>
-          <button class="ctrl-chip blitz-mode-btn" data-bm="tones">Tone Pairs</button>
-          <button class="siam-btn btn-saffron" id="blitz-start-btn" style="margin-left:auto;">Start 30s Blitz!</button>
+          <button class="ctrl-chip gold-on blitz-mode-btn" data-bm="consonants">子音</button>
+          <button class="ctrl-chip blitz-mode-btn" data-bm="numerals">數字 ๐–๙</button>
+          <button class="ctrl-chip blitz-mode-btn" data-bm="tones">聲調對比</button>
+          <button class="siam-btn btn-saffron" id="blitz-start-btn" style="margin-left:auto;">開始 30 秒閃擊！</button>
         </div>
         <div id="blitz-arena" class="hidden" style="text-align:center;">
           <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:10px;">
             <span>⏱️ <span id="blitz-timer" style="color:var(--saffron); font-size:1.15rem;">30</span>s</span>
-            <span id="blitz-combo" style="color:var(--gold-bright);">Combo x0</span>
+            <span id="blitz-combo" style="color:var(--gold-bright);">連擊 x0</span>
             <span>🎯 <span id="blitz-score" style="color:#6EE7B7; font-size:1.15rem;">0</span></span>
           </div>
-          <div id="blitz-prompt" class="thai-text" style="font-size:3rem; font-weight:700; background:var(--lotus-cream); color:var(--ink); border:3px solid var(--gold); border-radius:14px; padding:16px; max-width:260px; margin:0 auto 14px; cursor:pointer;" title="Tap to replay audio">ก</div>
+          <div id="blitz-prompt" class="thai-text" style="font-size:3rem; font-weight:700; background:var(--lotus-cream); color:var(--ink); border:3px solid var(--gold); border-radius:14px; padding:16px; max-width:260px; margin:0 auto 14px; cursor:pointer;" title="撳嚟重播讀音">ก</div>
           <div id="blitz-choices" class="grid-2" style="max-width:440px; margin:0 auto;"></div>
         </div>
         <div id="blitz-result" class="hidden" style="text-align:center; padding:14px; background:rgba(15,23,42,0.7); border:1px solid var(--gold); border-radius:12px;">
-          <h3 style="margin:0 0 6px; color:var(--gold-bright);">Blitz Complete!</h3>
+          <h3 style="margin:0 0 6px; color:var(--gold-bright);">閃擊完成！</h3>
           <p id="blitz-res-txt" style="margin:0 0 12px; font-size:0.9rem;"></p>
-          <button class="siam-btn btn-gold" id="blitz-retry-btn">Run Again</button>
+          <button class="siam-btn btn-gold" id="blitz-retry-btn">再嚟一次</button>
         </div>
       </div>
     </section>
@@ -867,14 +867,14 @@
     <section id="tab-scenarios" class="tab-section">
       <div class="section-banner">
         <div>
-          <h2 class="royal-font">🛺 5 REAL-WORLD TRAVEL SCENARIOS</h2>
-          <p>Authentic multi-turn dialogues across Bangkok &amp; Chiang Mai. Preview any choice with 🔊 or enable 8s CIA Stress Mode.</p>
+          <h2 class="royal-font">🛺 5 個真實旅行場面</h2>
+          <p>曼谷同清邁嘅真實多輪對話。撳 🔊 可以預聽任何選項，或者開 8 秒 CIA 高壓模式。</p>
         </div>
       </div>
 
       <div class="temple-panel" style="padding:10px 14px; margin-bottom:14px; display:flex; align-items:center; flex-wrap:wrap; gap:10px;">
-        <button class="ctrl-chip" id="btn-stress-mode">🔥 CIA High-Pressure Mode (8s Timer + Hide Phonetics): OFF</button>
-        <span style="font-size:0.78rem; color:#94A3B8; margin-left:auto;">Local staff lines auto-speak after rendering</span>
+        <button class="ctrl-chip" id="btn-stress-mode">🔥 CIA 高壓模式（8 秒倒數＋隱藏拼音）：關</button>
+        <span style="font-size:0.78rem; color:#94A3B8; margin-left:auto;">店員對白會喺出題之後自動讀出</span>
       </div>
 
       <div id="scenario-list" class="grid-3"></div>
@@ -882,12 +882,12 @@
       <div id="scenario-stage" class="hidden">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
           <strong id="sc-title" style="color:var(--gold-bright); font-size:1.06rem;"></strong>
-          <button class="siam-btn btn-outline" id="sc-back-btn" style="padding:6px 12px; font-size:0.8rem;">← All Scenarios</button>
+          <button class="siam-btn btn-outline" id="sc-back-btn" style="padding:6px 12px; font-size:0.8rem;">← 返回所有場面</button>
         </div>
 
         <div id="sc-stress-bar" class="stress-bar hidden">
           <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.86rem; color:#FDBA74;">
-            <span>🔥 CIA HIGH-PRESSURE COUNTDOWN</span>
+            <span>🔥 CIA 高壓倒數</span>
             <span id="sc-timer-num">8.0s</span>
           </div>
           <div class="stress-track"><div class="stress-fill" id="sc-timer-fill" style="width:100%;"></div></div>
@@ -897,8 +897,8 @@
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
             <span id="sc-npc-role" style="background:#0F172A; color:var(--gold-bright); padding:3px 10px; border-radius:6px; font-size:0.78rem; font-weight:700;"></span>
             <div style="display:flex; gap:6px;">
-              <button class="mini-btn play" id="sc-replay-npc">🔊 Replay</button>
-              <button class="mini-btn" id="sc-peek-btn">👀 Hint</button>
+              <button class="mini-btn play" id="sc-replay-npc">🔊 重播</button>
+              <button class="mini-btn" id="sc-peek-btn">👀 睇意思</button>
             </div>
           </div>
           <div id="sc-npc-th" class="thai-text" style="font-size:1.3rem; font-weight:700;"></div>
@@ -911,7 +911,7 @@
         <div id="sc-feedback" class="temple-panel hidden" style="padding:14px; margin-top:12px;">
           <div id="sc-fb-title" style="font-weight:700; font-size:1rem; margin-bottom:6px;"></div>
           <div id="sc-fb-desc" style="font-size:0.86rem; color:#CBD5E1; line-height:1.45; margin-bottom:12px;"></div>
-          <button class="siam-btn btn-gold" id="sc-next-btn">Continue ➔</button>
+          <button class="siam-btn btn-gold" id="sc-next-btn">繼續 ➔</button>
         </div>
       </div>
     </section>
@@ -920,37 +920,37 @@
     <section id="tab-drills" class="tab-section">
       <div class="section-banner">
         <div>
-          <h2 class="royal-font">⚡ CIA TRAINING GROUND // ACTIVE DRILLS</h2>
-          <p>Train pure ear-to-meaning speed in Blind Listening, or build fluent mouth cadence in 3-Speed Shadowing.</p>
+          <h2 class="royal-font">⚡ CIA 特訓場 // 實戰操練</h2>
+          <p>盲聽練你聽到即明嘅速度，三速跟讀練你講得順嘅節奏。</p>
         </div>
       </div>
 
       <div class="subtab-bar">
-        <button class="ctrl-chip gold-on drill-sub-btn" data-dmode="blind">🎧 Extreme Blind-Listening</button>
-        <button class="ctrl-chip drill-sub-btn" data-dmode="shadow">🎙️ 3-Speed Shadowing Combo</button>
+        <button class="ctrl-chip gold-on drill-sub-btn" data-dmode="blind">🎧 極限盲聽</button>
+        <button class="ctrl-chip drill-sub-btn" data-dmode="shadow">🎙️ 三速影子跟讀連擊</button>
       </div>
 
       <!-- Mode A: Extreme Blind-Listening Counterattack -->
       <div id="drill-blind" class="temple-panel" style="padding:16px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
           <div>
-            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎧 Extreme Blind-Listening Counterattack</strong>
-            <span id="blind-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Best: 0</span>
-            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">Zero text displayed until answered. Identify 5 spoken Thai travel phrases under a 10s timer.</div>
+            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎧 極限盲聽反擊</strong>
+            <span id="blind-best" style="margin-left:8px; background:rgba(16,185,129,0.2); border:1px solid var(--jade); color:#A7F3D0; padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">最高分：0</span>
+            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">答之前唔顯示任何文字。10 秒之內聽出 5 句泰文旅行說話嘅意思。</div>
           </div>
-          <button class="siam-btn btn-saffron" id="blind-start-btn">Start 5-Round Drill</button>
+          <button class="siam-btn btn-saffron" id="blind-start-btn">開始 5 題特訓</button>
         </div>
 
         <div id="blind-arena" class="hidden">
           <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:8px; font-size:0.88rem;">
-            <span>Round: <span id="blind-prog">1 / 5</span></span>
+            <span>題數： <span id="blind-prog">1 / 5</span></span>
             <span>⏱️ <span id="blind-timer" style="color:var(--saffron);">10</span>s</span>
-            <span>Combo: <span id="blind-combo" style="color:var(--gold-bright);">x1</span></span>
+            <span>連擊： <span id="blind-combo" style="color:var(--gold-bright);">x1</span></span>
           </div>
           <div class="blind-box">
-            <div style="font-size:0.74rem; letter-spacing:2px; color:var(--gold-bright); font-weight:700;">CLASSIFIED AUDIO // NO TEXT</div>
-            <button class="siam-btn btn-gold" id="blind-replay-btn" style="margin-top:10px;">🔊 Replay Spoken Thai</button>
-            <div id="blind-redacted" class="redacted">██████████ [TEXT REDACTED] ██████████</div>
+            <div style="font-size:0.74rem; letter-spacing:2px; color:var(--gold-bright); font-weight:700;">機密語音 // 冇文字</div>
+            <button class="siam-btn btn-gold" id="blind-replay-btn" style="margin-top:10px;">🔊 重播泰文語音</button>
+            <div id="blind-redacted" class="redacted">██████████ [文字已遮蔽] ██████████</div>
             <div id="blind-reveal" class="hidden" style="margin-top:10px;">
               <div id="blind-rev-th" class="thai-text" style="font-size:1.3rem; font-weight:700; color:var(--gold-bright);"></div>
               <div id="blind-rev-phon" class="phonetic-text" style="font-size:0.8rem; color:#CBD5E1; font-family:monospace;"></div>
@@ -964,27 +964,27 @@
       <div id="drill-shadow" class="temple-panel hidden" style="padding:16px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
           <div>
-            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎙️ 3-Speed Progressive Shadowing Combo</strong>
-            <span id="sh-best" style="margin-left:8px; background:rgba(212,175,55,0.2); border:1px solid var(--gold); color:var(--gold-bright); padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">Max Combo: 0</span>
-            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">Cycles each phrase through 0.75x → 1.0x → 1.2x to lock in natural Bangkok cadence.</div>
+            <strong style="color:var(--gold-bright); font-size:1.05rem;">🎙️ 三速漸進影子跟讀連擊</strong>
+            <span id="sh-best" style="margin-left:8px; background:rgba(212,175,55,0.2); border:1px solid var(--gold); color:var(--gold-bright); padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700;">最高連擊：0</span>
+            <div style="font-size:0.8rem; color:#94A3B8; margin-top:2px;">每句用 0.75x → 1.0x → 1.2x 輪住讀，鎖定曼谷人自然嘅講嘢節奏。</div>
           </div>
-          <button class="siam-btn btn-outline" id="sh-new-set">🎲 New 5-Phrase Set</button>
+          <button class="siam-btn btn-outline" id="sh-new-set">🎲 換新 5 句</button>
         </div>
 
         <div class="cream-card" style="padding:16px; text-align:center; margin-bottom:12px;">
           <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:8px;">
-            <span id="sh-prog">Phrase: 1 / 5</span>
+            <span id="sh-prog">句數：1 / 5</span>
             <span id="sh-speed-tag" style="background:#0F172A; color:var(--gold-bright); padding:2px 10px; border-radius:99px;">0.75x → 1.0x → 1.2x</span>
           </div>
-          <div id="sh-cadence" style="display:inline-block; background:var(--saffron); color:#FFF; padding:4px 12px; border-radius:99px; font-size:0.82rem; font-weight:700; margin-bottom:10px;">Ready for Shadowing Cadence</div>
+          <div id="sh-cadence" style="display:inline-block; background:var(--saffron); color:#FFF; padding:4px 12px; border-radius:99px; font-size:0.82rem; font-weight:700; margin-bottom:10px;">準備好跟讀節奏</div>
           <div id="sh-th" class="thai-text" style="font-size:1.5rem; font-weight:700;"></div>
           <div id="sh-phon" class="phonetic-text" style="font-size:0.84rem; color:#9A3412; font-family:monospace; margin-top:2px;"></div>
           <div id="sh-en" style="font-size:0.95rem; font-weight:700; color:#0F766E; margin-top:6px;"></div>
         </div>
 
         <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
-          <button class="siam-btn btn-gold" id="sh-run-btn">🔊 Run 3-Speed Cycle (0.75x→1.0x→1.2x)</button>
-          <button class="siam-btn btn-jade" id="sh-done-btn">✅ Completed Aloud (+20 XP)</button>
+          <button class="siam-btn btn-gold" id="sh-run-btn">🔊 開始三速跟讀（0.75x→1.0x→1.2x）</button>
+          <button class="siam-btn btn-jade" id="sh-done-btn">✅ 跟讀完成（+20 XP）</button>
         </div>
       </div>
     </section>
@@ -992,12 +992,12 @@
   </main>
 
   <!-- Mobile Bottom Navigation -->
-  <nav class="mobile-nav" aria-label="Mobile Navigation">
-    <button class="nav-tab active" data-tab="hq"><span class="tab-ico">🪷</span>HQ</button>
-    <button class="nav-tab" data-tab="phrases"><span class="tab-ico">🍜</span>Phrases</button>
-    <button class="nav-tab" data-tab="script"><span class="tab-ico">ก</span>Script</button>
-    <button class="nav-tab" data-tab="scenarios"><span class="tab-ico">🛺</span>Scenarios</button>
-    <button class="nav-tab" data-tab="drills"><span class="tab-ico">⚡</span>Drills</button>
+  <nav class="mobile-nav" aria-label="手機導航">
+    <button class="nav-tab active" data-tab="hq"><span class="tab-ico">🪷</span>總部</button>
+    <button class="nav-tab" data-tab="phrases"><span class="tab-ico">🍜</span>語塊</button>
+    <button class="nav-tab" data-tab="script"><span class="tab-ico">ก</span>文字</button>
+    <button class="nav-tab" data-tab="scenarios"><span class="tab-ico">🛺</span>場面</button>
+    <button class="nav-tab" data-tab="drills"><span class="tab-ico">⚡</span>特訓</button>
   </nav>
 
   <!-- Toast Notification -->
@@ -1007,22 +1007,22 @@
   <div id="backup-modal" class="modal-overlay">
     <div class="modal-card">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-        <strong class="royal-font" style="color:var(--gold-bright); font-size:1.05rem;">💾 LOCAL SAVE &amp; BACKUP</strong>
+        <strong class="royal-font" style="color:var(--gold-bright); font-size:1.05rem;">💾 本機存檔同備份</strong>
         <button class="siam-btn btn-outline" id="bk-close" style="padding:4px 10px; font-size:0.78rem;">✕</button>
       </div>
       <p style="font-size:0.82rem; color:#CBD5E1; margin:0 0 10px; line-height:1.45;">
-        Progress auto-saves locally on this device (<code>siam_thai_agent_v1</code>). Copy your Save Code or download a <code>.json</code> file to transfer between devices.
+        進度會自動存喺呢部機（<code>siam_thai_agent_v1</code>）。複製存檔碼或者下載 <code>.json</code> 檔，就可以搬去另一部機。
       </p>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
-        <button class="siam-btn btn-gold" id="bk-copy" style="font-size:0.8rem;">📋 Copy Save Code</button>
-        <button class="siam-btn btn-jade" id="bk-download" style="font-size:0.8rem;">⬇️ Download .json</button>
+        <button class="siam-btn btn-gold" id="bk-copy" style="font-size:0.8rem;">📋 複製存檔碼</button>
+        <button class="siam-btn btn-jade" id="bk-download" style="font-size:0.8rem;">⬇️ 下載 .json</button>
       </div>
-      <label style="display:block; font-size:0.78rem; color:var(--gold-bright); font-weight:700; margin-bottom:4px;">Save Code (Base64 / JSON):</label>
-      <textarea id="bk-code" class="code-area" placeholder="Paste your backup code here to restore..."></textarea>
+      <label style="display:block; font-size:0.78rem; color:var(--gold-bright); font-weight:700; margin-bottom:4px;">存檔碼（Base64 / JSON）：</label>
+      <textarea id="bk-code" class="code-area" placeholder="貼上你嘅備份碼嚟還原……"></textarea>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center;">
-        <button class="siam-btn btn-saffron" id="bk-restore" style="font-size:0.8rem;">♻️ Restore from Code</button>
+        <button class="siam-btn btn-saffron" id="bk-restore" style="font-size:0.8rem;">♻️ 用存檔碼還原</button>
         <label class="siam-btn btn-outline" style="font-size:0.8rem; cursor:pointer;">
-          ⬆️ Upload .json
+          ⬆️ 上載 .json
           <input type="file" id="bk-upload" accept=".json,application/json" style="display:none;" />
         </label>
       </div>
@@ -1033,11 +1033,11 @@
   <!-- Reset Confirm Modal -->
   <div id="reset-modal" class="modal-overlay">
     <div class="modal-card" style="max-width:380px;">
-      <h3 style="margin:0 0 8px; color:var(--gold-bright);">⚠️ Reset All Local Progress?</h3>
-      <p style="margin:0 0 14px; font-size:0.86rem; color:#CBD5E1; line-height:1.45;">This clears your XP, Lotus Radar stats, mastered phrases, consonants, and high scores on this device.</p>
+      <h3 style="margin:0 0 8px; color:var(--gold-bright);">⚠️ 重置所有本機進度？</h3>
+      <p style="margin:0 0 14px; font-size:0.86rem; color:#CBD5E1; line-height:1.45;">呢個動作會清走呢部機上面嘅 XP、蓮花雷達數據、已掌握語塊同子音、仲有最高分紀錄。</p>
       <div style="display:flex; gap:8px; justify-content:flex-end;">
-        <button class="siam-btn btn-outline" id="rst-cancel">Cancel</button>
-        <button class="siam-btn btn-saffron" id="rst-confirm">Confirm Reset</button>
+        <button class="siam-btn btn-outline" id="rst-cancel">取消</button>
+        <button class="siam-btn btn-saffron" id="rst-confirm">確認重置</button>
       </div>
     </div>
   </div>
@@ -1278,7 +1278,7 @@
           if (tok !== tokenCounter) return;
           started = true;
           clearTimeout(watchdog);
-          setStatus('Online Native', true);
+          setStatus('線上真人聲', true);
         };
         audioEl.onended = () => {
           if (tok !== tokenCounter) return;
@@ -1337,7 +1337,7 @@
             if (tok !== tokenCounter) return;
             started = true;
             clearTimeout(watchdog);
-            setStatus('System TTS', true);
+            setStatus('系統語音', true);
           };
           u.onend = () => {
             if (tok !== tokenCounter) return;
@@ -1369,7 +1369,7 @@
         const onEnd = opts.onEnd || null;
         const failAll = () => {
           if (tok !== tokenCounter) return;
-          setStatus('Check Volume', false);
+          setStatus('檢查音量', false);
           if (onEnd) setTimeout(onEnd, 700);
         };
 
@@ -1389,93 +1389,93 @@
     // 3. DATA: 32 MODERN SPOKEN THAI PHRASES + SLOT FRAMES
     // =========================================================================
     const CATEGORIES = [
-      { id: 'all', label: 'All (32)' },
-      { id: 'survival', label: '🙏 Survival' },
-      { id: 'food', label: '🍜 Street Food & Cafe' },
-      { id: 'shop', label: '🏪 7-Eleven & Shop' },
-      { id: 'transit', label: '🛺 Transit' },
-      { id: 'social', label: '🏨 Hotel & Social' }
+      { id: 'all', label: '全部（32）' },
+      { id: 'survival', label: '🙏 生存必備' },
+      { id: 'food', label: '🍜 街頭美食同咖啡' },
+      { id: 'shop', label: '🏪 便利店同購物' },
+      { id: 'transit', label: '🛺 交通' },
+      { id: 'social', label: '🏨 酒店同社交' }
     ];
 
     const PHRASES = [
       // Survival (6)
-      { id: 'p1', cat: 'survival', th: 'สวัสดี{P}', phon: 'sà-wàt-dii {p}', en: 'Hello / Hi', note: 'Universal polite greeting anytime of day.' },
-      { id: 'p2', cat: 'survival', th: 'ขอบคุณ{P}', phon: 'khɔ̀ɔp-khun {p}', en: 'Thank you', note: 'Add มาก (mâak) before the particle for "thank you very much".' },
-      { id: 'p3', cat: 'survival', th: 'ขอโทษ{P}', phon: 'khɔ̌ɔ-thôot {p}', en: 'Excuse me / Sorry', note: 'Use to get past someone in a crowd or politely get attention.' },
-      { id: 'p4', cat: 'survival', th: 'ไม่เป็นไร{P}', phon: 'mâi pen rai {p}', en: 'No problem / It’s fine', note: 'The ultimate Thai phrase for "you’re welcome" or "never mind".' },
-      { id: 'p5', cat: 'survival', th: 'เอาอันนี้{P}', phon: 'ao an-níi {p}', en: 'I’ll take this one', note: 'Point at street food or market items and say this—100% natural.' },
-      { id: 'p6', cat: 'survival', th: 'พูดไทยได้นิดหน่อย{P}', phon: 'phûut thai dâi nít-nɔ̀i {p}', en: 'I speak a little Thai', note: 'Instantly wins smiles from locals and slows down their speech.' },
+      { id: 'p1', cat: 'survival', th: 'สวัสดี{P}', phon: 'sà-wàt-dii {p}', en: '你好', note: '全日任何時間都用得嘅禮貌招呼。' },
+      { id: 'p2', cat: 'survival', th: 'ขอบคุณ{P}', phon: 'khɔ̀ɔp-khun {p}', en: '多謝', note: '喺尾音之前加 มาก（mâak），就係「非常多謝」。' },
+      { id: 'p3', cat: 'survival', th: 'ขอโทษ{P}', phon: 'khɔ̌ɔ-thôot {p}', en: '唔好意思 / 對唔住', note: '人多擠過去，或者禮貌咁叫人注意嗰陣用。' },
+      { id: 'p4', cat: 'survival', th: 'ไม่เป็นไร{P}', phon: 'mâi pen rai {p}', en: '冇問題 / 唔緊要', note: '泰文入面最萬能嗰句：唔使客氣、唔緊要都係佢。' },
+      { id: 'p5', cat: 'survival', th: 'เอาอันนี้{P}', phon: 'ao an-níi {p}', en: '我要呢個', note: '指住街邊小食或者市集啲嘢咁講，100% 自然。' },
+      { id: 'p6', cat: 'survival', th: 'พูดไทยได้นิดหน่อย{P}', phon: 'phûut thai dâi nít-nɔ̀i {p}', en: '我識講少少泰文', note: '一講本地人即刻笑，仲會自動講慢啲。' },
 
       // Street Food & Cafes (8)
-      { id: 'p7', cat: 'food', th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', en: 'Not spicy, please', note: 'Softening with นะ (ná) sounds warm and local.' },
-      { id: 'p8', cat: 'food', th: 'เผ็ดนิดหน่อย{P}', phon: 'phèt nít-nɔ̀i {p}', en: 'A little spicy', note: 'Still has a kick in Thailand—great for Pad Kra Pao or Som Tum.' },
-      { id: 'p9', cat: 'food', th: 'ไม่ใส่ผักชีนะ{P}', phon: 'mâi sài phàk-chii ná {p}', en: 'No cilantro, please', note: 'Swap ผักชี for ถั่ว (peanuts) or น้ำตาล (sugar) anytime.' },
-      { id: 'p10', cat: 'food', th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', en: 'Less sweet', note: 'Essential at Thai tea & coffee stalls (default is very sweet!).' },
-      { id: 'p11', cat: 'food', th: 'เอาแก้วนึง{P}', phon: 'ao kɛ̂ɛo nʉng {p}', en: 'One cup, please', note: 'Spoken Thai shortens หนึ่ง (one) to นึง (nʉng).' },
-      { id: 'p12', cat: 'food', th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', en: 'Check / Bill please', note: 'Far more common in daily life than textbook เก็บเงิน.' },
-      { id: 'p13', cat: 'food', th: 'อร่อยมากเลย{P}', phon: 'à-rɔ̀i mâak ləəi {p}', en: 'So delicious!', note: 'Adding เลย (ləəi) makes your compliment sound genuinely Thai.' },
-      { id: 'p14', cat: 'food', th: 'ขอน้ำเปล่าขวดนึง{P}', phon: 'khɔ̌ɔ nám-plào khùat nʉng {p}', en: 'One bottle of water, please', note: 'น้ำเปล่า = plain water. Add น้ำแข็ง (nám-khɛ̌ng) for ice.' },
+      { id: 'p7', cat: 'food', th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', en: '唔好辣，唔該', note: '加個 นะ（ná）軟化語氣，聽落親切又地道。' },
+      { id: 'p8', cat: 'food', th: 'เผ็ดนิดหน่อย{P}', phon: 'phèt nít-nɔ̀i {p}', en: '少少辣', note: '喺泰國「少少辣」都仲有啲勁，啱晒打拋豬同青木瓜沙律。' },
+      { id: 'p9', cat: 'food', th: 'ไม่ใส่ผักชีนะ{P}', phon: 'mâi sài phàk-chii ná {p}', en: '唔好芫荽，唔該', note: '將 ผักชี 換做 ถั่ว（花生）或者 น้ำตาล（糖）都得。' },
+      { id: 'p10', cat: 'food', th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', en: '少甜', note: '泰式奶茶同咖啡檔必備，預設真係甜到爆！' },
+      { id: 'p11', cat: 'food', th: 'เอาแก้วนึง{P}', phon: 'ao kɛ̂ɛo nʉng {p}', en: '一杯，唔該', note: '口語會將 หนึ่ง（一）縮短做 นึง（nʉng）。' },
+      { id: 'p12', cat: 'food', th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', en: '埋單，唔該', note: '日常生活中比教科書嘅 เก็บเงิน 常用好多。' },
+      { id: 'p13', cat: 'food', th: 'อร่อยมากเลย{P}', phon: 'à-rɔ̀i mâak ləəi {p}', en: '好好味呀！', note: '加個 เลย（ləəi），讚人嗰陣即刻泰味十足。' },
+      { id: 'p14', cat: 'food', th: 'ขอน้ำเปล่าขวดนึง{P}', phon: 'khɔ̌ɔ nám-plào khùat nʉng {p}', en: '一支水，唔該', note: 'น้ำเปล่า 即係清水。想要冰就加 น้ำแข็ง（nám-khɛ̌ng）。' },
 
       // 7-Eleven & Shopping (7)
-      { id: 'p15', cat: 'shop', th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', en: 'No bag, thanks', note: '7-Eleven staff always ask if you want a bag—say this cleanly.' },
-      { id: 'p16', cat: 'shop', th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', en: 'Microwave it too, please', note: 'Short for microwave—used for 7-Eleven toasties & ready meals.' },
-      { id: 'p17', cat: 'shop', th: 'สแกนจ่ายได้ไหม{PQ}', phon: 'sà-kɛɛn jài dâi mǎi {pq}', en: 'Can I pay by QR scan?', note: 'PromptPay QR is everywhere in Thailand, even tiny stalls.' },
-      { id: 'p18', cat: 'shop', th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', en: 'Just looking', note: 'Polite, friendly way to browse night markets without pressure.' },
-      { id: 'p19', cat: 'shop', th: 'เท่าไหร่{PQ}', phon: 'thâo-rài {pq}', en: 'How much is it?', note: 'Short, punchy, and used everywhere from markets to taxis.' },
-      { id: 'p20', cat: 'shop', th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', en: 'Can you lower the price a bit?', note: 'Always smile when bargaining at night markets!' },
-      { id: 'p21', cat: 'shop', th: 'รับบัตรไหม{PQ}', phon: 'ráp bàt mǎi {pq}', en: 'Do you take card?', note: 'Super quick way to check before ordering at cafes or shops.' },
+      { id: 'p15', cat: 'shop', th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', en: '唔使袋，多謝', note: '便利店職員一定會問要唔要袋，咁答最爽快。' },
+      { id: 'p16', cat: 'shop', th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', en: '幫我叮埋，唔該', note: '微波爐嘅簡稱，便利店三文治同叮飯都用佢。' },
+      { id: 'p17', cat: 'shop', th: 'สแกนจ่ายได้ไหม{PQ}', phon: 'sà-kɛɛn jài dâi mǎi {pq}', en: '可唔可以掃 QR 俾錢？', note: 'PromptPay QR 喺泰國周圍都有，連細檔仔都收。' },
+      { id: 'p18', cat: 'shop', th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', en: '睇下啫', note: '行夜市唔想有壓力，咁講禮貌又友善。' },
+      { id: 'p19', cat: 'shop', th: 'เท่าไหร่{PQ}', phon: 'thâo-rài {pq}', en: '幾多錢？', note: '短而有力，市集到搭的士都用得。' },
+      { id: 'p20', cat: 'shop', th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', en: '平少少得唔得？', note: '喺夜市講價記得笑住講！' },
+      { id: 'p21', cat: 'shop', th: 'รับบัตรไหม{PQ}', phon: 'ráp bàt mǎi {pq}', en: '收唔收卡？', note: '喺咖啡店或者鋪頭落單之前，快速問一句。' },
 
       // Transit (5)
-      { id: 'p22', cat: 'transit', th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', en: 'Turn on the meter, please', note: 'Say calmly right as you get into a Bangkok street taxi.' },
-      { id: 'p23', cat: 'transit', th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', en: 'You can stop right here', note: 'Natural way to tell Grab or taxi drivers where to pull over.' },
-      { id: 'p24', cat: 'transit', th: 'ไปสถานีรถไฟฟ้า{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa {p}', en: 'Go to the BTS/MRT station', note: 'Replace the destination with your hotel or mall name.' },
-      { id: 'p25', cat: 'transit', th: 'ตรงไปเรื่อยๆ {P}', phon: 'trong pai rʉ̂ai-rʉ̂ai {p}', en: 'Keep going straight', note: 'Handy for tuk-tuks and local songthaews.' },
-      { id: 'p26', cat: 'transit', th: 'ใกล้ถึงหรือยัง{PQ}', phon: 'klâi thʉ̌ng rʉ̌ʉ yang {pq}', en: 'Are we almost there?', note: 'Great for checking progress on longer rides.' },
+      { id: 'p22', cat: 'transit', th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', en: '開錶啦，唔該', note: '一上曼谷街邊的士就冷靜咁講。' },
+      { id: 'p23', cat: 'transit', th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', en: '喺呢度停就得', note: '同 Grab 或者的士司機講邊度停車嘅自然講法。' },
+      { id: 'p24', cat: 'transit', th: 'ไปสถานีรถไฟฟ้า{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa {p}', en: '去 BTS/MRT 站', note: '將目的地換做你酒店或者商場名就得。' },
+      { id: 'p25', cat: 'transit', th: 'ตรงไปเรื่อยๆ {P}', phon: 'trong pai rʉ̂ai-rʉ̂ai {p}', en: '一路直去', note: '搭篤篤同雙條車嗰陣好用。' },
+      { id: 'p26', cat: 'transit', th: 'ใกล้ถึงหรือยัง{PQ}', phon: 'klâi thʉ̌ng rʉ̌ʉ yang {pq}', en: '就嚟到未？', note: '車程長嗰陣問下進度啱晒。' },
 
       // Hotel & Social (6)
-      { id: 'p27', cat: 'social', th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', en: 'Can I leave my luggage?', note: 'Useful before check-in or after check-out at hotels.' },
-      { id: 'p28', cat: 'social', th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', en: 'Where is the restroom?', note: 'Clear, direct, and understood everywhere.' },
-      { id: 'p29', cat: 'social', th: 'ช่วยถ่ายรูปให้หน่อยได้ไหม{PQ}', phon: 'chûai thài-rûup hâi nɔ̀i dâi mǎi {pq}', en: 'Could you take a photo for me?', note: 'Polite everyday phrasing when asking strangers for a pic.' },
-      { id: 'p30', cat: 'social', th: 'มีไวไฟไหม{PQ}', phon: 'mii wai-fai mǎi {pq}', en: 'Do you have Wi-Fi?', note: 'Used constantly in Bangkok & Chiang Mai cafes.' },
-      { id: 'p31', cat: 'social', th: 'เช็คอิน{P}', phon: 'chék-in {p}', en: 'Checking in', note: 'Walk up to the front desk with your passport and say this.' },
-      { id: 'p32', cat: 'social', th: 'เจอกันนะ{P}', phon: 'jəə kan ná {p}', en: 'See you later!', note: 'Warm, casual goodbye with new friends or cafe regulars.' }
+      { id: 'p27', cat: 'social', th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', en: '可唔可以寄存行李？', note: '酒店未 check-in 或者 check-out 之後都用得着。' },
+      { id: 'p28', cat: 'social', th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', en: '洗手間喺邊？', note: '清楚直接，去到邊都有人明。' },
+      { id: 'p29', cat: 'social', th: 'ช่วยถ่ายรูปให้หน่อยได้ไหม{PQ}', phon: 'chûai thài-rûup hâi nɔ̀i dâi mǎi {pq}', en: '可唔可以幫我影張相？', note: '請陌生人幫手影相嘅禮貌日常講法。' },
+      { id: 'p30', cat: 'social', th: 'มีไวไฟไหม{PQ}', phon: 'mii wai-fai mǎi {pq}', en: '有冇 Wi-Fi？', note: '喺曼谷同清邁咖啡店成日用到。' },
+      { id: 'p31', cat: 'social', th: 'เช็คอิน{P}', phon: 'chék-in {p}', en: 'Check-in 呀', note: '拎住護照行去前台咁講就得。' },
+      { id: 'p32', cat: 'social', th: 'เจอกันนะ{P}', phon: 'jəə kan ná {p}', en: '遲啲見！', note: '同新朋友或者咖啡店熟客講再見，溫暖又隨和。' }
     ];
 
     const SLOT_FRAMES = [
       {
-        label: 'Order: เอา [X] {P}',
+        label: '落單：เอา [X] {P}',
         buildTh: s => `เอา${s.th} {P}`,
         buildPhon: s => `ao ${s.phon} {p}`,
-        buildEn: s => `I’ll have ${s.en}, please.`,
+        buildEn: s => `我要${s.en}，唔該。`,
         slots: [
-          { th: 'ชาไทยหวานน้อย', phon: 'chaa-thai wǎan nɔ́i', en: 'Thai iced tea, less sweet' },
-          { th: 'ผัดกะเพราไม่เผ็ด', phon: 'phàt kà-phrao mâi phèt', en: 'Pad Kra Pao, not spicy' },
-          { th: 'ข้าวซอยไก่', phon: 'khâo-sɔɔi kài', en: 'Chicken Khao Soi' },
-          { th: 'อเมริกาโน่เย็นไม่หวาน', phon: 'à-mee-rí-kaa-nôo yen mâi wǎan', en: 'Iced Americano, unsweetened' }
+          { th: 'ชาไทยหวานน้อย', phon: 'chaa-thai wǎan nɔ́i', en: '少甜泰式奶茶' },
+          { th: 'ผัดกะเพราไม่เผ็ด', phon: 'phàt kà-phrao mâi phèt', en: '唔辣打拋豬飯' },
+          { th: 'ข้าวซอยไก่', phon: 'khâo-sɔɔi kài', en: '雞肉咖喱麵' },
+          { th: 'อเมริกาโน่เย็นไม่หวาน', phon: 'à-mee-rí-kaa-nôo yen mâi wǎan', en: '無糖凍美式咖啡' }
         ]
       },
       {
-        label: 'Transit: ไป [PLACE] {P}',
+        label: '交通：ไป [地點] {P}',
         buildTh: s => `ไป${s.th} {P}`,
         buildPhon: s => `pai ${s.phon} {p}`,
-        buildEn: s => `Go to ${s.en}, please.`,
+        buildEn: s => `去${s.en}，唔該。`,
         slots: [
-          { th: 'สนามบิน', phon: 'sà-nǎam-bin', en: 'the airport' },
-          { th: 'สยามพารากอน', phon: 'sà-yǎam phaa-raa-kɔ̂n', en: 'Siam Paragon' },
-          { th: 'นิมมาน', phon: 'nim-maan', en: 'Nimman (Chiang Mai)' },
-          { th: 'ตลาดกลางคืน', phon: 'tà-làat klaang-khʉʉn', en: 'the night market' }
+          { th: 'สนามบิน', phon: 'sà-nǎam-bin', en: '機場' },
+          { th: 'สยามพารากอน', phon: 'sà-yǎam phaa-raa-kɔ̂n', en: '暹羅百麗宮' },
+          { th: 'นิมมาน', phon: 'nim-maan', en: '寧曼（清邁）' },
+          { th: 'ตลาดกลางคืน', phon: 'tà-làat klaang-khʉʉn', en: '夜市' }
         ]
       },
       {
-        label: 'No [ITEM]: ไม่ใส่ [X] นะ{P}',
+        label: '唔要 [食材]：ไม่ใส่ [X] นะ{P}',
         buildTh: s => `ไม่ใส่${s.th}นะ{P}`,
         buildPhon: s => `mâi sài ${s.phon} ná {p}`,
-        buildEn: s => `No ${s.en}, please.`,
+        buildEn: s => `唔好${s.en}，唔該。`,
         slots: [
-          { th: 'ผักชี', phon: 'phàk-chii', en: 'cilantro' },
-          { th: 'พริก', phon: 'phrík', en: 'chili' },
-          { th: 'น้ำตาล', phon: 'nám-taan', en: 'sugar' },
-          { th: 'ถั่ว', phon: 'thùa', en: 'peanuts' }
+          { th: 'ผักชี', phon: 'phàk-chii', en: '芫荽' },
+          { th: 'พริก', phon: 'phrík', en: '辣椒' },
+          { th: 'น้ำตาล', phon: 'nám-taan', en: '糖' },
+          { th: 'ถั่ว', phon: 'thùa', en: '花生' }
         ]
       }
     ];
@@ -1484,97 +1484,97 @@
     // 4. DATA: 5 TONES, 44 CONSONANTS BY CLASS, VOWELS & NUMERALS
     // =========================================================================
     const TONES = [
-      { name: 'Mid (สามัญ)', desc: 'Flat, relaxed mid pitch', ex: 'คา', phon: 'khaa', en: 'stuck / thatch grass', path: 'M10,30 L90,30' },
-      { name: 'Low (เอก)', desc: 'Low, steady, drops slightly', ex: 'ข่า', phon: 'khàa', en: 'galangal (herb)', path: 'M10,36 Q50,44 90,46' },
-      { name: 'Falling (โท)', desc: 'Rises high then drops sharply', ex: 'ค่า', phon: 'khâa', en: 'value / fee', path: 'M10,24 Q45,6 90,48' },
-      { name: 'High (ตรี)', desc: 'High pitch, edges upward', ex: 'ค้า', phon: 'kháa', en: 'to trade / sell', path: 'M10,22 Q55,14 90,8' },
-      { name: 'Rising (จัตวา)', desc: 'Dips low then rises up', ex: 'ขา', phon: 'khǎa', en: 'leg', path: 'M10,36 Q45,50 90,10' }
+      { name: '中平聲（สามัญ）', desc: '平穩放鬆嘅中音', ex: 'คา', phon: 'khaa', en: '卡住 / 茅草', path: 'M10,30 L90,30' },
+      { name: '低聲（เอก）', desc: '低沉平穩，微微向下', ex: 'ข่า', phon: 'khàa', en: '南薑（香草）', path: 'M10,36 Q50,44 90,46' },
+      { name: '降聲（โท）', desc: '先升到高再急跌', ex: 'ค่า', phon: 'khâa', en: '價值 / 費用', path: 'M10,24 Q45,6 90,48' },
+      { name: '高聲（ตรี）', desc: '高音，尾段微微上揚', ex: 'ค้า', phon: 'kháa', en: '做生意 / 賣', path: 'M10,22 Q55,14 90,8' },
+      { name: '升聲（จัตวา）', desc: '先沉低再升上去', ex: 'ขา', phon: 'khǎa', en: '腳', path: 'M10,36 Q45,50 90,10' }
     ];
 
     const MINIMAL_PAIRS = [
-      { title: 'Classic 5-Tone Set (khaa)', items: [
-        { th: 'คา', phon: 'khaa (Mid)', en: 'stuck' },
-        { th: 'ข่า', phon: 'khàa (Low)', en: 'galangal' },
-        { th: 'ค่า', phon: 'khâa (Fall)', en: 'price/fee' },
-        { th: 'ค้า', phon: 'kháa (High)', en: 'trade' },
-        { th: 'ขา', phon: 'khǎa (Rise)', en: 'leg' }
+      { title: '經典五聲組（khaa）', items: [
+        { th: 'คา', phon: 'khaa（中平）', en: '卡住' },
+        { th: 'ข่า', phon: 'khàa（低）', en: '南薑' },
+        { th: 'ค่า', phon: 'khâa（降）', en: '價錢/費用' },
+        { th: 'ค้า', phon: 'kháa（高）', en: '做生意' },
+        { th: 'ขา', phon: 'khǎa (Rise)', en: '腳' }
       ]},
-      { title: 'Travel Survival: Come / Horse / Dog', items: [
-        { th: 'มา', phon: 'maa (Mid)', en: 'come' },
-        { th: 'ม้า', phon: 'máa (High)', en: 'horse' },
-        { th: 'หมา', phon: 'mǎa (Rise)', en: 'dog' }
+      { title: '旅行生存組：嚟 / 馬 / 狗', items: [
+        { th: 'มา', phon: 'maa（中平）', en: '嚟' },
+        { th: 'ม้า', phon: 'máa（高）', en: '馬' },
+        { th: 'หมา', phon: 'mǎa（升）', en: '狗' }
       ]},
-      { title: 'Directions: Near vs Far!', items: [
-        { th: 'ใกล้', phon: 'klâi (Fall)', en: 'near / close' },
-        { th: 'ไกล', phon: 'klai (Mid)', en: 'far away' }
+      { title: '方向組：近定遠！', items: [
+        { th: 'ใกล้', phon: 'klâi（降）', en: '近' },
+        { th: 'ไกล', phon: 'klai（中平）', en: '遠' }
       ]},
-      { title: 'Shopping: Tiger / Shirt / Mat', items: [
-        { th: 'เสือ', phon: 'sʉ̌a (Rise)', en: 'tiger' },
-        { th: 'เสื้อ', phon: 'sʉ̂a (Fall)', en: 'shirt' },
-        { th: 'เสื่อ', phon: 'sʉ̀a (Low)', en: 'mat' }
+      { title: '購物組：老虎 / 衫 / 墊', items: [
+        { th: 'เสือ', phon: 'sʉ̌a（升）', en: '老虎' },
+        { th: 'เสื้อ', phon: 'sʉ̂a（降）', en: '衫' },
+        { th: 'เสื่อ', phon: 'sʉ̀a（低）', en: '墊' }
       ]}
     ];
 
     const CONSONANTS = [
-      // Mid Class (9)
-      { c: 'ก', name: 'ก ไก่ (ko kai)', s: 'k', cls: 'mid', word: 'ไก่', en: 'chicken' },
-      { c: 'จ', name: 'จ จาน (cho chan)', s: 'j', cls: 'mid', word: 'จาน', en: 'plate' },
-      { c: 'ฎ', name: 'ฎ ชฎา (do cha-da)', s: 'd', cls: 'mid', word: 'ชฎา', en: 'headdress' },
-      { c: 'ฏ', name: 'ฏ ปฏัก (to pa-tak)', s: 't', cls: 'mid', word: 'ปฏัก', en: 'goad' },
-      { c: 'ด', name: 'ด เด็ก (do dek)', s: 'd', cls: 'mid', word: 'เด็ก', en: 'child' },
-      { c: 'ต', name: 'ต เต่า (to tao)', s: 't', cls: 'mid', word: 'เต่า', en: 'turtle' },
-      { c: 'บ', name: 'บ ใบไม้ (bo bai-mai)', s: 'b', cls: 'mid', word: 'ใบไม้', en: 'leaf' },
-      { c: 'ป', name: 'ป ปลา (po pla)', s: 'p', cls: 'mid', word: 'ปลา', en: 'fish' },
-      { c: 'อ', name: 'อ อ่าง (o ang)', s: 'silent/ɔ', cls: 'mid', word: 'อ่าง', en: 'basin' },
-      // High Class (11)
-      { c: 'ข', name: 'ข ไข่ (kho khai)', s: 'kh', cls: 'high', word: 'ไข่', en: 'egg' },
-      { c: 'ฃ', name: 'ฃ ขวด (kho khuat)', s: 'kh', cls: 'high', word: 'ขวด', en: 'bottle (obsolete)' },
-      { c: 'ฉ', name: 'ฉ ฉิ่ง (cho ching)', s: 'ch', cls: 'high', word: 'ฉิ่ง', en: 'cymbal' },
-      { c: 'ฐ', name: 'ฐ ฐาน (tho than)', s: 'th', cls: 'high', word: 'ฐาน', en: 'pedestal' },
-      { c: 'ถ', name: 'ถ ถุง (tho thung)', s: 'th', cls: 'high', word: 'ถุง', en: 'bag' },
-      { c: 'ผ', name: 'ผ ผึ้ง (pho phueng)', s: 'ph', cls: 'high', word: 'ผึ้ง', en: 'bee' },
-      { c: 'ฝ', name: 'ฝ ฝา (fo fa)', s: 'f', cls: 'high', word: 'ฝา', en: 'lid' },
-      { c: 'ศ', name: 'ศ ศาลา (so sala)', s: 's', cls: 'high', word: 'ศาลา', en: 'pavilion' },
-      { c: 'ษ', name: 'ษ ฤาษี (so rue-si)', s: 's', cls: 'high', word: 'ฤาษี', en: 'hermit' },
-      { c: 'ส', name: 'ส เสือ (so suea)', s: 's', cls: 'high', word: 'เสือ', en: 'tiger' },
-      { c: 'ห', name: 'ห หีบ (ho hip)', s: 'h', cls: 'high', word: 'หีบ', en: 'chest/box' },
-      // Low Class (24)
-      { c: 'ค', name: 'ค ควาย (kho khwai)', s: 'kh', cls: 'low', word: 'ควาย', en: 'buffalo' },
-      { c: 'ฅ', name: 'ฅ คน (kho khon)', s: 'kh', cls: 'low', word: 'คน', en: 'person (obsolete)' },
-      { c: 'ฆ', name: 'ฆ ระฆัง (kho ra-khang)', s: 'kh', cls: 'low', word: 'ระฆัง', en: 'temple bell' },
-      { c: 'ง', name: 'ง งู (ngo ngu)', s: 'ng', cls: 'low', word: 'งู', en: 'snake' },
-      { c: 'ช', name: 'ช ช้าง (cho chang)', s: 'ch', cls: 'low', word: 'ช้าง', en: 'elephant' },
-      { c: 'ซ', name: 'ซ โซ่ (so so)', s: 's', cls: 'low', word: 'โซ่', en: 'chain' },
-      { c: 'ฌ', name: 'ฌ เฌอ (cho choe)', s: 'ch', cls: 'low', word: 'เฌอ', en: 'tree' },
-      { c: 'ญ', name: 'ญ หญิง (yo ying)', s: 'y', cls: 'low', word: 'หญิง', en: 'woman' },
-      { c: 'ฑ', name: 'ฑ มณโฑ (tho montho)', s: 'th', cls: 'low', word: 'มณโฑ', en: 'Montho' },
-      { c: 'ฒ', name: 'ฒ ผู้เฒ่า (tho phu-thao)', s: 'th', cls: 'low', word: 'ผู้เฒ่า', en: 'elder' },
-      { c: 'ณ', name: 'ณ เณร (no nen)', s: 'n', cls: 'low', word: 'เณร', en: 'novice monk' },
-      { c: 'ท', name: 'ท ทหาร (tho thahan)', s: 'th', cls: 'low', word: 'ทหาร', en: 'soldier' },
-      { c: 'ธ', name: 'ธ ธง (tho thong)', s: 'th', cls: 'low', word: 'ธง', en: 'flag' },
-      { c: 'น', name: 'น หนู (no nu)', s: 'n', cls: 'low', word: 'หนู', en: 'mouse' },
-      { c: 'พ', name: 'พ พาน (pho phan)', s: 'ph', cls: 'low', word: 'พาน', en: 'tray' },
-      { c: 'ฟ', name: 'ฟ ฟัน (fo fan)', s: 'f', cls: 'low', word: 'ฟัน', en: 'tooth' },
-      { c: 'ภ', name: 'ภ สำเภา (pho sam-phao)', s: 'ph', cls: 'low', word: 'สำเภา', en: 'junk boat' },
-      { c: 'ม', name: 'ม ม้า (mo ma)', s: 'm', cls: 'low', word: 'ม้า', en: 'horse' },
-      { c: 'ย', name: 'ย ยักษ์ (yo yak)', s: 'y', cls: 'low', word: 'ยักษ์', en: 'giant' },
-      { c: 'ร', name: 'ร เรือ (ro ruea)', s: 'r', cls: 'low', word: 'เรือ', en: 'boat' },
-      { c: 'ล', name: 'ล ลิง (lo ling)', s: 'l', cls: 'low', word: 'ลิง', en: 'monkey' },
-      { c: 'ว', name: 'ว แหวน (wo waen)', s: 'w', cls: 'low', word: 'แหวน', en: 'ring' },
-      { c: 'ฬ', name: 'ฬ จุฬา (lo chu-la)', s: 'l', cls: 'low', word: 'จุฬา', en: 'kite' },
-      { c: 'ฮ', name: 'ฮ นกฮูก (ho nok-huk)', s: 'h', cls: 'low', word: 'นกฮูก', en: 'owl' }
+      // 中音類（9）
+      { c: 'ก', name: 'ก ไก่ (ko kai)', s: 'k', cls: 'mid', word: 'ไก่', en: '雞' },
+      { c: 'จ', name: 'จ จาน (cho chan)', s: 'j', cls: 'mid', word: 'จาน', en: '碟' },
+      { c: 'ฎ', name: 'ฎ ชฎา (do cha-da)', s: 'd', cls: 'mid', word: 'ชฎา', en: '頭飾' },
+      { c: 'ฏ', name: 'ฏ ปฏัก (to pa-tak)', s: 't', cls: 'mid', word: 'ปฏัก', en: '趕牛棒' },
+      { c: 'ด', name: 'ด เด็ก (do dek)', s: 'd', cls: 'mid', word: 'เด็ก', en: '小朋友' },
+      { c: 'ต', name: 'ต เต่า (to tao)', s: 't', cls: 'mid', word: 'เต่า', en: '龜' },
+      { c: 'บ', name: 'บ ใบไม้ (bo bai-mai)', s: 'b', cls: 'mid', word: 'ใบไม้', en: '葉' },
+      { c: 'ป', name: 'ป ปลา (po pla)', s: 'p', cls: 'mid', word: 'ปลา', en: '魚' },
+      { c: 'อ', name: 'อ อ่าง (o ang)', s: '唔發音/ɔ', cls: 'mid', word: 'อ่าง', en: '盆' },
+      // 高音類（11）
+      { c: 'ข', name: 'ข ไข่ (kho khai)', s: 'kh', cls: 'high', word: 'ไข่', en: '蛋' },
+      { c: 'ฃ', name: 'ฃ ขวด (kho khuat)', s: 'kh', cls: 'high', word: 'ขวด', en: '樽（已淘汰）' },
+      { c: 'ฉ', name: 'ฉ ฉิ่ง (cho ching)', s: 'ch', cls: 'high', word: 'ฉิ่ง', en: '鐃鈸' },
+      { c: 'ฐ', name: 'ฐ ฐาน (tho than)', s: 'th', cls: 'high', word: 'ฐาน', en: '基座' },
+      { c: 'ถ', name: 'ถ ถุง (tho thung)', s: 'th', cls: 'high', word: 'ถุง', en: '袋' },
+      { c: 'ผ', name: 'ผ ผึ้ง (pho phueng)', s: 'ph', cls: 'high', word: 'ผึ้ง', en: '蜜蜂' },
+      { c: 'ฝ', name: 'ฝ ฝา (fo fa)', s: 'f', cls: 'high', word: 'ฝา', en: '蓋' },
+      { c: 'ศ', name: 'ศ ศาลา (so sala)', s: 's', cls: 'high', word: 'ศาลา', en: '涼亭' },
+      { c: 'ษ', name: 'ษ ฤาษี (so rue-si)', s: 's', cls: 'high', word: 'ฤาษี', en: '隱士' },
+      { c: 'ส', name: 'ส เสือ (so suea)', s: 's', cls: 'high', word: 'เสือ', en: '老虎' },
+      { c: 'ห', name: 'ห หีบ (ho hip)', s: 'h', cls: 'high', word: 'หีบ', en: '箱' },
+      // 低音類（24）
+      { c: 'ค', name: 'ค ควาย (kho khwai)', s: 'kh', cls: 'low', word: 'ควาย', en: '水牛' },
+      { c: 'ฅ', name: 'ฅ คน (kho khon)', s: 'kh', cls: 'low', word: 'คน', en: '人（已淘汰）' },
+      { c: 'ฆ', name: 'ฆ ระฆัง (kho ra-khang)', s: 'kh', cls: 'low', word: 'ระฆัง', en: '寺廟鐘' },
+      { c: 'ง', name: 'ง งู (ngo ngu)', s: 'ng', cls: 'low', word: 'งู', en: '蛇' },
+      { c: 'ช', name: 'ช ช้าง (cho chang)', s: 'ch', cls: 'low', word: 'ช้าง', en: '大象' },
+      { c: 'ซ', name: 'ซ โซ่ (so so)', s: 's', cls: 'low', word: 'โซ่', en: '鏈' },
+      { c: 'ฌ', name: 'ฌ เฌอ (cho choe)', s: 'ch', cls: 'low', word: 'เฌอ', en: '樹' },
+      { c: 'ญ', name: 'ญ หญิง (yo ying)', s: 'y', cls: 'low', word: 'หญิง', en: '女人' },
+      { c: 'ฑ', name: 'ฑ มณโฑ (tho montho)', s: 'th', cls: 'low', word: 'มณโฑ', en: '曼陀（神話人物）' },
+      { c: 'ฒ', name: 'ฒ ผู้เฒ่า (tho phu-thao)', s: 'th', cls: 'low', word: 'ผู้เฒ่า', en: '長者' },
+      { c: 'ณ', name: 'ณ เณร (no nen)', s: 'n', cls: 'low', word: 'เณร', en: '小沙彌' },
+      { c: 'ท', name: 'ท ทหาร (tho thahan)', s: 'th', cls: 'low', word: 'ทหาร', en: '士兵' },
+      { c: 'ธ', name: 'ธ ธง (tho thong)', s: 'th', cls: 'low', word: 'ธง', en: '旗' },
+      { c: 'น', name: 'น หนู (no nu)', s: 'n', cls: 'low', word: 'หนู', en: '老鼠' },
+      { c: 'พ', name: 'พ พาน (pho phan)', s: 'ph', cls: 'low', word: 'พาน', en: '托盤' },
+      { c: 'ฟ', name: 'ฟ ฟัน (fo fan)', s: 'f', cls: 'low', word: 'ฟัน', en: '牙' },
+      { c: 'ภ', name: 'ภ สำเภา (pho sam-phao)', s: 'ph', cls: 'low', word: 'สำเภา', en: '帆船' },
+      { c: 'ม', name: 'ม ม้า (mo ma)', s: 'm', cls: 'low', word: 'ม้า', en: '馬' },
+      { c: 'ย', name: 'ย ยักษ์ (yo yak)', s: 'y', cls: 'low', word: 'ยักษ์', en: '巨人' },
+      { c: 'ร', name: 'ร เรือ (ro ruea)', s: 'r', cls: 'low', word: 'เรือ', en: '船' },
+      { c: 'ล', name: 'ล ลิง (lo ling)', s: 'l', cls: 'low', word: 'ลิง', en: '猴子' },
+      { c: 'ว', name: 'ว แหวน (wo waen)', s: 'w', cls: 'low', word: 'แหวน', en: '戒指' },
+      { c: 'ฬ', name: 'ฬ จุฬา (lo chu-la)', s: 'l', cls: 'low', word: 'จุฬา', en: '風箏' },
+      { c: 'ฮ', name: 'ฮ นกฮูก (ho nok-huk)', s: 'h', cls: 'low', word: 'นกฮูก', en: '貓頭鷹' }
     ];
 
     const VOWELS = [
-      { v: '–ะ', s: 'a (short)', speak: 'กะ' },
-      { v: '–า', s: 'aa (long)', speak: 'กา' },
-      { v: '–ิ', s: 'i (short)', speak: 'กิ' },
-      { v: '–ี', s: 'ii (long)', speak: 'กี' },
-      { v: '–ุ', s: 'u (short)', speak: 'กุ' },
-      { v: '–ู', s: 'uu (long)', speak: 'กู' },
-      { v: 'เ–', s: 'ee (long)', speak: 'เก' },
-      { v: 'แ–', s: 'ɛɛ (long)', speak: 'แก' },
-      { v: 'โ–', s: 'oo (long)', speak: 'โก' },
+      { v: '–ะ', s: 'a（短）', speak: 'กะ' },
+      { v: '–า', s: 'aa（長）', speak: 'กา' },
+      { v: '–ิ', s: 'i（短）', speak: 'กิ' },
+      { v: '–ี', s: 'ii（長）', speak: 'กี' },
+      { v: '–ุ', s: 'u（短）', speak: 'กุ' },
+      { v: '–ู', s: 'uu（長）', speak: 'กู' },
+      { v: 'เ–', s: 'ee（長）', speak: 'เก' },
+      { v: 'แ–', s: 'ɛɛ（長）', speak: 'แก' },
+      { v: 'โ–', s: 'oo（長）', speak: 'โก' },
       { v: 'ไ–', s: 'ai', speak: 'ไก' }
     ];
 
@@ -1600,29 +1600,29 @@
       {
         id: 'seven',
         loc: '🏪 7-ELEVEN // 01:30 AM',
-        title: '7-Eleven Midnight Run',
-        desc: 'Heat up a ham-cheese toastie, decline a plastic bag, and pay by QR.',
+        title: '深夜便利店補給',
+        desc: '叮熱火腿芝士三文治、唔要膠袋、掃 QR 俾錢。',
         statKey: 'seven',
         steps: [
           {
-            role: '7-Eleven Cashier',
+            role: '便利店收銀員',
             th: 'อันนี้เวฟไหมคะ',
             phon: 'an-níi wéep mǎi khá',
-            en: 'Would you like this microwaved?',
+            en: '呢個要唔要幫你叮熱？',
             choices: [
-              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: true, fb: 'Spot on! เวฟด้วย is exactly what locals say for toasties and bentos.' },
-              { th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', ok: false, fb: 'That means "not spicy"—the cashier is asking about microwaving!' },
-              { th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', ok: false, fb: 'Save that for your taxi driver!' }
+              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: true, fb: '啱晒！เวฟด้วย 正係本地人叮三文治同飯盒嗰陣講嘅說話。' },
+              { th: 'ไม่เผ็ดนะ{P}', phon: 'mâi phèt ná {p}', ok: false, fb: '嗰句係「唔好辣」——收銀員係問你使唔使叮熱呀！' },
+              { th: 'จอดตรงนี้ได้เลย{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p}', ok: false, fb: '嗰句留返同的士司機講啦！' }
             ]
           },
           {
-            role: '7-Eleven Cashier',
+            role: '便利店收銀員',
             th: 'รับถุงไหมคะ',
             phon: 'ráp thǔng mǎi khá',
-            en: 'Do you want a bag?',
+            en: '要唔要袋？',
             choices: [
-              { th: 'ไม่เอาถุง{P} สแกนจ่ายได้ไหม{PQ}', phon: 'mâi ao thǔng {p} sà-kɛɛn jài dâi mǎi {pq}', ok: true, fb: 'Smooth! Declining the bag and asking to QR scan in one breath.' },
-              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: false, fb: 'No bargaining at 7-Eleven!' }
+              { th: 'ไม่เอาถุง{P} สแกนจ่ายได้ไหม{PQ}', phon: 'mâi ao thǔng {p} sà-kɛɛn jài dâi mǎi {pq}', ok: true, fb: '好順！一句過唔要袋兼問掃 QR。' },
+              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: false, fb: '便利店唔講價㗎！' }
             ]
           }
         ]
@@ -1630,28 +1630,28 @@
       {
         id: 'streetfood',
         loc: '🍜 YAOWARAT // STREET STALL',
-        title: 'Street Food Stall (Pad Kra Pao)',
-        desc: 'Order Pad Kra Pao, control the chili level, skip cilantro, and ask for the bill.',
+        title: '街邊檔（打拋豬飯）',
+        desc: '落單打拋豬飯、控制辣度、走芫荽、最後埋單。',
         statKey: 'food',
         steps: [
           {
-            role: 'Stall Auntie (ป้า)',
+            role: '檔口阿姨（ป้า）',
             th: 'เอาอะไรดีลูก เผ็ดไหม',
             phon: 'ao à-rai dii lûuk, phèt mǎi',
-            en: 'What would you like, dear? Spicy?',
+            en: '想食咩呀？要唔要辣？',
             choices: [
-              { th: 'เอาผัดกะเพราไก่ เผ็ดนิดหน่อย ไม่ใส่ผักชีนะ{P}', phon: 'ao phàt kà-phrao kài, phèt nít-nɔ̀i, mâi sài phàk-chii ná {p}', ok: true, fb: 'Pro-level street food order! Clear, polite, and natural.' },
-              { th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', ok: false, fb: 'You’re hungry—don’t just browse the wok!' }
+              { th: 'เอาผัดกะเพราไก่ เผ็ดนิดหน่อย ไม่ใส่ผักชีนะ{P}', phon: 'ao phàt kà-phrao kài, phèt nít-nɔ̀i, mâi sài phàk-chii ná {p}', ok: true, fb: '專業級街邊落單！清楚、禮貌、自然。' },
+              { th: 'ดูเฉยๆ {P}', phon: 'duu chə̌əi-chə̌əi {p}', ok: false, fb: '你肚餓㗎，唔好淨係望住個鑊啦！' }
             ]
           },
           {
-            role: 'Stall Auntie (ป้า)',
+            role: '檔口阿姨（ป้า）',
             th: 'อร่อยไหมจ๊ะ',
             phon: 'à-rɔ̀i mǎi já',
-            en: 'Is it delicious?',
+            en: '好唔好味呀？',
             choices: [
-              { th: 'อร่อยมากเลย{P} เช็คบิลด้วย{P}', phon: 'à-rɔ̀i mâak ləəi {p} chék-bin dûai {p}', ok: true, fb: 'Auntie loves that! Complimenting + asking for the bill naturally.' },
-              { th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', ok: false, fb: 'No taxi meters at a food stall!' }
+              { th: 'อร่อยมากเลย{P} เช็คบิลด้วย{P}', phon: 'à-rɔ̀i mâak ləəi {p} chék-bin dûai {p}', ok: true, fb: '阿姨最鍾意聽呢啲！讚完順便埋單，自然到爆。' },
+              { th: 'เปิดมิเตอร์ด้วยนะ{P}', phon: 'pə̀ət mí-tə̂ə dûai ná {p}', ok: false, fb: '食檔冇的士錶㗎！' }
             ]
           }
         ]
@@ -1659,28 +1659,28 @@
       {
         id: 'market',
         loc: '🏮 CHIANG MAI // NIGHT BAZAAR',
-        title: 'Chiang Mai Night Market Bargaining',
-        desc: 'Ask the price, browse casually, and negotiate a friendly discount.',
+        title: '清邁夜市講價',
+        desc: '問價、輕鬆睇嘢、友善咁講個折扣。',
         statKey: 'bargain',
         steps: [
           {
-            role: 'Market Vendor',
+            role: '市集檔主',
             th: 'ดูได้นะ สนใจอันไหนถามได้เลย',
             phon: 'duu dâi ná, sǒn-jai an nǎi thǎam dâi ləəi',
-            en: 'Feel free to look! Ask if you’re interested in anything.',
+            en: '隨便睇啦！鍾意邊樣就問啦。',
             choices: [
-              { th: 'อันนี้เท่าไหร่{PQ}', phon: 'an-níi thâo-rài {pq}', ok: true, fb: 'Direct and friendly—perfect for night markets.' },
-              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: false, fb: 'That asks to store luggage at a hotel.' }
+              { th: 'อันนี้เท่าไหร่{PQ}', phon: 'an-níi thâo-rài {pq}', ok: true, fb: '直接又友善，夜市用啱晒。' },
+              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: false, fb: '嗰句係問酒店寄存行李㗎。' }
             ]
           },
           {
-            role: 'Market Vendor',
+            role: '市集檔主',
             th: 'สามร้อยบาทจ้า',
             phon: 'sǎam-rɔ́ɔi bàat jâa',
-            en: '300 Baht!',
+            en: '300 泰銖！',
             choices: [
-              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: true, fb: 'Polite, smiling negotiation—works wonders in Chiang Mai!' },
-              { th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', ok: false, fb: 'Save "less sweet" for your Thai iced tea!' }
+              { th: 'ลดหน่อยได้ไหม{PQ}', phon: 'lót nɔ̀i dâi mǎi {pq}', ok: true, fb: '笑住禮貌講價，喺清邁好靈㗎！' },
+              { th: 'หวานน้อย{P}', phon: 'wǎan nɔ́i {p}', ok: false, fb: '「少甜」留返叫泰式奶茶嗰陣講啦！' }
             ]
           }
         ]
@@ -1688,28 +1688,28 @@
       {
         id: 'taxi',
         loc: '🛺 BANGKOK // SUKHUMVIT',
-        title: 'Bangkok Taxi & Grab Drop-Off',
-        desc: 'Give your destination, request the meter, and signal where to stop.',
+        title: '曼谷的士同 Grab 落車',
+        desc: '講目的地、叫司機開錶、示意邊度停車。',
         statKey: 'transit',
         steps: [
           {
-            role: 'Taxi Driver',
+            role: '的士司機',
             th: 'ไปไหนครับ',
             phon: 'pai nǎi khráp',
-            en: 'Where are you heading?',
+            en: '去邊呀？',
             choices: [
-              { th: 'ไปสถานีรถไฟฟ้า เปิดมิเตอร์ด้วยนะ{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa, pə̀ət mí-tə̂ə dûai ná {p}', ok: true, fb: 'Clean and confident—destination + meter check in one line.' },
-              { th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', ok: false, fb: 'You haven’t even started the ride yet!' }
+              { th: 'ไปสถานีรถไฟฟ้า เปิดมิเตอร์ด้วยนะ{P}', phon: 'pai sà-thǎa-nii rót-fai-fáa, pə̀ət mí-tə̂ə dûai ná {p}', ok: true, fb: '爽快又自信，一句講晒目的地加開錶。' },
+              { th: 'เช็คบิลด้วย{P}', phon: 'chék-bin dûai {p}', ok: false, fb: '架車都未開呀！' }
             ]
           },
           {
-            role: 'Taxi Driver',
+            role: '的士司機',
             th: 'จอดตรงหน้านี้เลยไหม',
             phon: 'jɔ̀ɔt trong nâa níi ləəi mǎi',
-            en: 'Should I stop right up ahead?',
+            en: '喺前面停好唔好？',
             choices: [
-              { th: 'จอดตรงนี้ได้เลย{P} ขอบคุณ{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p} khɔ̀ɔp-khun {p}', ok: true, fb: 'Perfect drop-off phrasing!' },
-              { th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', ok: false, fb: 'No plastic bags in a taxi!' }
+              { th: 'จอดตรงนี้ได้เลย{P} ขอบคุณ{P}', phon: 'jɔ̀ɔt trong-níi dâi ləəi {p} khɔ̀ɔp-khun {p}', ok: true, fb: '落車講法滿分！' },
+              { th: 'ไม่เอาถุง{P}', phon: 'mâi ao thǔng {p}', ok: false, fb: '的士入面冇膠袋㗎！' }
             ]
           }
         ]
@@ -1717,28 +1717,28 @@
       {
         id: 'cafe',
         loc: '☕ NIMMAN // CAFE & HOTEL',
-        title: 'Specialty Cafe & Boutique Hotel',
-        desc: 'Order a less-sweet iced coffee and ask to leave your luggage before check-in.',
+        title: '精品咖啡店同精品酒店',
+        desc: '叫杯少甜凍咖啡，check-in 之前寄存行李。',
         statKey: 'food',
         steps: [
           {
-            role: 'Cafe Barista',
+            role: '咖啡師',
             th: 'รับเครื่องดื่มอะไรดีคะ',
             phon: 'ráp khrʉ̂ang-dʉ̀ʉm à-rai dii khá',
-            en: 'What drink would you like?',
+            en: '想飲咩呀？',
             choices: [
-              { th: 'เอาลาเต้เย็นแก้วนึง หวานน้อย{P}', phon: 'ao laa-têe yen kɛ̂ɛo nʉng, wǎan nɔ́i {p}', ok: true, fb: 'Sounds like a Bangkok local—แก้วนึง + หวานน้อย is gold!' },
-              { th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', ok: false, fb: 'That asks for the restroom instead of ordering.' }
+              { th: 'เอาลาเต้เย็นแก้วนึง หวานน้อย{P}', phon: 'ao laa-têe yen kɛ̂ɛo nʉng, wǎan nɔ́i {p}', ok: true, fb: '聽落成個曼谷本地人咁——แก้วนึง 加 หวานน้อย 係黃金組合！' },
+              { th: 'ห้องน้ำอยู่ไหน{PQ}', phon: 'hɔ̂ng-náam yùu nǎi {pq}', ok: false, fb: '嗰句係問洗手間，唔係落單呀。' }
             ]
           },
           {
-            role: 'Hotel Reception',
+            role: '酒店前台',
             th: 'สวัสดีค่ะ มีอะไรให้ช่วยไหมคะ',
             phon: 'sà-wàt-dii khâ, mii à-rai hâi chûai mǎi khá',
-            en: 'Hello! How can I help you?',
+            en: '你好！有咩幫到你？',
             choices: [
-              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: true, fb: 'Polite, concise, and immediately understood at every Thai hotel.' },
-              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: false, fb: 'Don’t microwave your suitcase!' }
+              { th: 'ฝากกระเป๋าได้ไหม{PQ}', phon: 'fàak krà-pǎo dâi mǎi {pq}', ok: true, fb: '禮貌簡潔，去邊間泰國酒店都即刻明。' },
+              { th: 'เวฟด้วย{P}', phon: 'wéep dûai {p}', ok: false, fb: '唔好叮你個行李箱呀！' }
             ]
           }
         ]
@@ -1754,7 +1754,7 @@
 
       const sfxBtn = document.getElementById('btn-sfx');
       sfxBtn.classList.toggle('on', !!state.prefs.sfx);
-      sfxBtn.textContent = `SFX: ${state.prefs.sfx ? 'ON' : 'OFF'}`;
+      sfxBtn.textContent = `音效：${state.prefs.sfx ? '開' : '關'}`;
 
       const pBtn = document.getElementById('btn-particle');
       const isMale = state.prefs.gender !== 'female';
@@ -1764,14 +1764,14 @@
 
       const phBtn = document.getElementById('btn-phonetics');
       phBtn.classList.toggle('saffron-on', !!state.prefs.hidePhonetics);
-      phBtn.textContent = `Hide Phonetics: ${state.prefs.hidePhonetics ? 'ON' : 'OFF'}`;
+      phBtn.textContent = `隱藏拼音：${state.prefs.hidePhonetics ? '開' : '關'}`;
       document.body.classList.toggle('hide-phonetics', !!state.prefs.hidePhonetics);
     }
 
     document.getElementById('btn-test-audio').addEventListener('click', () => {
       SiamAudioEngine.playSFX('ching');
       try { SiamAudioEngine.speak('สวัสดี{P} อร่อยมากเลย{P}'); } catch (e) {}
-      showToast('🔊 Testing Thai Audio Engine...');
+      showToast('🔊 試緊泰文語音引擎……');
     });
 
     document.getElementById('sel-engine').addEventListener('change', e => {
@@ -1802,7 +1802,7 @@
       renderPhrases();
       if (activeScenario) renderScenarioStep();
       if (shSet.length) renderShadowCard();
-      showToast(state.prefs.gender === 'male' ? 'Switched to ครับ (Male)' : 'Switched to คะ/ค่ะ (Female)');
+      showToast(state.prefs.gender === 'male' ? '已切換做 ครับ（男）' : '已切換做 คะ/ค่ะ（女）');
     });
 
     document.getElementById('btn-phonetics').addEventListener('click', () => {
@@ -1831,16 +1831,16 @@
 
     function updateHQ() {
       document.getElementById('hdr-xp').textContent = `XP: ${state.xp}`;
-      document.getElementById('hdr-streak').textContent = `Streak: ${state.streak}🔥`;
-      document.getElementById('hq-mastered-count').textContent = `${state.masteredPhrases.length} / ${PHRASES.length} Phrases Mastered`;
+      document.getElementById('hdr-streak').textContent = `連續: ${state.streak}🔥`;
+      document.getElementById('hq-mastered-count').textContent = `已掌握 ${state.masteredPhrases.length} / ${PHRASES.length} 句`;
 
       const dims = [
-        { k: 'food', label: 'Street Food', a: -90 },
-        { k: 'bargain', label: 'Bargaining', a: -30 },
-        { k: 'transit', label: 'Transit', a: 30 },
-        { k: 'seven', label: '7-Eleven/Pay', a: 90 },
-        { k: 'script', label: 'Tones & Script', a: 150 },
-        { k: 'blind', label: 'Blind Listen', a: 210 }
+        { k: 'food', label: '街頭美食', a: -90 },
+        { k: 'bargain', label: '講價', a: -30 },
+        { k: 'transit', label: '交通', a: 30 },
+        { k: 'seven', label: '便利店/付款', a: 90 },
+        { k: 'script', label: '聲調同文字', a: 150 },
+        { k: 'blind', label: '盲聽', a: 210 }
       ];
       let sum = 0;
       const pts = dims.map(d => {
@@ -1851,7 +1851,7 @@
         return `${(150 + r * Math.cos(rad)).toFixed(1)},${(130 + r * Math.sin(rad)).toFixed(1)}`;
       });
       document.getElementById('radar-poly').setAttribute('points', pts.join(' '));
-      document.getElementById('hq-rank').textContent = 'RANK ' + scoreToRank(sum / 6);
+      document.getElementById('hq-rank').textContent = '評級 ' + scoreToRank(sum / 6);
       document.getElementById('hq-stat-bars').innerHTML = dims.map(d => `
         <div class="stat-bar-item">
           <div class="stat-bar-head"><span>${d.label}</span><span style="color:var(--gold-bright);">${scoreToRank(state.stats[d.k])}</span></div>
@@ -1859,9 +1859,9 @@
         </div>
       `).join('');
 
-      document.getElementById('blitz-best').textContent = `Best: ${state.blitzBest}`;
-      document.getElementById('blind-best').textContent = `Best: ${state.blindBest}`;
-      document.getElementById('sh-best').textContent = `Max Combo: ${state.shadowMaxCombo}`;
+      document.getElementById('blitz-best').textContent = `最高分：${state.blitzBest}`;
+      document.getElementById('blind-best').textContent = `最高分：${state.blindBest}`;
+      document.getElementById('sh-best').textContent = `最高連擊：${state.shadowMaxCombo}`;
     }
 
     // Backup / Restore Modal
@@ -1874,7 +1874,7 @@
     }
     function decodeSaveCode(str) {
       const trimmed = str.trim();
-      if (!trimmed) throw new Error('Empty code');
+      if (!trimmed) throw new Error('存檔碼係空嘅');
       if (trimmed.startsWith('{')) return JSON.parse(trimmed);
       return JSON.parse(decodeURIComponent(escape(atob(trimmed))));
     }
@@ -1892,10 +1892,10 @@
       try {
         document.execCommand('copy');
         bkMsgEl.style.color = '#6EE7B7';
-        bkMsgEl.textContent = '✅ Save Code copied to clipboard!';
+        bkMsgEl.textContent = '✅ 存檔碼已複製！';
       } catch (e) {
         bkMsgEl.style.color = '#FDBA74';
-        bkMsgEl.textContent = 'Select and copy the text box manually.';
+        bkMsgEl.textContent = '請自己揀文字框入面嘅內容複製。';
       }
     });
 
@@ -1908,12 +1908,12 @@
       a.click();
       URL.revokeObjectURL(url);
       bkMsgEl.style.color = '#6EE7B7';
-      bkMsgEl.textContent = '✅ Backup .json downloaded!';
+      bkMsgEl.textContent = '✅ 備份 .json 已下載！';
     });
 
     function applyRestoredData(parsed) {
       if (!parsed || typeof parsed !== 'object' || typeof parsed.xp !== 'number') {
-        throw new Error('Invalid Siam Agent backup format.');
+        throw new Error('唔係有效嘅 Siam Agent 備份格式。');
       }
       state = deepMergeState(parsed);
       saveState();
@@ -1922,7 +1922,7 @@
       renderConsonants();
       renderScenarioList();
       bkMsgEl.style.color = '#6EE7B7';
-      bkMsgEl.textContent = '✅ Progress restored successfully!';
+      bkMsgEl.textContent = '✅ 進度還原成功！';
       SiamAudioEngine.playSFX('gong');
     }
 
@@ -1932,7 +1932,7 @@
         applyRestoredData(parsed);
       } catch (e) {
         bkMsgEl.style.color = '#FCA5A5';
-        bkMsgEl.textContent = '❌ Invalid Save Code: ' + e.message;
+        bkMsgEl.textContent = '❌ 存檔碼無效：' + e.message;
       }
     });
 
@@ -1945,7 +1945,7 @@
           applyRestoredData(JSON.parse(reader.result));
         } catch (err) {
           bkMsgEl.style.color = '#FCA5A5';
-          bkMsgEl.textContent = '❌ Invalid JSON file.';
+          bkMsgEl.textContent = '❌ JSON 檔無效。';
         }
       };
       reader.readAsText(file);
@@ -1963,7 +1963,7 @@
       renderConsonants();
       renderScenarioList();
       rstModal.classList.remove('open');
-      showToast('🔄 Local progress reset.');
+      showToast('🔄 本機進度已重置。');
     });
 
     // =========================================================================
@@ -2030,13 +2030,13 @@
               <div class="phrase-phon phonetic-text">${resolveThai(p.phon)}</div>
               <div class="phrase-en">${p.en}</div>
             </div>
-            <div class="street-note"><strong>Street Note:</strong> ${p.note}</div>
-            <div class="shadow-cue" id="pcue-${p.id}">🎧 Ready...</div>
+            <div class="street-note"><strong>街頭貼士：</strong> ${p.note}</div>
+            <div class="shadow-cue" id="pcue-${p.id}">🎧 準備好……</div>
             <div class="phrase-actions">
-              <button class="mini-btn play" data-act="play" data-id="${p.id}">🔊 Play</button>
+              <button class="mini-btn play" data-act="play" data-id="${p.id}">🔊 播放</button>
               <button class="mini-btn slow" data-act="slow" data-id="${p.id}">🐢 0.75x</button>
-              <button class="mini-btn shadow" data-act="shadow" data-id="${p.id}">🔁 3x Shadow</button>
-              <button class="mini-btn done ${done ? 'active' : ''}" data-act="master" data-id="${p.id}">${done ? '✅ Mastered' : '⬜ Master'}</button>
+              <button class="mini-btn shadow" data-act="shadow" data-id="${p.id}">🔁 三次跟讀</button>
+              <button class="mini-btn done ${done ? 'active' : ''}" data-act="master" data-id="${p.id}">${done ? '✅ 已掌握' : '⬜ 標記掌握'}</button>
             </div>
           </div>`;
       }).join('');
@@ -2061,17 +2061,17 @@
         let round = 1;
         const step = () => {
           if (round > 3) {
-            cue.textContent = '✨ 3x Shadowing Complete! (+15 XP)';
+            cue.textContent = '✨ 三次跟讀完成！（+15 XP）';
             SiamAudioEngine.playSFX('ching');
             addXP(15, 'food', 4);
             setTimeout(() => cue.classList.remove('active'), 1600);
             return;
           }
-          cue.textContent = `🎧 Round ${round}/3: Listen...`;
+          cue.textContent = `🎧 第 ${round}/3 輪：聽……`;
           try {
             SiamAudioEngine.speak(p.th, {
               onEnd: () => {
-                cue.textContent = `🗣️ Round ${round}/3: Repeat Aloud!`;
+                cue.textContent = `🗣️ 第 ${round}/3 輪：大聲跟讀！`;
                 setTimeout(() => { round++; step(); }, 1300);
               }
             });
@@ -2158,13 +2158,13 @@
       document.getElementById('cd-char').textContent = c.c;
       document.getElementById('cd-name').textContent = c.name;
       const clsEl = document.getElementById('cd-class');
-      clsEl.textContent = c.cls.toUpperCase() + ' CLASS';
+      clsEl.textContent = ({mid:'中音類',high:'高音類',low:'低音類'})[c.cls];
       clsEl.className = 'class-tag ' + (c.cls === 'mid' ? 'cls-mid' : c.cls === 'high' ? 'cls-high' : 'cls-low');
-      document.getElementById('cd-mnemonic').textContent = `Initial sound: "${c.s}" • Keyword: ${c.word} (${c.en})`;
+      document.getElementById('cd-mnemonic').textContent = `聲母讀音：「${c.s}」• 關鍵詞：${c.word}（${c.en}）`;
       const done = state.masteredConsonants.includes(c.c);
       const mBtn = document.getElementById('cd-master');
       mBtn.classList.toggle('active', done);
-      mBtn.textContent = done ? '✅ Mastered' : '⬜ Master';
+      mBtn.textContent = done ? '✅ 已掌握' : '⬜ 標記掌握';
     }
 
     function renderConsonants() {
@@ -2176,7 +2176,7 @@
           <div class="script-tile ${done ? 'mastered' : ''}" data-c="${c.c}">
             <div class="script-char">${c.c}</div>
             <div class="script-sound">${c.s}${done ? ' ✓' : ''}</div>
-            <span class="class-tag ${c.cls === 'mid' ? 'cls-mid' : c.cls === 'high' ? 'cls-high' : 'cls-low'}">${c.cls}</span>
+            <span class="class-tag ${c.cls === 'mid' ? 'cls-mid' : c.cls === 'high' ? 'cls-high' : 'cls-low'}">${({mid:'中音',high:'高音',low:'低音'})[c.cls]}</span>
           </div>`;
       }).join('');
       grid.querySelectorAll('.script-tile').forEach(tile => {
@@ -2280,12 +2280,12 @@
           blitzScore++; blitzCombo++;
           SiamAudioEngine.playSFX('ranat');
           document.getElementById('blitz-score').textContent = blitzScore;
-          document.getElementById('blitz-combo').textContent = `Combo x${blitzCombo}`;
+          document.getElementById('blitz-combo').textContent = `連擊 x${blitzCombo}`;
           nextBlitzQ();
         } else {
           blitzCombo = 0;
           SiamAudioEngine.playSFX('wrong');
-          document.getElementById('blitz-combo').textContent = 'Combo x0';
+          document.getElementById('blitz-combo').textContent = '連擊 x0';
           b.style.background = '#FEE2E2';
         }
       }));
@@ -2298,7 +2298,7 @@
       blitzTime = 30; blitzScore = 0; blitzCombo = 0;
       document.getElementById('blitz-timer').textContent = blitzTime;
       document.getElementById('blitz-score').textContent = 0;
-      document.getElementById('blitz-combo').textContent = 'Combo x0';
+      document.getElementById('blitz-combo').textContent = '連擊 x0';
       document.getElementById('blitz-result').classList.add('hidden');
       const bArena = document.getElementById('blitz-arena');
       bArena.classList.remove('hidden');
@@ -2315,7 +2315,7 @@
           if (blitzScore > state.blitzBest) state.blitzBest = blitzScore;
           document.getElementById('blitz-arena').classList.add('hidden');
           document.getElementById('blitz-result').classList.remove('hidden');
-          document.getElementById('blitz-res-txt').textContent = `You decoded ${blitzScore} items in 30s! Best: ${state.blitzBest}. (+${blitzScore * 5} XP)`;
+          document.getElementById('blitz-res-txt').textContent = `30 秒入面你認啱咗 ${blitzScore} 題！最高分：${state.blitzBest}。（+${blitzScore * 5} XP）`;
           addXP(blitzScore * 5, 'script', Math.min(20, blitzScore * 2));
         }
       }, 1000);
@@ -2335,7 +2335,7 @@
     document.getElementById('btn-stress-mode').addEventListener('click', function () {
       stressMode = !stressMode;
       this.classList.toggle('saffron-on', stressMode);
-      this.textContent = `🔥 CIA High-Pressure Mode (8s Timer + Hide Phonetics): ${stressMode ? 'ON' : 'OFF'}`;
+      this.textContent = `🔥 CIA 高壓模式（8 秒倒數＋隱藏拼音）：${stressMode ? '開' : '關'}`;
       SiamAudioEngine.playSFX('ching');
     });
 
@@ -2344,7 +2344,7 @@
       wrap.innerHTML = SCENARIOS.map(sc => {
         const rec = state.scenarioClears[sc.id];
         const badge = rec && rec.cleared
-          ? `<span style="background:var(--jade); color:#FFF; padding:2px 7px; border-radius:6px; font-size:0.7rem; font-weight:700; margin-left:6px;">✅ Cleared${rec.stress ? ' 🔥CIA' : ''}</span>`
+          ? `<span style="background:var(--jade); color:#FFF; padding:2px 7px; border-radius:6px; font-size:0.7rem; font-weight:700; margin-left:6px;">✅ 已通關${rec.stress ? ' 🔥CIA' : ''}</span>`
           : '';
         return `
           <div class="temple-panel" style="padding:15px; display:flex; flex-direction:column; justify-content:space-between; gap:10px;">
@@ -2356,7 +2356,7 @@
               <h3 style="margin:8px 0 4px; font-size:1.02rem; color:var(--lotus-cream);">${sc.title}</h3>
               <p style="margin:0; font-size:0.8rem; color:#94A3B8; line-height:1.45;">${sc.desc}</p>
             </div>
-            <button class="siam-btn btn-gold" data-scid="${sc.id}">Enter Scenario ➔</button>
+            <button class="siam-btn btn-gold" data-scid="${sc.id}">入場面 ➔</button>
           </div>`;
       }).join('');
 
@@ -2402,7 +2402,7 @@
             <div class="thai-text" style="font-size:1.08rem; font-weight:700;">${resolveThai(c.th)}</div>
             ${stressMode ? '' : `<div class="phonetic-text" style="font-size:0.78rem; color:#9A3412; font-family:monospace;">${resolveThai(c.phon)}</div>`}
           </button>
-          <button class="mini-btn play" style="padding:0 12px;" data-prev="${idx}" title="Preview Audio">🔊</button>
+          <button class="mini-btn play" style="padding:0 12px;" data-prev="${idx}" title="預聽讀音">🔊</button>
         </div>
       `).join('');
 
@@ -2442,7 +2442,7 @@
             clearInterval(scTimerInt);
             SiamAudioEngine.playSFX('wrong');
             cWrap.querySelectorAll('.choice-btn').forEach(x => x.disabled = true);
-            showScenarioFeedback(false, '⏱️ Time up! Under street pressure, react decisively.');
+            showScenarioFeedback(false, '⏱️ 時間到！街頭壓力之下要果斷反應。');
           }
         }, 100);
       } else {
@@ -2454,12 +2454,12 @@
       const fb = document.getElementById('sc-feedback');
       fb.classList.remove('hidden');
       document.getElementById('sc-fb-title').innerHTML = ok
-        ? '<span style="color:#6EE7B7;">✅ Smooth Response! (+25 XP)</span>'
-        : '<span style="color:#FCA5A5;">❌ Not quite! Try the local phrasing next time.</span>';
+        ? '<span style="color:#6EE7B7;">✅ 答得好順！（+25 XP）</span>'
+        : '<span style="color:#FCA5A5;">❌ 差少少！下次試下本地人嘅講法。</span>';
       document.getElementById('sc-fb-desc').textContent = text;
       if (ok) addXP(25, activeScenario.statKey, 8);
       else { state.streak = 0; saveState(); }
-      document.getElementById('sc-next-btn').textContent = scStepIdx < activeScenario.steps.length - 1 ? 'Next Turn ➔' : 'Complete Scenario ➔';
+      document.getElementById('sc-next-btn').textContent = scStepIdx < activeScenario.steps.length - 1 ? '下一輪 ➔' : '完成場面 ➔';
     }
 
     document.getElementById('sc-next-btn').addEventListener('click', () => {
@@ -2472,7 +2472,7 @@
         saveState();
         SiamAudioEngine.playSFX('gong');
         renderScenarioList();
-        showToast('🏆 Scenario cleared & saved locally!');
+        showToast('🏆 場面通關，進度已存本機！');
         activeScenario = null;
         document.getElementById('scenario-stage').classList.add('hidden');
         document.getElementById('scenario-list').classList.remove('hidden');
@@ -2514,7 +2514,7 @@
         SiamAudioEngine.playSFX('gong');
         if (blScore > state.blindBest) state.blindBest = blScore;
         saveState();
-        showToast(`🏆 Blind Listening Complete! Score: ${blScore}`);
+        showToast(`🏆 盲聽完成！得分：${blScore}`);
         return;
       }
       blRound++; blTime = 10;
@@ -2585,9 +2585,9 @@
     function renderShadowCard() {
       const item = shSet[shIdx];
       if (!item) return;
-      document.getElementById('sh-prog').textContent = `Phrase: ${shIdx + 1} / 5`;
+      document.getElementById('sh-prog').textContent = `句數：${shIdx + 1} / 5`;
       document.getElementById('sh-speed-tag').textContent = '0.75x → 1.0x → 1.2x';
-      document.getElementById('sh-cadence').textContent = 'Tap below to run 3-speed shadowing';
+      document.getElementById('sh-cadence').textContent = '撳下面開始三速跟讀';
       document.getElementById('sh-th').textContent = resolveThai(item.th);
       document.getElementById('sh-phon').textContent = resolveThai(item.phon);
       document.getElementById('sh-en').textContent = item.en;
@@ -2597,25 +2597,25 @@
       const item = shSet[shIdx];
       if (!item) return;
       const speeds = [
-        { r: 0.75, label: '0.75x Slow' },
-        { r: 1.0, label: '1.0x Natural' },
-        { r: 1.2, label: '1.2x Street Speed' }
+        { r: 0.75, label: '0.75x 慢速' },
+        { r: 1.0, label: '1.0x 自然語速' },
+        { r: 1.2, label: '1.2x 街頭速度' }
       ];
       let idx = 0;
       const nextSpd = () => {
         if (idx >= speeds.length) {
-          document.getElementById('sh-cadence').textContent = '✨ 3-Speed Cycle Complete! Tap Completed Aloud!';
+          document.getElementById('sh-cadence').textContent = '✨ 三速跟讀完成！撳「跟讀完成」啦！';
           SiamAudioEngine.playSFX('ching');
           return;
         }
         const sp = speeds[idx++];
         document.getElementById('sh-speed-tag').textContent = sp.label;
-        document.getElementById('sh-cadence').textContent = `🎧 Listen (${sp.label})...`;
+        document.getElementById('sh-cadence').textContent = `🎧 聽緊（${sp.label}）……`;
         try {
           SiamAudioEngine.speak(item.th, {
             rate: sp.r,
             onEnd: () => {
-              document.getElementById('sh-cadence').textContent = '🗣️ Shadow Aloud NOW!';
+              document.getElementById('sh-cadence').textContent = '🗣️ 而家大聲跟讀！';
               setTimeout(nextSpd, 1350);
             }
           });
@@ -2631,10 +2631,10 @@
       if (shIdx < 4) {
         shIdx++;
         renderShadowCard();
-        showToast('🔥 Shadowing logged! (+20 XP)');
+        showToast('🔥 跟讀已記錄！（+20 XP）');
       } else {
         SiamAudioEngine.playSFX('gong');
-        showToast('🏆 5-Phrase Shadowing Set Cleared!');
+        showToast('🏆 5 句跟讀組完成！');
         newShadowSet();
       }
     });
